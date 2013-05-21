@@ -126,7 +126,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [storage.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/storage.xml) | 3 | |
 | [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/syntax.xml) | 75 | |
 | [tcn.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/tcn.xml) | 0 | |
-| [version.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/version.xml) | 2 | |
+| [version.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/version.xml) | 2 |  daamien |
 | [wal.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/wal.xml) | 142 | |
 | [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/xfunc.xml) | 85 | |
 
