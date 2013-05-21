@@ -2,4 +2,4 @@
 
 ## Travaux en cours
 
-* [[[Translation  9.3]]
+* [[Translation  9.3]]
