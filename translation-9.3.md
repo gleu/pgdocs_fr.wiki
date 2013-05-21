@@ -14,8 +14,8 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| [array.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/array.xml) | 14 | |
-| [backup.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/backup.xml) | 18 | |
+| [array.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/array.xml) | 14 | guillaume |
+| [backup.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/backup.xml) | 18 | guillaume |
 | [bgworker.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/bgworker.xml) | 146 | |
 | [catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/catalogs.xml) | 424 | |
 | [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/client-auth.xml) | 99 | |
