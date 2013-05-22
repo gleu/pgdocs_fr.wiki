@@ -22,7 +22,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/fdwhandler.xml) | 408 | |
 | [func.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/func.xml) | 753 | |
 | [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/libpq.xml) | 139 | guillaume |
-| [lobj.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/lobj.xml) | 178 | |
+| [lobj.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/lobj.xml) | 178 | guillaume |
 | [pg_xlogdump.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/pg_xlogdump.xml) | 205 | |
 | [pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/pgbench.xml) | 115 | guillaume |
 | [pgstattuple.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/pgstattuple.xml) | 57 | guillaume |
