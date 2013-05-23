@@ -16,12 +16,12 @@ _Mon adresse mail : guillaume@lelarge.info._
 | ------- | -------------------- | ---------- |
 | [bgworker.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/bgworker.xml) | 146 | rjuju |
 | [catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/catalogs.xml) | 424 | |
-| [config.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/config.xml) | 273 | |
+| [config.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/config.xml) | 273 | guillaume |
 | [event-trigger.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/event-trigger.xml) | 610 | rjuju |
 | [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/fdwhandler.xml) | 408 | |
 | [func.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/func.xml) | 753 | |
 | [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/libpq.xml) | 139 | guillaume |
-| [pg_xlogdump.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/pg_xlogdump.xml) | 205 | guillaume |
+| [pg_xlogdump.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/pg_xlogdump.xml) | 205 | |
 | [plpgsql.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/plpgsql.xml) | 178 | guillaume |
 | [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/postgres-fdw.xml) | 348 | |
 | [protocol.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/protocol.xml) | 217 | guillaume |
@@ -36,7 +36,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/ref/psql-ref.xml) | 155 | guillaume |
 | [ref/refresh_materialized_view.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/ref/refresh_materialized_view.xml) | 113 | |
 | [ref/select.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/ref/select.xml) | 207 | guillaume |
-| [rules.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/rules.xml) | 236 | |
+| [rules.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/rules.xml) | 236 | guillaume |
 | [spi.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/spi.xml) | 77 | daamien |
 | [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/syntax.xml) | 75 | daamien |
 | [wal.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/wal.xml) | 142 | daamien |
