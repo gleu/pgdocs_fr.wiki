@@ -15,7 +15,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
 | [bgworker.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/bgworker.xml) | 146 | rjuju |
-| [catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/catalogs.xml) | 424 | |
+| [catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/catalogs.xml) | 424 | guillaume |
 | [config.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/config.xml) | 273 | guillaume |
 | [event-trigger.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/event-trigger.xml) | 610 | rjuju |
 | [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/fdwhandler.xml) | 408 | |
