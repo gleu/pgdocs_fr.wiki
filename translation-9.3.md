@@ -16,7 +16,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | ------- | -------------------- | ---------- |
 | [bgworker.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/bgworker.xml) | 146 | rjuju |
 | [event-trigger.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/event-trigger.xml) | 610 | rjuju |
-| [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/postgres-fdw.xml) | 348 | |
+| [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/postgres-fdw.xml) | 348 | guillaume |
 | [spi.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/spi.xml) | 77 | daamien |
 | [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/syntax.xml) | 75 | daamien |
 | [wal.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/wal.xml) | 142 | daamien |
