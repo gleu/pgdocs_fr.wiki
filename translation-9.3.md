@@ -14,10 +14,10 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| [spi.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/spi.xml) | 77 | daamien |
-| [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/syntax.xml) | 75 | daamien |
-| [wal.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/wal.xml) | 142 | daamien |
-| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/xfunc.xml) | 85 | daamien |
+| [spi.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/spi.xml) | 77 |  |
+| [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/syntax.xml) | 75 |  |
+| [wal.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/wal.xml) | 142 |  |
+| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/xfunc.xml) | 85 |  |
 
 ## Tableau des fichiers déjà traités
 
