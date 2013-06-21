@@ -16,7 +16,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | ------- | -------------------- | ---------- |
 | [spi.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/spi.xml) | 77 |  |
 | [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/syntax.xml) | 75 |  |
-| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/xfunc.xml) | 85 | julien2512 |
 
 ## Tableau des fichiers déjà traités
 
@@ -85,6 +84,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [sources.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/sources.xml) | 56 | guillaume |
 | [pgstattuple.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/pgstattuple.xml) | 57 | guillaume |
 | [ref/copy.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/ref/copy.xml) | 67 | guillaume |
+| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/xfunc.xml) | 85 | julien2512 |
 | [sepgsql.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/sepgsql.xml) | 91 | guillaume |
 | [queries.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/queries.xml) | 94 | guillaume |
 | [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/client-auth.xml) | 99 | guillaume |
