@@ -84,7 +84,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [sources.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/sources.xml) | 56 | guillaume |
 | [pgstattuple.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/pgstattuple.xml) | 57 | guillaume |
 | [ref/copy.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/ref/copy.xml) | 67 | guillaume |
-| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/xfunc.xml) | 85 | julien2512 |
 | [sepgsql.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/sepgsql.xml) | 91 | guillaume |
 | [queries.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/queries.xml) | 94 | guillaume |
 | [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/client-auth.xml) | 99 | guillaume |
@@ -107,7 +106,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [ref/drop_event_trigger.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/ref/drop_event_trigger.xml) | 113 | guillaume |
 | [ref/refresh_materialized_view.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/ref/refresh_materialized_view.xml) | 113 | guillaume |
 | [ref/drop_materialized_view.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/ref/drop_materialized_view.xml) | 114 | guillaume |
-| [wal.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/wal.xml) | 142 | julien2512 |
 | [ref/create_materialized_view.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/ref/create_materialized_view.xml) | 149 | guillaume |
 | [ref/create_event_trigger.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/ref/create_event_trigger.xml) | 163 | guillaume |
 | [ref/alter_materialized_view.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/ref/alter_materialized_view.xml) | 167 | guillaume |
@@ -116,3 +114,5 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/postgres-fdw.xml) | 348 | guillaume |
 | [bgworker.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/bgworker.xml) | 146 | rjuju |
 | [event-trigger.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/event-trigger.xml) | 610 | rjuju |
+| [wal.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/wal.xml) | 142 | julien2512 |
+| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/6953178ae2b3679219657902d5cb1b1236a3c9cc#postgresql/xfunc.xml) | 85 | julien2512 |
