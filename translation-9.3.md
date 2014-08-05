@@ -1,4 +1,4 @@
-# Traduction du manuel de PostgreSQL 9.2
+# Traduction du manuel de PostgreSQL 9.3
 
 ## Comment aider
 
