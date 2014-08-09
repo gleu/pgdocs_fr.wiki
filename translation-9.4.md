@@ -102,13 +102,13 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [file-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/file-fdw.xml) | 15 | |
 | [xindex.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/xindex.xml) | 13 | |
 | [ref/set_transaction.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/set_transaction.xml) | 13 | |
-| [array.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/array.xml) | 13 | |
-| [keywords.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/keywords.xml) | 11 | |
-| [information_schema.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/information_schema.xml) | 11 | |
-| [filelist.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/filelist.xml) | 11 | |
-| [docguide.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/docguide.xml) | 11 | |
-| [trigger.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/trigger.xml) | 10 | |
-| [ref/vacuum.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/vacuum.xml) | 10 | |
+| [array.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/array.xml) | 13 | rjuju |
+| [keywords.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/keywords.xml) | 11 | rjuju |
+| [information_schema.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/information_schema.xml) | 11 | rjuju |
+| [filelist.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/filelist.xml) | 11 | rjuju |
+| [docguide.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/docguide.xml) | 11 | rjuju |
+| [trigger.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/trigger.xml) | 10 | rjuju |
+| [ref/vacuum.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/vacuum.xml) | 10 | rjuju |
 
 ## Tableau des fichiers déjà traités
 
