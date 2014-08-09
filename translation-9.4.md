@@ -79,7 +79,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [extend.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/extend.xml) | 26 | |
 | [ref/create_table.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/create_table.xml) | 25 | |
 | [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/xfunc.xml) | 24 | |
-| [ref/vacuumdb.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/vacuumdb.xml) | 24 | |
+| [ref/vacuumdb.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/vacuumdb.xml) | 24 | rjuju |
 | [ref/create_trigger.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/create_trigger.xml) | 23 | |
 | [ref/pg_receivexlog.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/pg_receivexlog.xml) | 22 | |
 | [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/fdwhandler.xml) | 22 | |
