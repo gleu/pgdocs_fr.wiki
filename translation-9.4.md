@@ -92,16 +92,16 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [ref/createuser.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/createuser.xml) | 17 | |
 | [sources.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/sources.xml) | 16 | |
 | [ref/set.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/set.xml) | 16 | |
-| [ref/security_label.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/security_label.xml) | 16 | |
-| [ref/alter_extension.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/alter_extension.xml) | 16 | |
-| [ref/pg_dumpall.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/pg_dumpall.xml) | 15 | |
-| [ref/discard.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/discard.xml) | 15 | |
-| [ref/comment.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/comment.xml) | 15 | |
-| [pg_xlogdump.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pg_xlogdump.xml) | 15 | |
-| [mvcc.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/mvcc.xml) | 15 | |
-| [file-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/file-fdw.xml) | 15 | |
-| [xindex.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/xindex.xml) | 13 | |
-| [ref/set_transaction.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/set_transaction.xml) | 13 | |
+| [ref/security_label.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/security_label.xml) | 16 | rjuju |
+| [ref/alter_extension.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/alter_extension.xml) | 16 | rjuju |
+| [ref/pg_dumpall.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/pg_dumpall.xml) | 15 | rjuju |
+| [ref/discard.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/discard.xml) | 15 | rjuju |
+| [ref/comment.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/comment.xml) | 15 | rjuju |
+| [pg_xlogdump.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pg_xlogdump.xml) | 15 | rjuju |
+| [mvcc.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/mvcc.xml) | 15 | rjuju |
+| [file-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/file-fdw.xml) | 15 | rjuju |
+| [xindex.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/xindex.xml) | 13 | rjuju |
+| [ref/set_transaction.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/set_transaction.xml) | 13 | rjuju |
 | [array.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/array.xml) | 13 | rjuju |
 | [keywords.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/keywords.xml) | 11 | rjuju |
 | [information_schema.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/information_schema.xml) | 11 | rjuju |
