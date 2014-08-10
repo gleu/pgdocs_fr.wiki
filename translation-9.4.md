@@ -20,7 +20,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [config.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/config.xml) | 514 | |
 | [gin.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/gin.xml) | 407 | |
 | [xaggr.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/xaggr.xml) | 371 | |
-| [ref/pg_recvlogical.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/pg_recvlogical.xml) | 331 | |
+| [ref/pg_recvlogical.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/pg_recvlogical.xml) | 331 | rjuju |
 | [ref/create_aggregate.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/create_aggregate.xml) | 323 | |
 | [catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/catalogs.xml) | 247 | |
 | [plperl.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/plperl.xml) | 210 | |
