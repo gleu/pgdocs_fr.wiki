@@ -63,15 +63,15 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [pgstattuple.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgstattuple.xml) | 44 | |
 | [test-decoding.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/test-decoding.xml) | 43 | |
 | [rules.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/rules.xml) | 40 | |
-| [ref/copy.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/copy.xml) | 39 | |
-| [ref/refresh_materialized_view.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/refresh_materialized_view.xml) | 37 | |
-| [dfunc.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/dfunc.xml) | 37 | |
-| [backup.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/backup.xml) | 36 | |
-| [ref/explain.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/explain.xml) | 35 | |
-| [uuid-ossp.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/uuid-ossp.xml) | 34 | |
-| [ref/create_tablespace.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/create_tablespace.xml) | 34 | |
-| [pgupgrade.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgupgrade.xml) | 32 | |
-| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/maintenance.xml) | 30 | |
+| [ref/copy.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/copy.xml) | 39 | gleu |
+| [ref/refresh_materialized_view.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/refresh_materialized_view.xml) | 37 | gleu |
+| [dfunc.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/dfunc.xml) | 37 | gleu |
+| [backup.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/backup.xml) | 36 | gleu |
+| [ref/explain.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/explain.xml) | 35 | gleu |
+| [uuid-ossp.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/uuid-ossp.xml) | 34 | gleu |
+| [ref/create_tablespace.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/create_tablespace.xml) | 34 | gleu |
+| [pgupgrade.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgupgrade.xml) | 32 | gleu |
+| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/maintenance.xml) | 30 | gleu |
 | [storage.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/storage.xml) | 29 | gleu |
 | [sslinfo.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/sslinfo.xml) | 27 | gleu |
 | [indices.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/indices.xml) | 27 | gleu |
