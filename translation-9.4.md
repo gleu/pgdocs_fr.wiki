@@ -59,7 +59,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/auto-explain.xml) | 47 | rjuju |
 | [pgstattuple.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgstattuple.xml) | 44 | rjuju|
 | [test-decoding.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/test-decoding.xml) | 43 | rjuju |
-| [rules.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/rules.xml) | 40 | |
+| [rules.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/rules.xml) | 40 | rjuju |
 
 ## Tableau des fichiers déjà traités
 
