@@ -15,12 +15,10 @@ _Mon adresse mail : guillaume@lelarge.info._
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
 | [func.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/func.xml) | 1555 | |
-| [logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/logicaldecoding.xml) | 560 | rjuju |
 | [json.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/json.xml) | 533 | |
 | [config.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/config.xml) | 514 | |
 | [gin.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/gin.xml) | 407 | |
 | [xaggr.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/xaggr.xml) | 371 | |
-| [ref/pg_recvlogical.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/pg_recvlogical.xml) | 331 | rjuju |
 | [ref/create_aggregate.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/create_aggregate.xml) | 323 | |
 | [catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/catalogs.xml) | 247 | |
 | [plperl.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/plperl.xml) | 210 | |
@@ -49,7 +47,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [test-shm-mq.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/test-shm-mq.xml) | 72 | |
 | [pltcl.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pltcl.xml) | 72 | |
 | [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/runtime.xml) | 71 | |
-| [pgprewarm.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgprewarm.xml) | 69 | rjuju |
 | [queries.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/queries.xml) | 67 | |
 | [ref/alter_aggregate.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/alter_aggregate.xml) | 65 | |
 | [regress.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/regress.xml) | 62 | |
@@ -63,27 +60,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [pgstattuple.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgstattuple.xml) | 44 | |
 | [test-decoding.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/test-decoding.xml) | 43 | |
 | [rules.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/rules.xml) | 40 | |
-| [ref/copy.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/copy.xml) | 39 | gleu |
-| [ref/refresh_materialized_view.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/refresh_materialized_view.xml) | 37 | gleu |
-| [dfunc.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/dfunc.xml) | 37 | gleu |
-| [backup.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/backup.xml) | 36 | gleu |
-| [ref/explain.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/explain.xml) | 35 | gleu |
-| [uuid-ossp.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/uuid-ossp.xml) | 34 | gleu |
-| [ref/create_tablespace.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/create_tablespace.xml) | 34 | gleu |
-| [pgupgrade.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgupgrade.xml) | 32 | gleu |
-| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/maintenance.xml) | 30 | gleu |
-| [storage.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/storage.xml) | 29 | gleu |
-| [sslinfo.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/sslinfo.xml) | 27 | gleu |
-| [indices.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/indices.xml) | 27 | gleu |
-| [ref/pg_restore.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/pg_restore.xml) | 26 | gleu |
-| [extend.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/extend.xml) | 26 | gleu |
-| [ref/create_table.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/create_table.xml) | 25 | gleu |
-| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/xfunc.xml) | 24 | gleu |
-| [ref/create_trigger.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/create_trigger.xml) | 23 | gleu |
-| [ref/pg_receivexlog.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/pg_receivexlog.xml) | 22 | gleu |
-| [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/fdwhandler.xml) | 22 | gleu |
-| [plpython.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/plpython.xml) | 21 | gleu |
-| [pageinspect.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pageinspect.xml) | 21 | gleu |
 
 ## Tableau des fichiers déjà traités
 
@@ -122,3 +98,27 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [ref/createuser.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/createuser.xml) | 17 | rjuju |
 | [sources.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/sources.xml) | 16 | rjuju |
 | [ref/set.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/set.xml) | 16 | rjuju |
+| [logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/logicaldecoding.xml) | 560 | rjuju |
+| [ref/pg_recvlogical.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/pg_recvlogical.xml) | 331 | rjuju |
+| [pgprewarm.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgprewarm.xml) | 69 | rjuju |
+| [ref/copy.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/copy.xml) | 39 | gleu |
+| [ref/refresh_materialized_view.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/refresh_materialized_view.xml) | 37 | gleu |
+| [dfunc.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/dfunc.xml) | 37 | gleu |
+| [backup.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/backup.xml) | 36 | gleu |
+| [ref/explain.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/explain.xml) | 35 | gleu |
+| [uuid-ossp.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/uuid-ossp.xml) | 34 | gleu |
+| [ref/create_tablespace.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/create_tablespace.xml) | 34 | gleu |
+| [pgupgrade.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgupgrade.xml) | 32 | gleu |
+| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/maintenance.xml) | 30 | gleu |
+| [storage.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/storage.xml) | 29 | gleu |
+| [sslinfo.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/sslinfo.xml) | 27 | gleu |
+| [indices.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/indices.xml) | 27 | gleu |
+| [ref/pg_restore.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/pg_restore.xml) | 26 | gleu |
+| [extend.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/extend.xml) | 26 | gleu |
+| [ref/create_table.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/create_table.xml) | 25 | gleu |
+| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/xfunc.xml) | 24 | gleu |
+| [ref/create_trigger.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/create_trigger.xml) | 23 | gleu |
+| [ref/pg_receivexlog.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/pg_receivexlog.xml) | 22 | gleu |
+| [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/fdwhandler.xml) | 22 | gleu |
+| [plpython.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/plpython.xml) | 21 | gleu |
+| [pageinspect.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pageinspect.xml) | 21 | gleu |
