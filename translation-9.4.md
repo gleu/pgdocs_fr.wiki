@@ -40,13 +40,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/datatype.xml) | 94 | |
 | [pgstatstatements.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgstatstatements.xml) | 92 | |
 | [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/client-auth.xml) | 91 | |
-| [spi.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/spi.xml) | 88 | gleu |
-| [spgist.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/spgist.xml) | 87 | gleu |
-| [ref/pg_basebackup.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/pg_basebackup.xml) | 87 | gleu |
-| [ref/alter_tablespace.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/alter_tablespace.xml) | 75 | gleu |
-| [test-shm-mq.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/test-shm-mq.xml) | 72 | gleu |
-| [pltcl.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pltcl.xml) | 72 | gleu |
-| [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/runtime.xml) | 71 | gleu |
+| [test-shm-mq.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/test-shm-mq.xml) | 72 | |
 | [regress.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/regress.xml) | 62 | rjuju |
 | [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/postgres-fdw.xml) | 62 | rjuju|
 | [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/psql-ref.xml) | 61 | rjuju |
@@ -122,3 +116,9 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [rules.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/rules.xml) | 40 | gleu |
 | [queries.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/queries.xml) | 67 | gleu |
 | [ref/alter_aggregate.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/alter_aggregate.xml) | 65 | gleu |
+| [spi.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/spi.xml) | 88 | gleu |
+| [spgist.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/spgist.xml) | 87 | gleu |
+| [ref/pg_basebackup.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/pg_basebackup.xml) | 87 | gleu |
+| [ref/alter_tablespace.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/alter_tablespace.xml) | 75 | gleu |
+| [pltcl.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pltcl.xml) | 72 | gleu |
+| [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/runtime.xml) | 71 | gleu |
