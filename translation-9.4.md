@@ -39,8 +39,8 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/alter_table.xml) | 95 | |
 | [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/datatype.xml) | 94 | |
 | [pgstatstatements.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgstatstatements.xml) | 92 | |
-| [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/client-auth.xml) | 91 | |
-| [test-shm-mq.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/test-shm-mq.xml) | 72 | |
+| [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/client-auth.xml) | 91 | rjuju |
+| [test-shm-mq.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/test-shm-mq.xml) | 72 | rjuju |
 | [regress.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/regress.xml) | 62 | rjuju |
 | [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/postgres-fdw.xml) | 62 | rjuju|
 | [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/psql-ref.xml) | 61 | rjuju |
