@@ -28,11 +28,11 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [ref/select.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/select.xml) | 150 | |
 | [plpgsql.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/plpgsql.xml) | 143 | |
 | [lobj.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/lobj.xml) | 143 | |
-| [pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgbench.xml) | 139 | |
-| [ref/alter_system.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/alter_system.xml) | 125 | |
-| [monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/monitoring.xml) | 120 | |
-| [recovery-config.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/recovery-config.xml) | 114 | |
-| [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/syntax.xml) | 103 | |
+| [pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgbench.xml) | 139 | gleu |
+| [ref/alter_system.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/alter_system.xml) | 125 | gleu |
+| [monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/monitoring.xml) | 120 | gleu |
+| [recovery-config.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/recovery-config.xml) | 114 | gleu |
+| [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/syntax.xml) | 103 | gleu |
 | [bgworker.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/bgworker.xml) | 102 | rjuju |
 | [high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/high-availability.xml) | 97 | rjuju |
 | [installation.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/installation.xml) | 96 | rjuju |
