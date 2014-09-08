@@ -36,21 +36,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [bgworker.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/bgworker.xml) | 102 | rjuju |
 | [high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/high-availability.xml) | 97 | rjuju |
 | [installation.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/installation.xml) | 96 | rjuju |
-| [ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/alter_table.xml) | 95 | rjuju |
-| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/datatype.xml) | 94 | rjuju |
-| [pgstatstatements.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgstatstatements.xml) | 92 | rjuju |
-| [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/client-auth.xml) | 91 | rjuju |
-| [test-shm-mq.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/test-shm-mq.xml) | 72 | rjuju |
-| [regress.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/regress.xml) | 62 | rjuju |
 | [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/postgres-fdw.xml) | 62 | rjuju|
-| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/psql-ref.xml) | 61 | rjuju |
-| [ref/drop_aggregate.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/drop_aggregate.xml) | 58 | rjuju |
-| [perform.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/perform.xml) | 52 | rjuju |
-| [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/libpq.xml) | 51 | rjuju |
-| [pgcrypto.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgcrypto.xml) | 48 | rjuju |
-| [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/auto-explain.xml) | 47 | rjuju |
-| [pgstattuple.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgstattuple.xml) | 44 | rjuju|
-| [test-decoding.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/test-decoding.xml) | 43 | rjuju |
 
 ## Tableau des fichiers déjà traités
 
@@ -122,3 +108,17 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [ref/alter_tablespace.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/alter_tablespace.xml) | 75 | gleu |
 | [pltcl.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pltcl.xml) | 72 | gleu |
 | [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/runtime.xml) | 71 | gleu |
+| [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/client-auth.xml) | 91 | rjuju |
+| [test-shm-mq.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/test-shm-mq.xml) | 72 | rjuju |
+| [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/libpq.xml) | 51 | rjuju |
+| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/psql-ref.xml) | 61 | rjuju |
+| [ref/drop_aggregate.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/drop_aggregate.xml) | 58 | rjuju |
+| [perform.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/perform.xml) | 52 | rjuju |
+| [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/auto-explain.xml) | 47 | rjuju |
+| [pgcrypto.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgcrypto.xml) | 48 | rjuju |
+| [pgstattuple.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgstattuple.xml) | 44 | rjuju|
+| [test-decoding.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/test-decoding.xml) | 43 | rjuju |
+| [regress.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/regress.xml) | 62 | rjuju |
+| [pgstatstatements.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/pgstatstatements.xml) | 92 | rjuju |
+| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/datatype.xml) | 94 | rjuju |
+| [ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/ref/alter_table.xml) | 95 | rjuju |
