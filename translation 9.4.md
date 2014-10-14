@@ -15,7 +15,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
 | [func.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/func.xml) | 1555 | |
-| [config.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/config.xml) | 514 | gleu |
 | [gin.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/gin.xml) | 407 | |
 | [gist.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/gist.xml) | 178 | |
 | [bgworker.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/bgworker.xml) | 102 | rjuju |
@@ -122,3 +121,4 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/high-availability.xml) | 97 | rjuju |
 | [installation.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/installation.xml) | 96 | rjuju |
 | [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/postgres-fdw.xml) | 62 | rjuju|
+| [config.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/config.xml) | 514 | gleu |
