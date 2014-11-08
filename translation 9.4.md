@@ -32,7 +32,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [ref/discard.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/discard.xml) | 17 | |
 | [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/psql-ref.xml) | 15 | |
 | [ref/select.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/select.xml) | 3 | |
-| [release-9.4.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/release-9.4.xml) | 726 | |
 | [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/runtime.xml) | 33 | |
 | [typeconv.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/typeconv.xml) | 89 | |
 
