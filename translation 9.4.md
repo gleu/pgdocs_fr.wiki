@@ -32,6 +32,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/psql-ref.xml) | 15 | |
 | [ref/copy.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/copy.xml) | 10 | |
 | [ref/alter_system.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/alter_system.xml) | 9 | |
+| [ref/select.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/select.xml) | 3 | |
 | [ref/alter_materialized_view.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/alter_materialized_view.xml) | 2 | |
 
 ## Tableau des fichiers déjà traités
