@@ -22,18 +22,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [typeconv.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/typeconv.xml) | 89 | |
 | [ref/alter_foreign_table.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/alter_foreign_table.xml) | 46 | |
 | [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/auto-explain.xml) | 44 | |
-| [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/runtime.xml) | 33 | |
 | [pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/pgbench.xml) | 32 | |
-| [logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/logicaldecoding.xml) | 23 | gleu |
-| [ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/alter_table.xml) | 18 | gleu |
-| [ref/discard.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/discard.xml) | 17 | gleu |
-| [backup.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/backup.xml) | 15 | gleu |
-| [ref/alter_index.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/alter_index.xml) | 15 | gleu |
-| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/psql-ref.xml) | 15 | gleu |
-| [ref/copy.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/copy.xml) | 10 | gleu |
-| [ref/alter_system.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/alter_system.xml) | 9 | gleu |
-| [ref/select.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/select.xml) | 3 | gleu |
-| [ref/alter_materialized_view.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/alter_materialized_view.xml) | 2 | gleu |
 
 ## Tableau des fichiers déjà traités
 
@@ -138,3 +127,14 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [installation.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/installation.xml) | 96 | rjuju |
 | [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/postgres-fdw.xml) | 62 | rjuju|
 | [config.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/config.xml) | 514 | gleu |
+| [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/runtime.xml) | 33 | gleu |
+| [logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/logicaldecoding.xml) | 23 | gleu |
+| [ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/alter_table.xml) | 18 | gleu |
+| [ref/discard.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/discard.xml) | 17 | gleu |
+| [backup.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/backup.xml) | 15 | gleu |
+| [ref/alter_index.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/alter_index.xml) | 15 | gleu |
+| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/psql-ref.xml) | 15 | gleu |
+| [ref/copy.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/copy.xml) | 10 | gleu |
+| [ref/alter_system.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/alter_system.xml) | 9 | gleu |
+| [ref/select.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/select.xml) | 3 | gleu |
+| [ref/alter_materialized_view.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/alter_materialized_view.xml) | 2 | gleu |
