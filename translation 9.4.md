@@ -26,10 +26,10 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/datatype.xml) | 18 | |
 | [logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/logicaldecoding.xml) | 15 | |
 | [select.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/ref/select.xml) | 13 | |
-| [datetime.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/datetime.xml) | 6 | |
-| [perform.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/perform.xml) | 3 | |
-| [installation.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/installation.xml) | 3 | |
-| [json.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/json.xml) | 3 | |
+| [datetime.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/datetime.xml) | 6 | gleu |
+| [perform.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/perform.xml) | 3 | gleu |
+| [installation.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/installation.xml) | 3 | gleu |
+| [json.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/json.xml) | 3 | gleu |
 
 ## Tableau des fichiers déjà traités
 
