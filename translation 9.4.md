@@ -18,11 +18,18 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [gin.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/gin.xml) | 407 | |
 | [config.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/config.xml) | 224 | |
 | [gist.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/gist.xml) | 178 | |
+| [pg_recvlogical.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/ref/pg_recvlogical.xml) | 165 | |
+| [mvcc.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/mvcc.xml) | 150 | |
 | [bgworker.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/bgworker.xml) | 102 | rjuju |
-| [typeconv.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/typeconv.xml) | 89 | gleu |
-| [ref/alter_foreign_table.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/alter_foreign_table.xml) | 46 | gleu |
-| [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/auto-explain.xml) | 44 | gleu |
-| [pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/pgbench.xml) | 32 | gleu |
+| [alter_view.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/ref/alter_view.xml) | 30 | |
+| [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/syntax.xml) | 20 | |
+| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/datatype.xml) | 18 | |
+| [logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/logicaldecoding.xml) | 15 | |
+| [select.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/ref/select.xml) | 13 | |
+| [datetime.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/datetime.xml) | 6 | |
+| [perform.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/perform.xml) | 3 | |
+| [installation.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/installation.xml) | 3 | |
+| [json.xml](https://github.com/gleu/pgdocs_fr/commit/8d11b2e993ce95537703d54eaf6ac0f1d81d3c55#postgresql/json.xml) | 3 | |
 
 ## Tableau des fichiers déjà traités
 
@@ -138,3 +145,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [ref/alter_system.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/alter_system.xml) | 9 | gleu |
 | [ref/select.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/select.xml) | 3 | gleu |
 | [ref/alter_materialized_view.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/alter_materialized_view.xml) | 2 | gleu |
+| [typeconv.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/typeconv.xml) | 89 | gleu |
+| [ref/alter_foreign_table.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/ref/alter_foreign_table.xml) | 46 | gleu |
+| [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/auto-explain.xml) | 44 | gleu |
+| [pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/pgbench.xml) | 32 | gleu |
