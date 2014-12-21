@@ -16,9 +16,17 @@ _Mon adresse mail : guillaume@lelarge.info._
 | ------- | -------------------- | ---------- |
 | [func.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/func.xml) | 1555 | |
 | [gin.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/gin.xml) | 407 | |
-| [config.xml](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/config.xml) | 224 | |
+| [config.xml](https://github.com/gleu/pgdocs_fr/commit/861ea0cf8a999d9a33ad410fdae8173dc53fe4a3#postgresql/config.xml) | 304 | |
+| [config.xml-rc1](https://github.com/gleu/pgdocs_fr/commit/40ec2181aaafc1f24c9390331177269d5ee0d1e1#postgresql/config.xml) | 224 | |
 | [gist.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/gist.xml) | 178 | |
+| [queries.xml](https://github.com/gleu/pgdocs_fr/commit/861ea0cf8a999d9a33ad410fdae8173dc53fe4a3#postgresql/queries.xml) | 163 | |
 | [bgworker.xml](https://github.com/gleu/pgdocs_fr/commit/5a03d759de49c05c9a86f83f383044ea6579e914#postgresql/bgworker.xml) | 102 | rjuju |
+| [plpgsql.xml](https://github.com/gleu/pgdocs_fr/commit/861ea0cf8a999d9a33ad410fdae8173dc53fe4a3#postgresql/plpgsql.xml) | 25 | |
+| [ref/alter_system.xml](https://github.com/gleu/pgdocs_fr/commit/861ea0cf8a999d9a33ad410fdae8173dc53fe4a3#postgresql/ref/alter_system.xml) | 22 | |
+| [recovery-config.xml](https://github.com/gleu/pgdocs_fr/commit/861ea0cf8a999d9a33ad410fdae8173dc53fe4a3#postgresql/recovery-config.xml) | 7 | |
+| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/861ea0cf8a999d9a33ad410fdae8173dc53fe4a3#postgresql/datatype.xml) | 7 | |
+| [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/861ea0cf8a999d9a33ad410fdae8173dc53fe4a3#postgresql/libpq.xml) | 4 | |
+| [initdb.xml](https://github.com/gleu/pgdocs_fr/commit/861ea0cf8a999d9a33ad410fdae8173dc53fe4a3#postgresql/initdb.xml) | 3 | |
 
 ## Tableau des fichiers déjà traités
 
