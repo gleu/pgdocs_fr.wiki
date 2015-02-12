@@ -1,0 +1,94 @@
+# Traduction des manuel de PostgreSQL 9.4.1, 9.3.6, 9.2.10, 9.1.15 & 9.0.19
+
+## Comment aider
+
+* Choisir un fichier à traduire
+* Mettre son nom ou son pseudo dans la colonne Traducteur correspondant au fichier choisi
+* Récupérer le fichier sur le GIT (ou me le demander par mail)
+* Traduire les passages en anglais (le diff est disponible dans le tableau pour retrouver plus rapidement les parties à traduire)
+* Me renvoyer le fichier résultat.
+
+_Mon adresse mail : guillaume@lelarge.info._
+
+## Tableau des fichiers à mettre à jour
+
+### Version 9.0
+
+| Fichier | Nb lignes à traduire | Traducteur |
+| ------- | -------------------- | ---------- |
+| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/datatype.xml) | 25 | |
+| [datetime.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/datetime.xml) | 17 | |
+| [func.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/func.xml) | 122 | |
+| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/maintenance.xml) | 7 | |
+| [queries.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/queries.xml) | 102 | |
+| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/ref/psql-ref.xml) | 55 | |
+| [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/runtime.xml) | 15 | |
+| [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/syntax.xml) | 49 | |
+| [typeconv.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/typeconv.xml) | 87 | |
+| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/xfunc.xml) | 14 | |
+
+### Version 9.1
+
+| Fichier | Nb lignes à traduire | Traducteur |
+| ------- | -------------------- | ---------- |
+| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/datatype.xml) | 25 | |
+| [datetime.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/datetime.xml) | 17 | |
+| [func.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/func.xml) | 179 | |
+| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/maintenance.xml) | 7 | |
+| [queries.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/queries.xml) | 103 | |
+| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/ref/psql-ref.xml) | 53 | |
+| [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/runtime.xml) | 15 | |
+| [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/syntax.xml) | 49 | |
+| [typeconv.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/typeconv.xml) | 87 | |
+| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/xfunc.xml) | 14 | |
+
+### Version 9.2
+
+| Fichier | Nb lignes à traduire | Traducteur |
+| ------- | -------------------- | ---------- |
+| [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/auto-explain.xml) | 40 | |
+| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/datatype.xml) | 25 | |
+| [datetime.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/datetime.xml) | 17 | |
+| [func.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/func.xml) | 179 | |
+| [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/libpq.xml) | 5 | |
+| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/maintenance.xml) | 7 | |
+| [queries.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/queries.xml) | 103 | |
+| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/ref/psql-ref.xml) | 53 | |
+| [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/runtime.xml) | 15 | |
+| [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/syntax.xml) | 49 | |
+| [typeconv.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/typeconv.xml) | 86 | |
+| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/xfunc.xml) | 14 | |
+
+### Version 9.3
+
+| Fichier | Nb lignes à traduire | Traducteur |
+| ------- | -------------------- | ---------- |
+| [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/05ae08229e1264028cfe3a332e1284a5ec58b4fc#postgresql/auto-explain.xml) | 39 | |
+| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/05ae08229e1264028cfe3a332e1284a5ec58b4fc#postgresql/datatype.xml) | 25 | |
+| [datetime.xml](https://github.com/gleu/pgdocs_fr/commit/05ae08229e1264028cfe3a332e1284a5ec58b4fc#postgresql/datetime.xml) | 17 | |
+| [func.xml](https://github.com/gleu/pgdocs_fr/commit/05ae08229e1264028cfe3a332e1284a5ec58b4fc#postgresql/func.xml) | 182 | |
+| [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/05ae08229e1264028cfe3a332e1284a5ec58b4fc#postgresql/libpq.xml) | 5 | |
+| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/05ae08229e1264028cfe3a332e1284a5ec58b4fc#postgresql/maintenance.xml) | 7 | |
+| [queries.xml](https://github.com/gleu/pgdocs_fr/commit/05ae08229e1264028cfe3a332e1284a5ec58b4fc#postgresql/queries.xml) | 103 | |
+| [ref/copy.xml](https://github.com/gleu/pgdocs_fr/commit/05ae08229e1264028cfe3a332e1284a5ec58b4fc#postgresql/ref/copy.xml) | 8 | |
+| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/05ae08229e1264028cfe3a332e1284a5ec58b4fc#postgresql/ref/psql-ref.xml) | 53 | |
+| [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/05ae08229e1264028cfe3a332e1284a5ec58b4fc#postgresql/runtime.xml) | 4 | |
+| [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/05ae08229e1264028cfe3a332e1284a5ec58b4fc#postgresql/syntax.xml) | 49 | |
+| [typeconv.xml](https://github.com/gleu/pgdocs_fr/commit/05ae08229e1264028cfe3a332e1284a5ec58b4fc#postgresql/typeconv.xml) | 86 | |
+| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/05ae08229e1264028cfe3a332e1284a5ec58b4fc#postgresql/xfunc.xml) | 14 | |
+
+### Version 9.4
+
+| Fichier | Nb lignes à traduire | Traducteur |
+| ------- | -------------------- | ---------- |
+| [func.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/func.xml) | 49 | |
+| [json.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/json.xml) | 9 | |
+| [recovery-config.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/recovery-config.xml) | 5 | |
+| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/ref/psql-ref.xml) | 51 | |
+| [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/syntax.xml) | 28 | |
+| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/xfunc.xml) | 14 | |
+
+## Tableau des fichiers déjà traités
+
+| Fichier | Nb lignes à traduire | Traducteur |
+| ------- | -------------------- | ---------- |
