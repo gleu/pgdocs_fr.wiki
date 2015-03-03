@@ -29,13 +29,13 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 ### Version 9.1
 
-| Fichier | Nb lignes à traduire | Traducteur |
-| ------- | -------------------- | ---------- |
-| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/datatype.xml) | 25 | Anthony |
-| [datetime.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/datetime.xml) | 17 | Anthony |
-| [func.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/func.xml) | 179 | Anthony |
-| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/maintenance.xml) | 7 | Anthony |
-| [queries.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/queries.xml) | 103 | Anthony |
+| Fichier | Nb lignes à traduire | Traducteur | État |
+| ------- | -------------------- | ---------- |------|
+| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/datatype.xml) | 25 | Anthony | Relecture en cours |
+| [datetime.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/datetime.xml) | 17 | Anthony | Relecture en cours |
+| [func.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/func.xml) | 179 | Anthony | Relecture en cours |
+| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/maintenance.xml) | 7 | Anthony | Relecture en cours |
+| [queries.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/queries.xml) | 103 | Anthony | Relecture en cours |
 | [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/ref/psql-ref.xml) | 53 | |
 | [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/runtime.xml) | 15 | |
 | [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/syntax.xml) | 49 | |
@@ -44,15 +44,15 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 ### Version 9.2
 
-| Fichier | Nb lignes à traduire | Traducteur |
-| ------- | -------------------- | ---------- |
+| Fichier | Nb lignes à traduire | Traducteur | État |
+| ------- | -------------------- | ---------- |------|
 | [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/auto-explain.xml) | 40 | |
-| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/datatype.xml) | 25 | Anthony |
-| [datetime.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/datetime.xml) | 17 | Anthony |
-| [func.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/func.xml) | 179 | Anthony |
+| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/datatype.xml) | 25 | Anthony | En cours de relecture |
+| [datetime.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/datetime.xml) | 17 | Anthony | En cours de relecture |
+| [func.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/func.xml) | 179 | Anthony | En cours de relecture |
 | [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/libpq.xml) | 5 | |
-| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/maintenance.xml) | 7 | Anthony |
-| [queries.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/queries.xml) | 103 | Anthony |
+| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/maintenance.xml) | 7 | Anthony | En cours de relecture |
+| [queries.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/queries.xml) | 103 | Anthony | En cours de relecture |
 | [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/ref/psql-ref.xml) | 53 | |
 | [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/runtime.xml) | 15 | |
 | [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/syntax.xml) | 49 | |
@@ -61,8 +61,8 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 ### Version 9.3
 
-| Fichier | Nb lignes à traduire | Traducteur |
-| ------- | -------------------- | ---------- |
+| Fichier | Nb lignes à traduire | Traducteur | État |
+| ------- | -------------------- | ---------- |------|
 | [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/05ae08229e1264028cfe3a332e1284a5ec58b4fc#postgresql/auto-explain.xml) | 39 | |
 | [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/05ae08229e1264028cfe3a332e1284a5ec58b4fc#postgresql/datatype.xml) | 25 | Anthony |
 | [datetime.xml](https://github.com/gleu/pgdocs_fr/commit/05ae08229e1264028cfe3a332e1284a5ec58b4fc#postgresql/datetime.xml) | 17 | Anthony |
@@ -79,9 +79,9 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 ### Version 9.4
 
-| Fichier | Nb lignes à traduire | Traducteur |
-| ------- | -------------------- | ---------- |
-| [func.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/func.xml) | 49 | Anthony |
+| Fichier | Nb lignes à traduire | Traducteur | État |
+| ------- | -------------------- | ---------- |------|
+| [func.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/func.xml) | 49 | Anthony | En cours de relecture |
 | [json.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/json.xml) | 9 | |
 | [recovery-config.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/recovery-config.xml) | 5 | |
 | [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/ref/psql-ref.xml) | 51 | |
