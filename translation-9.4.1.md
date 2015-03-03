@@ -14,13 +14,13 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 ### Version 9.0
 
-| Fichier | Nb lignes à traduire | Traducteur |
-| ------- | -------------------- | ---------- |
-| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/datatype.xml) | 25 | Anthony |
-| [datetime.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/datetime.xml) | 17 | Anthony |
-| [func.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/func.xml) | 122 | Anthony |
-| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/maintenance.xml) | 7 | Anthony |
-| [queries.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/queries.xml) | 102 | Anthony |
+| Fichier | Nb lignes à traduire | Traducteur | État |
+| ------- | -------------------- | ---------- |------|
+| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/datatype.xml) | 25 | Anthony | Terminé |
+| [datetime.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/datetime.xml) | 17 | Anthony | Terminé |
+| [func.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/func.xml) | 122 | Anthony | Terminé |
+| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/maintenance.xml) | 7 | Anthony | Terminé |
+| [queries.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/queries.xml) | 102 | Anthony | Terminé |
 | [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/ref/psql-ref.xml) | 55 | |
 | [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/runtime.xml) | 15 | |
 | [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/acfa182043becb0063d28122d44f272aa6223868#postgresql/syntax.xml) | 49 | |
