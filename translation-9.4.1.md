@@ -36,11 +36,11 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [func.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/func.xml) | 179 | Anthony | Terminé |
 | [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/maintenance.xml) | 7 | Anthony | Terminé |
 | [queries.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/queries.xml) | 103 | Anthony | Terminé |
-| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/ref/psql-ref.xml) | 53 | |
-| [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/runtime.xml) | 15 | |
-| [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/syntax.xml) | 49 | |
-| [typeconv.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/typeconv.xml) | 87 | |
-| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/xfunc.xml) | 14 | |
+| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/ref/psql-ref.xml) | 53 | Guillaume | Terminé |
+| [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/runtime.xml) | 15 | Guillaume | Terminé |
+| [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/syntax.xml) | 49 | Guillaume | Terminé |
+| [typeconv.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/typeconv.xml) | 87 | Guillaume | Terminé |
+| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/a7d160cf66fd9c09d3f14e53b1bd0aa74cf72c91#postgresql/xfunc.xml) | 14 | Guillaume | Terminé |
 
 ### Version 9.2
 
