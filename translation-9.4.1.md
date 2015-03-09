@@ -46,18 +46,18 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 | Fichier | Nb lignes à traduire | Traducteur | État |
 | ------- | -------------------- | ---------- |------|
-| [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/auto-explain.xml) | 40 | |
+| [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/auto-explain.xml) | 40 | Guillaume |
 | [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/datatype.xml) | 25 | Anthony | Terminé |
 | [datetime.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/datetime.xml) | 17 | Anthony | Terminé |
 | [func.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/func.xml) | 179 | Anthony | Terminé |
-| [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/libpq.xml) | 5 | |
+| [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/libpq.xml) | 5 | Guillaume |
 | [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/maintenance.xml) | 7 | Anthony | Terminé |
 | [queries.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/queries.xml) | 103 | Anthony | Terminé |
-| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/ref/psql-ref.xml) | 53 | |
-| [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/runtime.xml) | 15 | |
-| [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/syntax.xml) | 49 | |
-| [typeconv.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/typeconv.xml) | 86 | |
-| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/xfunc.xml) | 14 | |
+| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/ref/psql-ref.xml) | 53 | Guillaume |
+| [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/runtime.xml) | 15 | Guillaume |
+| [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/syntax.xml) | 49 | Guillaume |
+| [typeconv.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/typeconv.xml) | 86 | Guillaume |
+| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/xfunc.xml) | 14 | Guillaume |
 
 ### Version 9.3
 
