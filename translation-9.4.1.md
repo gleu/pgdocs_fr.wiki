@@ -46,11 +46,11 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 | Fichier | Nb lignes à traduire | Traducteur | État |
 | ------- | -------------------- | ---------- |------|
-| [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/auto-explain.xml) | 40 | Guillaume |
+| [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/auto-explain.xml) | 40 | Guillaume | Terminé |
 | [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/datatype.xml) | 25 | Anthony | Terminé |
 | [datetime.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/datetime.xml) | 17 | Anthony | Terminé |
 | [func.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/func.xml) | 179 | Anthony | Terminé |
-| [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/libpq.xml) | 5 | Guillaume |
+| [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/libpq.xml) | 5 | Guillaume | Terminé |
 | [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/maintenance.xml) | 7 | Anthony | Terminé |
 | [queries.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/queries.xml) | 103 | Anthony | Terminé |
 | [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/053287962b7d62fd0f22433917c9517dd4621616#postgresql/ref/psql-ref.xml) | 53 | Guillaume | Terminé |
