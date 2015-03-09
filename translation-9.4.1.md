@@ -82,8 +82,8 @@ _Mon adresse mail : guillaume@lelarge.info._
 | Fichier | Nb lignes à traduire | Traducteur | État |
 | ------- | -------------------- | ---------- |------|
 | [func.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/func.xml) | 49 | Anthony | Terminé |
-| [json.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/json.xml) | 9 | |
-| [recovery-config.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/recovery-config.xml) | 5 | |
-| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/ref/psql-ref.xml) | 51 | |
-| [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/syntax.xml) | 28 | |
-| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/xfunc.xml) | 14 | |
+| [json.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/json.xml) | 9 | Guillaume | Terminé |
+| [recovery-config.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/recovery-config.xml) | 5 | Guillaume | Terminé |
+| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/ref/psql-ref.xml) | 51 | Guillaume | Terminé |
+| [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/syntax.xml) | 28 | Guillaume | Terminé |
+| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/692dc1d9f57c09799e273621f671b155db397b66#postgresql/xfunc.xml) | 14 | Guillaume | Terminé |
