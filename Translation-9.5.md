@@ -18,7 +18,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [install-windows.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/install-windows.xml) | 23 | |
 | [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/xfunc.xml) | 27 | |
 | [recovery-config.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/recovery-config.xml) | 33 | |
-| [trigger.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/trigger.xml) | 33 | |
+| [trigger.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/trigger.xml) | 33 | Éric |
 | [pgstatstatements.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/pgstatstatements.xml) | 39 | |
 | [rangetypes.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/rangetypes.xml) | 40 | |
 | [ref/create_domain.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/create_domain.xml) | 40 | |
