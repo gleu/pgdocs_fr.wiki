@@ -48,7 +48,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [plpgsql.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/plpgsql.xml) | 128 | Éric |
 | [pgstattuple.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/pgstattuple.xml) | 135 | Éric |
 | [storage.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/storage.xml) | 142 | |
-| [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/libpq.xml) | 170 | |
+| [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/libpq.xml) | 170 | Éric |
 | [queries.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/queries.xml) | 175 | Éric |
 | [ref/pgarchivecleanup.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/ref/pgarchivecleanup.xml) | 201 | |
 | [pageinspect.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/pageinspect.xml) | 205 | |
