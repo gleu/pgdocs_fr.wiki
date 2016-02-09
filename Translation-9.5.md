@@ -57,7 +57,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [custom-scan.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/custom-scan.xml) | 342 | |
 | [monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/monitoring.xml) | 342 | |
 | [config.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/config.xml) | 353 | |
-| [ddl.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/ddl.xml) | 429 | |
+| [ddl.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/ddl.xml) | 429 | Éric |
 | [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/fdwhandler.xml) | 436 | |
 | [ref/insert.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/insert.xml) | 492 | |
 | [catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/catalogs.xml) | 603 | |
