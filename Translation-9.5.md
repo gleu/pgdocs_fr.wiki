@@ -51,8 +51,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [config.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/config.xml) | 353 | |
 | [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/fdwhandler.xml) | 436 | |
 | [ref/insert.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/insert.xml) | 492 | Éric |
-| [catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/catalogs.xml) | 603 | Éric |
-| [ref/pgupgrade.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/ref/pgupgrade.xml) | 721 | Éric |
 
 ## Tableau des fichiers déjà traités
 
@@ -79,3 +77,5 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [ref/create_role.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/ref/create_role.xml) | 17 | gleu |
 | [install-windows.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/install-windows.xml) | 23 | gleu |
 | [recovery-config.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/recovery-config.xml) | 33 | gleu |
+| [catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/catalogs.xml) | 603 | Éric |
+| [ref/pgupgrade.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/ref/pgupgrade.xml) | 721 | Éric |
