@@ -14,8 +14,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| [rangetypes.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/rangetypes.xml) | 40 | |
-| [ref/create_domain.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/create_domain.xml) | 40 | |
 | [json.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/json.xml) | 42 | |
 | [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/client-auth.xml) | 46 | |
 | [ref/pg_dump.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/pg_dump.xml) | 50 | |
@@ -79,3 +77,5 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/catalogs.xml) | 603 | Éric |
 | [ref/pgupgrade.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/ref/pgupgrade.xml) | 721 | Éric |
 | [pgstatstatements.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/pgstatstatements.xml) | 39 | gleu |
+| [rangetypes.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/rangetypes.xml) | 40 | gleu |
+| [ref/create_domain.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/create_domain.xml) | 40 | gleu |
