@@ -14,10 +14,10 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/postgres-fdw.xml) | 85 | |
-| [ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/alter_table.xml) | 88 | |
-| [replication-origins.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/replication-origins.xml) | 97 | |
-| [xtypes.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/xtypes.xml) | 98 | |
+| [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/postgres-fdw.xml) | 85 | gleu |
+| [ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/alter_table.xml) | 88 | gleu |
+| [replication-origins.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/replication-origins.xml) | 97 | gleu |
+| [xtypes.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/xtypes.xml) | 98 | gleu |
 | [gist.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/gist.xml) | 103 | |
 | [ref/pgtestfsync.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/ref/pgtestfsync.xml) | 114 | |
 | [ref/create_foreign_table.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/create_foreign_table.xml) | 115 | |
