@@ -14,11 +14,11 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| [json.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/json.xml) | 42 | |
-| [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/client-auth.xml) | 46 | |
-| [ref/pg_dump.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/pg_dump.xml) | 50 | |
-| [ref/create_index.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/create_index.xml) | 51 | |
-| [wal.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/wal.xml) | 51 | |
+| [json.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/json.xml) | 42 | gleu |
+| [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/client-auth.xml) | 46 | gleu |
+| [ref/pg_dump.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/pg_dump.xml) | 50 | gleu |
+| [ref/create_index.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/create_index.xml) | 51 | gleu |
+| [wal.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/wal.xml) | 51 | gleu |
 | [ref/update.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/update.xml) | 60 | |
 | [tsm-system-rows.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/tsm-system-rows.xml) | 64 | |
 | [tsm-system-time.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/tsm-system-time.xml) | 66 | |
