@@ -24,11 +24,11 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [tsm-system-time.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/tsm-system-time.xml) | 66 | gleu |
 | [syntax.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/syntax.xml) | 71 | gleu |
 | [ref/alter_foreign_table.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/alter_foreign_table.xml) | 74 | gleu |
-| [user-manag.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/user-manag.xml) | 74 | |
-| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/datatype.xml) | 76 | |
-| [mvcc.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/mvcc.xml) | 77 | |
-| [ref/pg_receivexlog.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/pg_receivexlog.xml) | 77 | |
-| [ref/create_table.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/create_table.xml) | 80 | |
+| [user-manag.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/user-manag.xml) | 74 | gleu |
+| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/datatype.xml) | 76 | gleu |
+| [mvcc.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/mvcc.xml) | 77 | gleu |
+| [ref/pg_receivexlog.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/pg_receivexlog.xml) | 77 | gleu |
+| [ref/create_table.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/create_table.xml) | 80 | gleu |
 | [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/postgres-fdw.xml) | 85 | |
 | [ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/alter_table.xml) | 88 | |
 | [replication-origins.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/replication-origins.xml) | 97 | |
