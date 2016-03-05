@@ -14,7 +14,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| [ref/select.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/select.xml) | 116 | gleu |
 | [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/psql-ref.xml) | 118 | |
 | [storage.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/storage.xml) | 142 | |
 | [ref/pgarchivecleanup.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/ref/pgarchivecleanup.xml) | 201 | |
@@ -22,7 +21,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [ref/pgtesttiming.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/pgtesttiming.xml) | 302 | |
 | [tablesample-method.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/tablesample-method.xml) | 302 | |
 | [custom-scan.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/custom-scan.xml) | 342 | Éric |
-| [monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/monitoring.xml) | 342 | Éric |
 
 ## Tableau des fichiers déjà traités
 
@@ -79,3 +77,5 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [ref/pgtestfsync.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/ref/pgtestfsync.xml) | 114 | gleu |
 | [ref/create_foreign_table.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/create_foreign_table.xml) | 115 | gleu |
 | [config.xml](https://github.com/gleu/pgdocs_fr/commit/363ecec73bb8e85672d04868aef76ccd0fe0485f#postgresql/config.xml) | 353 | Éric |
+| [ref/select.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/ref/select.xml) | 116 | gleu |
+| [monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/ca99907170ea0c7b3f1de5fa63f0c22b3fcc4136#postgresql/monitoring.xml) | 342 | Éric |
