@@ -1,0 +1,91 @@
+# Traduction du manuel de PostgreSQL 9.6
+
+## Comment aider
+
+* Choisir un fichier à traduire
+* Mettre son nom ou son pseudo dans la colonne Traducteur correspondant au fichier choisi
+* Récupérer le fichier sur le GIT (ou me le demander par mail)
+* Traduire les passages en anglais (le diff est disponible dans le tableau pour retrouver plus rapidement les parties à traduire)
+* Me renvoyer le fichier résultat.
+
+_Mon adresse mail : guillaume@lelarge.info._
+
+## Tableau des fichiers à mettre à jour
+
+| Fichier | Nb lignes à traduire | Traducteur |
+| ------- | -------------------- | ---------- |
+| [ecpg.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ecpg.xml) | 1 | |
+| [ref/notify.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/notify.xml) | 5 | |
+| [unaccent.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/unaccent.xml) | 6 | |
+| [ref/pg_rewind.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_rewind.xml) | 7 | |
+| [tablefunc.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/tablefunc.xml) | 8 | |
+| [docguide.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/docguide.xml) | 9 | |
+| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/xfunc.xml) | 9 | |
+| [ref/copy.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/copy.xml) | 11 | |
+| [wal.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/wal.xml) | 11 | |
+| [ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_table.xml) | 12 | |
+| [pgcrypto.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pgcrypto.xml) | 13 | |
+| [ref/create_table.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_table.xml) | 14 | |
+| [storage.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/storage.xml) | 16 | |
+| [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/auto-explain.xml) | 17 | |
+| [ref/alter_materialized_view.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_materialized_view.xml) | 17 | |
+| [gin.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/gin.xml) | 18 | |
+| [sslinfo.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/sslinfo.xml) | 19 | |
+| [ref/alter_trigger.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_trigger.xml) | 20 | |
+| [ref/alter_index.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_index.xml) | 21 | |
+| [ref/pg_dump.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_dump.xml) | 21 | |
+| [ref/pg_basebackup.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_basebackup.xml) | 24 | |
+| [array.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/array.xml) | 27 | |
+| [ref/postgres-ref.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/postgres-ref.xml) | 28 | |
+| [installation.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/installation.xml) | 29 | |
+| [ref/select.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/select.xml) | 30 | |
+| [mvcc.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/mvcc.xml) | 31 | |
+| [spgist.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/spgist.xml) | 31 | |
+| [ref/alter_function.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_function.xml) | 32 | |
+| [ref/alter_operator.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_operator.xml) | 32 | |
+| [protocol.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/protocol.xml) | 38 | |
+| [ref/create_function.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_function.xml) | 38 | |
+| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/datatype.xml) | 40 | |
+| [extend.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/extend.xml) | 41 | |
+| [custom-scan.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/custom-scan.xml) | 42 | |
+| [ref/create_extension.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_extension.xml) | 42 | |
+| [ref/pg_restore.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_restore.xml) | 42 | |
+| [logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/logicaldecoding.xml) | 43 | |
+| [plpython.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/plpython.xml) | 47 | |
+| [user-manag.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/user-manag.xml) | 51 | |
+| [gist.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/gist.xml) | 52 | |
+| [pageinspect.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pageinspect.xml) | 52 | |
+| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/maintenance.xml) | 57 | |
+| [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/runtime.xml) | 62 | |
+| [pltcl.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pltcl.xml) | 73 | |
+| [high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/high-availability.xml) | 76 | |
+| [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/postgres-fdw.xml) | 78 | |
+| [bgworker.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/bgworker.xml) | 84 | |
+| [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/libpq.xml) | 92 | |
+| [ref/create_aggregate.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_aggregate.xml) | 101 | |
+| [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/client-auth.xml) | 108 | |
+| [pgvisibility.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pgvisibility.xml) | 111 | |
+| [ref/drop_access_method.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/drop_access_method.xml) | 113 | |
+| [sources.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/sources.xml) | 114 | |
+| [pgtrgm.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pgtrgm.xml) | 120 | |
+| [ref/create_access_method.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_access_method.xml) | 121 | |
+| [backup.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/backup.xml) | 142 | |
+| [indexam.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/indexam.xml) | 142 | |
+| [generic-wal.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/generic-wal.xml) | 161 | |
+| [ref/pg_resetxlog.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_resetxlog.xml) | 170 | |
+| [indices.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/indices.xml) | 190 | |
+| [bloom.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/bloom.xml) | 223 | |
+| [cube.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/cube.xml) | 242 | |
+| [catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/catalogs.xml) | 267 | |
+| [textsearch.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/textsearch.xml) | 288 | |
+| [ref/pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pgbench.xml) | 310 | |
+| [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/fdwhandler.xml) | 342 | |
+| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/psql-ref.xml) | 356 | |
+| [config.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/config.xml) | 501 | |
+| [monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/monitoring.xml) | 850 | |
+| [func.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/func.xml) | 1052 | |
+
+## Tableau des fichiers déjà traités
+
+| Fichier | Nb lignes à traduire | Traducteur |
+| ------- | -------------------- | ---------- |
