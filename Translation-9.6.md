@@ -14,10 +14,10 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| [ecpg.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ecpg.xml) | 1 | |
-| [ref/notify.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/notify.xml) | 5 | |
-| [unaccent.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/unaccent.xml) | 6 | |
-| [ref/pg_rewind.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_rewind.xml) | 7 | |
+| [ecpg.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ecpg.xml) | 1 | gleu |
+| [ref/notify.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/notify.xml) | 5 | gleu |
+| [unaccent.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/unaccent.xml) | 6 | gleu |
+| [ref/pg_rewind.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_rewind.xml) | 7 | gleu |
 | [tablefunc.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/tablefunc.xml) | 8 | |
 | [docguide.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/docguide.xml) | 9 | |
 | [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/xfunc.xml) | 9 | |
