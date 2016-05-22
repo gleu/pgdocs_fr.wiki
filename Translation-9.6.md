@@ -33,25 +33,25 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [sslinfo.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/sslinfo.xml) | 19 | gleu |
 | [ref/alter_trigger.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_trigger.xml) | 20 | gleu |
 | [ref/alter_index.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_index.xml) | 21 | gleu |
-| [ref/pg_dump.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_dump.xml) | 21 | |
+| [ref/pg_dump.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_dump.xml) | 21 | gleu |
 | [ref/pg_basebackup.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_basebackup.xml) | 24 | gleu |
 | [array.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/array.xml) | 27 | gleu |
 | [ref/postgres-ref.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/postgres-ref.xml) | 28 | gleu |
 | [installation.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/installation.xml) | 29 | gleu |
-| [ref/select.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/select.xml) | 30 | |
-| [mvcc.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/mvcc.xml) | 31 | |
-| [spgist.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/spgist.xml) | 31 | |
-| [ref/alter_function.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_function.xml) | 32 | |
-| [ref/alter_operator.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_operator.xml) | 32 | |
-| [protocol.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/protocol.xml) | 38 | |
-| [ref/create_function.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_function.xml) | 38 | |
-| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/datatype.xml) | 40 | |
-| [extend.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/extend.xml) | 41 | |
-| [custom-scan.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/custom-scan.xml) | 42 | |
-| [ref/create_extension.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_extension.xml) | 42 | |
-| [ref/pg_restore.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_restore.xml) | 42 | |
-| [logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/logicaldecoding.xml) | 43 | |
-| [plpython.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/plpython.xml) | 47 | |
+| [ref/select.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/select.xml) | 30 | gleu |
+| [mvcc.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/mvcc.xml) | 31 | gleu |
+| [spgist.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/spgist.xml) | 31 | gleu |
+| [ref/alter_function.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_function.xml) | 32 | gleu |
+| [ref/alter_operator.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_operator.xml) | 32 | gleu |
+| [protocol.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/protocol.xml) | 38 | gleu |
+| [ref/create_function.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_function.xml) | 38 | gleu |
+| [datatype.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/datatype.xml) | 40 | gleu |
+| [extend.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/extend.xml) | 41 | gleu |
+| [custom-scan.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/custom-scan.xml) | 42 | gleu |
+| [ref/create_extension.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_extension.xml) | 42 | gleu |
+| [ref/pg_restore.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_restore.xml) | 42 | gleu |
+| [logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/logicaldecoding.xml) | 43 | gleu |
+| [plpython.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/plpython.xml) | 47 | gleu |
 | [user-manag.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/user-manag.xml) | 51 | |
 | [gist.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/gist.xml) | 52 | |
 | [pageinspect.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pageinspect.xml) | 52 | |
