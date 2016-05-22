@@ -24,20 +24,20 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [ref/copy.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/copy.xml) | 11 | gleu |
 | [wal.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/wal.xml) | 11 | gleu |
 | [ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_table.xml) | 12 | gleu |
-| [pgcrypto.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pgcrypto.xml) | 13 | |
-| [ref/create_table.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_table.xml) | 14 | |
-| [storage.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/storage.xml) | 16 | |
-| [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/auto-explain.xml) | 17 | |
-| [ref/alter_materialized_view.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_materialized_view.xml) | 17 | |
-| [gin.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/gin.xml) | 18 | |
-| [sslinfo.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/sslinfo.xml) | 19 | |
-| [ref/alter_trigger.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_trigger.xml) | 20 | |
-| [ref/alter_index.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_index.xml) | 21 | |
+| [pgcrypto.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pgcrypto.xml) | 13 | gleu |
+| [ref/create_table.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_table.xml) | 14 | gleu |
+| [storage.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/storage.xml) | 16 | gleu |
+| [auto-explain.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/auto-explain.xml) | 17 | gleu |
+| [ref/alter_materialized_view.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_materialized_view.xml) | 17 | gleu |
+| [gin.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/gin.xml) | 18 | gleu |
+| [sslinfo.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/sslinfo.xml) | 19 | gleu |
+| [ref/alter_trigger.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_trigger.xml) | 20 | gleu |
+| [ref/alter_index.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_index.xml) | 21 | gleu |
 | [ref/pg_dump.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_dump.xml) | 21 | |
-| [ref/pg_basebackup.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_basebackup.xml) | 24 | |
-| [array.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/array.xml) | 27 | |
-| [ref/postgres-ref.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/postgres-ref.xml) | 28 | |
-| [installation.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/installation.xml) | 29 | |
+| [ref/pg_basebackup.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_basebackup.xml) | 24 | gleu |
+| [array.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/array.xml) | 27 | gleu |
+| [ref/postgres-ref.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/postgres-ref.xml) | 28 | gleu |
+| [installation.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/installation.xml) | 29 | gleu |
 | [ref/select.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/select.xml) | 30 | |
 | [mvcc.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/mvcc.xml) | 31 | |
 | [spgist.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/spgist.xml) | 31 | |
