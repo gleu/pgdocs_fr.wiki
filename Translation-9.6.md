@@ -18,12 +18,12 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [ref/notify.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/notify.xml) | 5 | gleu |
 | [unaccent.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/unaccent.xml) | 6 | gleu |
 | [ref/pg_rewind.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_rewind.xml) | 7 | gleu |
-| [tablefunc.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/tablefunc.xml) | 8 | |
-| [docguide.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/docguide.xml) | 9 | |
-| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/xfunc.xml) | 9 | |
-| [ref/copy.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/copy.xml) | 11 | |
-| [wal.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/wal.xml) | 11 | |
-| [ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_table.xml) | 12 | |
+| [tablefunc.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/tablefunc.xml) | 8 | gleu |
+| [docguide.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/docguide.xml) | 9 | gleu |
+| [xfunc.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/xfunc.xml) | 9 | gleu |
+| [ref/copy.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/copy.xml) | 11 | gleu |
+| [wal.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/wal.xml) | 11 | gleu |
+| [ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/alter_table.xml) | 12 | gleu |
 | [pgcrypto.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pgcrypto.xml) | 13 | |
 | [ref/create_table.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_table.xml) | 14 | |
 | [storage.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/storage.xml) | 16 | |
