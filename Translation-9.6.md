@@ -14,11 +14,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| [mvcc.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/mvcc.xml) | 31 | gleu |
-| [ref/create_function.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_function.xml) | 38 | gleu |
-| [ref/pg_restore.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_restore.xml) | 42 | gleu |
-| [logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/logicaldecoding.xml) | 43 | gleu |
-| [plpython.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/plpython.xml) | 47 | gleu |
 | [user-manag.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/user-manag.xml) | 51 | |
 | [gist.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/gist.xml) | 52 | |
 | [pageinspect.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pageinspect.xml) | 52 | |
@@ -89,3 +84,8 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [extend.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/extend.xml) | 41 | gleu |
 | [custom-scan.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/custom-scan.xml) | 42 | gleu |
 | [ref/create_extension.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_extension.xml) | 42 | gleu |
+| [mvcc.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/mvcc.xml) | 31 | gleu |
+| [ref/create_function.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_function.xml) | 38 | gleu |
+| [ref/pg_restore.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_restore.xml) | 42 | gleu |
+| [logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/logicaldecoding.xml) | 43 | gleu |
+| [plpython.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/plpython.xml) | 47 | gleu |
