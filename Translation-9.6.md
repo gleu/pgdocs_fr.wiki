@@ -16,7 +16,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | ------- | -------------------- | ---------- |
 | [gist.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/gist.xml) | 52 | |
 | [pageinspect.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pageinspect.xml) | 52 | gleu |
-| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/maintenance.xml) | 57 | |
+| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/maintenance.xml) | 57 | gleu |
 | [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/runtime.xml) | 62 | |
 | [pltcl.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pltcl.xml) | 73 | |
 | [high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/high-availability.xml) | 76 | |
