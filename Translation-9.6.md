@@ -15,14 +15,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
 | [gist.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/gist.xml) | 52 | |
-| [pageinspect.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pageinspect.xml) | 52 | gleu |
-| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/maintenance.xml) | 57 | gleu |
-| [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/runtime.xml) | 62 | gleu |
-| [pltcl.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pltcl.xml) | 73 | gleu |
 | [high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/high-availability.xml) | 76 | |
-| [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/postgres-fdw.xml) | 78 | gleu |
-| [bgworker.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/bgworker.xml) | 84 | gleu |
-| [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/libpq.xml) | 92 | gleu |
 | [ref/create_aggregate.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_aggregate.xml) | 101 | |
 | [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/client-auth.xml) | 108 | |
 | [pgvisibility.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pgvisibility.xml) | 111 | |
@@ -89,3 +82,10 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/logicaldecoding.xml) | 43 | gleu |
 | [plpython.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/plpython.xml) | 47 | gleu |
 | [user-manag.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/user-manag.xml) | 51 | Stefan |
+| [pageinspect.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pageinspect.xml) | 52 | gleu |
+| [maintenance.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/maintenance.xml) | 57 | gleu |
+| [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/runtime.xml) | 62 | gleu |
+| [pltcl.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pltcl.xml) | 73 | gleu |
+| [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/postgres-fdw.xml) | 78 | gleu |
+| [bgworker.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/bgworker.xml) | 84 | gleu |
+| [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/libpq.xml) | 92 | gleu |
