@@ -20,9 +20,9 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [runtime.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/runtime.xml) | 62 | gleu |
 | [pltcl.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pltcl.xml) | 73 | gleu |
 | [high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/high-availability.xml) | 76 | |
-| [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/postgres-fdw.xml) | 78 | |
-| [bgworker.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/bgworker.xml) | 84 | |
-| [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/libpq.xml) | 92 | |
+| [postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/postgres-fdw.xml) | 78 | gleu |
+| [bgworker.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/bgworker.xml) | 84 | gleu |
+| [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/libpq.xml) | 92 | gleu |
 | [ref/create_aggregate.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_aggregate.xml) | 101 | |
 | [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/client-auth.xml) | 108 | |
 | [pgvisibility.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pgvisibility.xml) | 111 | |
