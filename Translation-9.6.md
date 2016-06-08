@@ -17,7 +17,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [gist.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/gist.xml) | 52 | |
 | [high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/high-availability.xml) | 76 | gleu |
 | [ref/create_aggregate.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_aggregate.xml) | 101 | gleu |
-| [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/client-auth.xml) | 108 | |
+| [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/client-auth.xml) | 108 | gleu |
 | [pgvisibility.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pgvisibility.xml) | 111 | |
 | [ref/drop_access_method.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/drop_access_method.xml) | 113 | |
 | [sources.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/sources.xml) | 114 | |
