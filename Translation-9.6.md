@@ -23,7 +23,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [sources.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/sources.xml) | 114 | |
 | [pgtrgm.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pgtrgm.xml) | 120 | |
 | [ref/create_access_method.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_access_method.xml) | 121 | |
-| [backup.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/backup.xml) | 142 | |
+| [backup.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/backup.xml) | 142 | Stefan |
 | [indexam.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/indexam.xml) | 142 | |
 | [generic-wal.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/generic-wal.xml) | 161 | |
 | [ref/pg_resetxlog.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_resetxlog.xml) | 170 | |
