@@ -26,10 +26,10 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [indexam.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/indexam.xml) | 142 | gleu |
 | [generic-wal.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/generic-wal.xml) | 161 | |
 | [ref/pg_resetxlog.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_resetxlog.xml) | 170 | |
-| [indices.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/indices.xml) | 190 | |
+| [indices.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/indices.xml) | 190 | gleu |
 | [bloom.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/bloom.xml) | 223 | |
 | [cube.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/cube.xml) | 242 | |
-| [catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/catalogs.xml) | 267 | |
+| [catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/catalogs.xml) | 267 | gleu |
 | [textsearch.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/textsearch.xml) | 288 | |
 | [ref/pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pgbench.xml) | 310 | |
 | [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/fdwhandler.xml) | 342 | |
