@@ -21,7 +21,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [cube.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/cube.xml) | 242 | |
 | [textsearch.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/textsearch.xml) | 288 | |
 | [ref/pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pgbench.xml) | 310 | |
-| [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/fdwhandler.xml) | 342 | |
+| [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/fdwhandler.xml) | 342 | gleu |
 | [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/psql-ref.xml) | 356 | |
 | [config.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/config.xml) | 501 | |
 | [monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/monitoring.xml) | 850 | |
