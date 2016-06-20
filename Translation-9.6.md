@@ -14,22 +14,11 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| [gist.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/gist.xml) | 52 | gleu |
-| [high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/high-availability.xml) | 76 | gleu |
-| [ref/create_aggregate.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_aggregate.xml) | 101 | gleu |
-| [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/client-auth.xml) | 108 | gleu |
-| [pgvisibility.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pgvisibility.xml) | 111 | superette |
 | [ref/drop_access_method.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/drop_access_method.xml) | 113 | |
-| [sources.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/sources.xml) | 114 | gleu |
-| [pgtrgm.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pgtrgm.xml) | 120 | gleu |
 | [ref/create_access_method.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_access_method.xml) | 121 | |
-| [indexam.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/indexam.xml) | 142 | gleu |
 | [generic-wal.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/generic-wal.xml) | 161 | |
 | [ref/pg_resetxlog.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_resetxlog.xml) | 170 | |
-| [indices.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/indices.xml) | 190 | gleu |
-| [bloom.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/bloom.xml) | 223 | superette |
 | [cube.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/cube.xml) | 242 | |
-| [catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/catalogs.xml) | 267 | gleu |
 | [textsearch.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/textsearch.xml) | 288 | |
 | [ref/pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pgbench.xml) | 310 | |
 | [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/fdwhandler.xml) | 342 | |
@@ -89,3 +78,14 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [bgworker.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/bgworker.xml) | 84 | gleu |
 | [libpq.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/libpq.xml) | 92 | gleu |
 | [backup.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/backup.xml) | 142 | Stefan |
+| [gist.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/gist.xml) | 52 | gleu |
+| [high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/high-availability.xml) | 76 | gleu |
+| [ref/create_aggregate.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_aggregate.xml) | 101 | gleu |
+| [client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/client-auth.xml) | 108 | gleu |
+| [pgvisibility.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pgvisibility.xml) | 111 | superette |
+| [sources.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/sources.xml) | 114 | gleu |
+| [pgtrgm.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/pgtrgm.xml) | 120 | gleu |
+| [indexam.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/indexam.xml) | 142 | gleu |
+| [indices.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/indices.xml) | 190 | gleu |
+| [bloom.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/bloom.xml) | 223 | superette |
+| [catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/catalogs.xml) | 267 | gleu |
