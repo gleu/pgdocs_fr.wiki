@@ -16,7 +16,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | ------- | -------------------- | ---------- |
 | [ref/drop_access_method.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/drop_access_method.xml) | 113 | |
 | [ref/create_access_method.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/create_access_method.xml) | 121 | |
-| [generic-wal.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/generic-wal.xml) | 161 | |
+| [generic-wal.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/generic-wal.xml) | 161 | superette|
 | [ref/pg_resetxlog.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_resetxlog.xml) | 170 | |
 | [cube.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/cube.xml) | 242 | |
 | [textsearch.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/textsearch.xml) | 288 | |
