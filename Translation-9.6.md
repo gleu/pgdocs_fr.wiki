@@ -19,7 +19,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [generic-wal.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/generic-wal.xml) | 161 | superette|
 | [ref/pg_resetxlog.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_resetxlog.xml) | 170 | |
 | [cube.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/cube.xml) | 242 | |
-| [textsearch.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/textsearch.xml) | 288 | |
+| [textsearch.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/textsearch.xml) | 288 | mtl |
 | [ref/pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pgbench.xml) | 310 | |
 | [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/fdwhandler.xml) | 342 | gleu |
 | [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/psql-ref.xml) | 356 | |
