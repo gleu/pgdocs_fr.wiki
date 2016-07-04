@@ -14,10 +14,10 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| [plpgsql.xml](https://github.com/gleu/pgdocs_fr/commit/0b7e7189f5f8b5fbb04230684598fe4104742767#postgresql/plpgsql.xml) | 29 | |
-| [ref/prepare.xml](https://github.com/gleu/pgdocs_fr/commit/0b7e7189f5f8b5fbb04230684598fe4104742767#postgresql/ref/prepare.xml) | 30 | |
-| [pgvisibility.xml](https://github.com/gleu/pgdocs_fr/commit/0b7e7189f5f8b5fbb04230684598fe4104742767#postgresql/pgvisibility.xml) | 50 | |
-| [bloom.xml](https://github.com/gleu/pgdocs_fr/commit/0b7e7189f5f8b5fbb04230684598fe4104742767#postgresql/bloom.xml) | 148 | |
+| [plpgsql.xml](https://github.com/gleu/pgdocs_fr/commit/0b7e7189f5f8b5fbb04230684598fe4104742767#postgresql/plpgsql.xml) | 29 | gleu |
+| [ref/prepare.xml](https://github.com/gleu/pgdocs_fr/commit/0b7e7189f5f8b5fbb04230684598fe4104742767#postgresql/ref/prepare.xml) | 30 | gleu |
+| [pgvisibility.xml](https://github.com/gleu/pgdocs_fr/commit/0b7e7189f5f8b5fbb04230684598fe4104742767#postgresql/pgvisibility.xml) | 50 | gleu |
+| [bloom.xml](https://github.com/gleu/pgdocs_fr/commit/0b7e7189f5f8b5fbb04230684598fe4104742767#postgresql/bloom.xml) | 148 | gleu |
 | [generic-wal.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/generic-wal.xml) | 161 | superette|
 | [ref/pg_resetxlog.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pg_resetxlog.xml) | 170 | |
 | [cube.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/cube.xml) | 242 | |
