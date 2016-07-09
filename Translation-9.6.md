@@ -22,7 +22,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/fdwhandler.xml) | 342 | gleu |
 | [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/psql-ref.xml) | 356 | |
 | [config.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/config.xml) | 501 | |
-| [monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/monitoring.xml) | 850 | |
+| [monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/monitoring.xml) | 850 | gleu |
 | [func.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/func.xml) | 1052 | gleu |
 
 ## Tableau des fichiers déjà traités
