@@ -19,11 +19,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [cube.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/cube.xml) | 242 | |
 | [textsearch.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/textsearch.xml) | 288 | mtl |
 | [ref/pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pgbench.xml) | 310 | |
-| [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/fdwhandler.xml) | 342 | gleu |
 | [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/psql-ref.xml) | 356 | |
-| [config.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/config.xml) | 501 | |
-| [monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/monitoring.xml) | 850 | gleu |
-| [func.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/func.xml) | 1052 | gleu |
 
 ## Tableau des fichiers déjà traités
 
@@ -93,3 +89,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [ref/prepare.xml](https://github.com/gleu/pgdocs_fr/commit/0b7e7189f5f8b5fbb04230684598fe4104742767#postgresql/ref/prepare.xml) | 30 | gleu |
 | [pgvisibility.xml](https://github.com/gleu/pgdocs_fr/commit/0b7e7189f5f8b5fbb04230684598fe4104742767#postgresql/pgvisibility.xml) | 50 | gleu |
 | [bloom.xml](https://github.com/gleu/pgdocs_fr/commit/0b7e7189f5f8b5fbb04230684598fe4104742767#postgresql/bloom.xml) | 148 | gleu |
+| [fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/fdwhandler.xml) | 342 | gleu |
+| [config.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/config.xml) | 501 | gleu |
+| [monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/monitoring.xml) | 850 | gleu |
+| [func.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/func.xml) | 1052 | gleu |
