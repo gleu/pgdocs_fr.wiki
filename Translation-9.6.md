@@ -19,7 +19,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | [cube.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/cube.xml) | 242 | |
 | [textsearch.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/textsearch.xml) | 288 | mtl |
 | [ref/pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/pgbench.xml) | 310 | |
-| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/psql-ref.xml) | 356 | |
+| [ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/a3e5c10#postgresql/ref/psql-ref.xml) | 356 | gleu |
 
 ## Tableau des fichiers déjà traités
 
