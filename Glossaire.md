@@ -1,9 +1,9 @@
 # Glossaire des correspondances entre termes anglais et français
 
-* identifier : identifiant
-* literal : constante
-* Checkpoint: Point de reprise/de synchro/checkpoint (mais pas "de vérification")
-* Heap:  ???
-* Index access method : Méthode d'accès à un index
-* Parallel safe :    Sûr à la parallélisation
+* **Identifier** : identifiant
+* **Literal** : constante
+* **Checkpoint**: Point de reprise/de synchro/checkpoint (mais pas "de vérification")
+* **Heap**:  table ???
+* **Index access method **: Méthode d'accès à un index
+* **Parallel safe** / **Parallel unsafe** / **Parallel restricted**:    Sûr à paralléliser, non sûr à paralléliser, à parallélisation restreinte
 * Planner :  Planificateur
