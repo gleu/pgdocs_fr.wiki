@@ -5,5 +5,5 @@
 * **Checkpoint**: Point de reprise/de synchro/checkpoint (mais pas "de vérification")
 * **Heap**:  table ???
 * **Index access method **: Méthode d'accès à un index
-* **Parallel safe** / **Parallel unsafe** / **Parallel restricted**:    Sûr à paralléliser, non sûr à paralléliser, à parallélisation restreinte
+* **Parallel safe** / **Parallel unsafe** / **Parallel restricted**:    À parallélisation sûre / non sûre / restreinte
 * Planner :  Planificateur
