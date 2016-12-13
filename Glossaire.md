@@ -16,7 +16,7 @@
 * **Heap**:  table ???
 
 * **Identifier** : identifiant
-* **Index access method **: Méthode d'accès à un index
+* **Index access method** : Méthode d'accès à un index
 * **Index-only scan** : parcours (uniquement) de l'index ?
 
 * **Literal** : constante
@@ -28,7 +28,7 @@
 * **Parallel safe** / **Parallel unsafe** / **Parallel restricted**:    À parallélisation sûre / non sûre / restreinte
 * **Planner** :  Planificateur
 
-* **Query okan** : plan de requête ? d'exécution ?
+* **Query plan** : plan de requête ? d'exécution ?
 
 * **To parse** : analyser
 
