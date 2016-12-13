@@ -1,9 +1,42 @@
 # Glossaire des correspondances entre termes anglais et français
 
-* **Identifier** : identifiant
-* **Literal** : constante
-* **Checkpoint**: Point de reprise/de synchro/checkpoint (mais pas "de vérification")
+* **Array** : tableau
+
+* **Bulk** : en masse
+
+* **Checkpoint**: point de reprise/de synchro/checkpoint (mais pas "de vérification")
+
+* **Deferrable** : déferrable
+* **Driving table** : table directrice
+
+* **Flag** : drapeau / booléen / flag
+* **Fork** : fork (scission) / fichier (pour les relations)
+
+* **Hash join** : jointure par hachage
 * **Heap**:  table ???
+
+* **Identifier** : identifiant
 * **Index access method **: Méthode d'accès à un index
+* **Index-only scan** : parcours (uniquement) de l'index ?
+
+* **Literal** : constante
+
+* **Nested loop** : Boucle imbriqué
+* **NULL/null** : toujours traduire par NULL ? vide ?
+
+* **palloc'd struct** : structure issue d'un palloc / structure palloc ?
 * **Parallel safe** / **Parallel unsafe** / **Parallel restricted**:    À parallélisation sûre / non sûre / restreinte
-* Planner :  Planificateur
+* **Planner** :  Planificateur
+
+* **Query okan** : plan de requête ? d'exécution ?
+
+* **To parse** : analyser
+
+* **To run** : s'exécuter
+
+* **Scan (index scan, table scan)** : Parcours
+* **To set** : affecter ? 
+
+* **True/false** : Vrai/faux (majuscules ? ne pas traduire ?)
+
+* **Worker** : Worker ? processus d'aide ?
