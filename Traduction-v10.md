@@ -16,11 +16,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| [postgresql/acronyms.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/acronyms.xml) | 10 | rjuju |
-| [postgresql/advanced.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/advanced.xml) | 25 | rjuju |
-| [postgresql/amcheck.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/amcheck.xml) | 274 | rjuju |
-| [postgresql/backup.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/backup.xml) | 80 | rjuju |
-| [postgresql/brin.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/brin.xml) | 28 | rjuju |
 | [postgresql/catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/catalogs.xml) | 1109 | |
 | [postgresql/charset.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/charset.xml) | 178 | |
 | [postgresql/client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/client-auth.xml) | 120 | |
@@ -30,7 +25,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ddl.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ddl.xml) | 1094 | |
 | [postgresql/docguide.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/docguide.xml) | 632 | |
 | [postgresql/ecpg.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ecpg.xml) | 36 | |
-| [postgresql/extend.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/extend.xml) | 64 | rjuju |
 | [postgresql/fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/fdwhandler.xml) | 14 | rjuju |
 | [postgresql/file-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/file-fdw.xml) | 55 | rjuju |
 | [postgresql/func.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/func.xml) | 1041 | |
@@ -134,3 +128,9 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
+| [postgresql/acronyms.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/acronyms.xml) | 10 | rjuju |
+| [postgresql/advanced.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/advanced.xml) | 25 | rjuju |
+| [postgresql/amcheck.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/amcheck.xml) | 274 | rjuju |
+| [postgresql/backup.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/backup.xml) | 80 | rjuju |
+| [postgresql/brin.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/brin.xml) | 28 | rjuju |
+| [postgresql/extend.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/extend.xml) | 64 | rjuju |
