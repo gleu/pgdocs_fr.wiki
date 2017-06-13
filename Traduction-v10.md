@@ -25,12 +25,8 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ddl.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ddl.xml) | 1094 | |
 | [postgresql/docguide.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/docguide.xml) | 632 | |
 | [postgresql/ecpg.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ecpg.xml) | 36 | |
-| [postgresql/fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/fdwhandler.xml) | 14 | rjuju |
-| [postgresql/file-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/file-fdw.xml) | 55 | rjuju |
 | [postgresql/func.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/func.xml) | 1041 | |
-| [postgresql/gin.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/gin.xml) | 354 | rjuju |
 | [postgresql/high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/high-availability.xml) | 124 | superette |
-| [postgresql/indexam.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/indexam.xml) | 90 | rjuju |
 | [postgresql/information_schema.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/information_schema.xml) | 17 | |
 | [postgresql/install-windows.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/install-windows.xml) | 139 | |
 | [postgresql/installation.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/installation.xml) | 273 | superette |
@@ -39,13 +35,7 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/logical-replication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/logical-replication.xml) | 490 | superette |
 | [postgresql/logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/logicaldecoding.xml) | 70 | |
 | [postgresql/monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/monitoring.xml) | 764 | superette |
-| [postgresql/mvcc.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/mvcc.xml) | 10 | rjuju |
-| [postgresql/pageinspect.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pageinspect.xml) | 266 | rjuju |
-| [postgresql/parallel.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/parallel.xml) | 93 | rjuju |
 | [postgresql/perform.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/perform.xml) | 234 | |
-| [postgresql/pgbuffercache.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pgbuffercache.xml) | 5 | rjuju |
-| [postgresql/pgfreespacemap.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pgfreespacemap.xml) | 5 | rjuju |
-| [postgresql/pgrowlocks.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pgrowlocks.xml) | 6 | rjuju |
 | [postgresql/pgstatstatements.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pgstatstatements.xml) | 43 | rjuju |
 | [postgresql/pgstattuple.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pgstattuple.xml) | 108 | rjuju |
 | [postgresql/pgvisibility.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pgvisibility.xml) | 5 | rjuju |
@@ -134,3 +124,13 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/backup.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/backup.xml) | 80 | rjuju |
 | [postgresql/brin.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/brin.xml) | 28 | rjuju |
 | [postgresql/extend.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/extend.xml) | 64 | rjuju |
+| [postgresql/fdwhandler.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/fdwhandler.xml) | 14 | rjuju |
+| [postgresql/file-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/file-fdw.xml) | 55 | rjuju |
+| [postgresql/gin.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/gin.xml) | 354 | rjuju |
+| [postgresql/indexam.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/indexam.xml) | 90 | rjuju |
+| [postgresql/mvcc.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/mvcc.xml) | 10 | rjuju |
+| [postgresql/pageinspect.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pageinspect.xml) | 266 | rjuju |
+| [postgresql/parallel.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/parallel.xml) | 93 | rjuju |
+| [postgresql/pgbuffercache.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pgbuffercache.xml) | 5 | rjuju |
+| [postgresql/pgfreespacemap.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pgfreespacemap.xml) | 5 | rjuju |
+| [postgresql/pgrowlocks.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pgrowlocks.xml) | 6 | rjuju |
