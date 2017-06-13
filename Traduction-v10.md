@@ -35,16 +35,16 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/file-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/file-fdw.xml) | 55 | rjuju |
 | [postgresql/func.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/func.xml) | 1041 | |
 | [postgresql/gin.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/gin.xml) | 354 | rjuju |
-| [postgresql/high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/high-availability.xml) | 124 | |
+| [postgresql/high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/high-availability.xml) | 124 | superette |
 | [postgresql/indexam.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/indexam.xml) | 90 | rjuju |
 | [postgresql/information_schema.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/information_schema.xml) | 17 | |
 | [postgresql/install-windows.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/install-windows.xml) | 139 | |
-| [postgresql/installation.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/installation.xml) | 273 | |
+| [postgresql/installation.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/installation.xml) | 273 | superette |
 | [postgresql/keywords.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/keywords.xml) | 21 | |
 | [postgresql/libpq.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/libpq.xml) | 176 | |
-| [postgresql/logical-replication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/logical-replication.xml) | 490 | |
+| [postgresql/logical-replication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/logical-replication.xml) | 490 | superette |
 | [postgresql/logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/logicaldecoding.xml) | 70 | |
-| [postgresql/monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/monitoring.xml) | 764 | |
+| [postgresql/monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/monitoring.xml) | 764 | superette |
 | [postgresql/mvcc.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/mvcc.xml) | 10 | rjuju |
 | [postgresql/pageinspect.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pageinspect.xml) | 266 | rjuju |
 | [postgresql/parallel.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/parallel.xml) | 93 | rjuju |
