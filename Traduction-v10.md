@@ -40,12 +40,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/plpython.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/plpython.xml) | 75 | |
 | [postgresql/pltcl.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pltcl.xml) | 312 | |
 | [postgresql/protocol.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/protocol.xml) | 1553 | |
-| [postgresql/ref/alter_collation.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_collation.xml) | 56 | rjuju |
-| [postgresql/ref/alter_default_privileges.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_default_privileges.xml) | 14 | rjuju |
-| [postgresql/ref/alter_function.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_function.xml) | 24 | rjuju |
-| [postgresql/ref/alter_opfamily.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_opfamily.xml) | 8 | rjuju |
-| [postgresql/ref/alter_policy.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_policy.xml) | 7 | rjuju |
-| [postgresql/ref/alter_publication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_publication.xml) | 153 | rjuju |
 | [postgresql/ref/alter_sequence.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_sequence.xml) | 61 | rjuju |
 | [postgresql/ref/alter_statistics.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_statistics.xml) | 118 | rjuju |
 | [postgresql/ref/alter_subscription.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_subscription.xml) | 217 | rjuju |
@@ -134,3 +128,9 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/postgres-fdw.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/postgres-fdw.xml) | 41 | rjuju |
 | [postgresql/queries.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/queries.xml) | 10 | rjuju |
 | [postgresql/recovery-config.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/recovery-config.xml) | 20 | rjuju |
+| [postgresql/ref/alter_collation.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_collation.xml) | 56 | rjuju |
+| [postgresql/ref/alter_default_privileges.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_default_privileges.xml) | 14 | rjuju |
+| [postgresql/ref/alter_function.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_function.xml) | 24 | rjuju |
+| [postgresql/ref/alter_opfamily.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_opfamily.xml) | 8 | rjuju |
+| [postgresql/ref/alter_policy.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_policy.xml) | 7 | rjuju |
+| [postgresql/ref/alter_publication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_publication.xml) | 153 | rjuju |
