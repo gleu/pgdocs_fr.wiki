@@ -40,7 +40,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/plpython.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/plpython.xml) | 75 | |
 | [postgresql/pltcl.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pltcl.xml) | 312 | |
 | [postgresql/protocol.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/protocol.xml) | 1553 | |
-| [postgresql/ref/alter_sequence.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_sequence.xml) | 61 | rjuju |
 | [postgresql/ref/alter_statistics.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_statistics.xml) | 118 | rjuju |
 | [postgresql/ref/alter_subscription.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_subscription.xml) | 217 | rjuju |
 | [postgresql/ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_table.xml) | 209 | |
@@ -134,3 +133,4 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ref/alter_opfamily.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_opfamily.xml) | 8 | rjuju |
 | [postgresql/ref/alter_policy.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_policy.xml) | 7 | rjuju |
 | [postgresql/ref/alter_publication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_publication.xml) | 153 | rjuju |
+| [postgresql/ref/alter_sequence.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_sequence.xml) | 61 | rjuju |
