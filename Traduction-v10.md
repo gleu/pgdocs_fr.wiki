@@ -44,8 +44,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ref/alter_subscription.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_subscription.xml) | 217 | rjuju |
 | [postgresql/ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_table.xml) | 209 | |
 | [postgresql/ref/alter_type.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_type.xml) | 78 | |
-| [postgresql/ref/analyze.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/analyze.xml) | 7 | rjuju |
-| [postgresql/ref/comment.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/comment.xml) | 8 | rjuju |
 | [postgresql/ref/copy.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/copy.xml) | 17 | rjuju |
 | [postgresql/ref/create_cast.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_cast.xml) | 7 | rjuju |
 | [postgresql/ref/create_collation.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_collation.xml) | 52 | rjuju |
@@ -134,3 +132,5 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ref/alter_policy.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_policy.xml) | 7 | rjuju |
 | [postgresql/ref/alter_publication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_publication.xml) | 153 | rjuju |
 | [postgresql/ref/alter_sequence.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_sequence.xml) | 61 | rjuju |
+| [postgresql/ref/analyze.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/analyze.xml) | 7 | rjuju |
+| [postgresql/ref/comment.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/comment.xml) | 8 | rjuju |
