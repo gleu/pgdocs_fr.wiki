@@ -20,7 +20,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/charset.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/charset.xml) | 178 | nah-ko |
 | [postgresql/client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/client-auth.xml) | 120 | |
 | [postgresql/config.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/config.xml) | 521 | |
-| [postgresql/custom-scan.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/custom-scan.xml) | 13 | |
 | [postgresql/datatype.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/datatype.xml) | 162 | |
 | [postgresql/ddl.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ddl.xml) | 1094 | |
 | [postgresql/docguide.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/docguide.xml) | 632 | |
@@ -134,3 +133,4 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ref/create_role.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_role.xml) | 29 | rjuju |
 | [postgresql/ref/create_sequence.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_sequence.xml) | 35 | rjuju |
 | [postgresql/ref/create_server.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_server.xml) | 14 | rjuju |
+| [postgresql/custom-scan.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/custom-scan.xml) | 13 | rjuju |
