@@ -29,7 +29,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/information_schema.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/information_schema.xml) | 17 | |
 | [postgresql/install-windows.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/install-windows.xml) | 139 | |
 | [postgresql/installation.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/installation.xml) | 273 | superette |
-| [postgresql/keywords.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/keywords.xml) | 21 | |
 | [postgresql/libpq.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/libpq.xml) | 176 | |
 | [postgresql/logical-replication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/logical-replication.xml) | 490 | superette |
 | [postgresql/logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/logicaldecoding.xml) | 70 | |
@@ -134,3 +133,4 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ref/create_sequence.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_sequence.xml) | 35 | rjuju |
 | [postgresql/ref/create_server.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_server.xml) | 14 | rjuju |
 | [postgresql/custom-scan.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/custom-scan.xml) | 13 | rjuju |
+| [postgresql/keywords.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/keywords.xml) | 21 | rjuju |
