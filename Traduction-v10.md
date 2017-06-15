@@ -40,13 +40,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/protocol.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/protocol.xml) | 1553 | gleu |
 | [postgresql/ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_table.xml) | 209 | |
 | [postgresql/ref/alter_type.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_type.xml) | 78 | |
-| [postgresql/ref/create_subscription.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_subscription.xml) | 278 | rjuju |
-| [postgresql/ref/create_table.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_table.xml) | 317 | rjuju |
-| [postgresql/ref/create_transform.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_transform.xml) | 12 | rjuju |
-| [postgresql/ref/create_trigger.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_trigger.xml) | 99 | rjuju |
-| [postgresql/ref/create_user_mapping.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_user_mapping.xml) | 14 | rjuju |
-| [postgresql/ref/create_view.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_view.xml) | 7 | rjuju |
-| [postgresql/ref/createdb.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/createdb.xml) | 10 | rjuju |
 | [postgresql/ref/createuser.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/createuser.xml) | 23 | rjuju |
 | [postgresql/ref/drop_aggregate.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_aggregate.xml) | 11 | rjuju |
 | [postgresql/ref/drop_function.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_function.xml) | 41 | rjuju |
@@ -134,3 +127,10 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/custom-scan.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/custom-scan.xml) | 13 | rjuju |
 | [postgresql/keywords.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/keywords.xml) | 21 | rjuju |
 | [postgresql/ref/create_statistics.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_statistics.xml) | 184 | rjuju |
+| [postgresql/ref/create_subscription.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_subscription.xml) | 278 | rjuju |
+| [postgresql/ref/create_table.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_table.xml) | 317 | rjuju |
+| [postgresql/ref/create_transform.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_transform.xml) | 12 | rjuju |
+| [postgresql/ref/create_trigger.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_trigger.xml) | 99 | rjuju |
+| [postgresql/ref/create_user_mapping.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_user_mapping.xml) | 14 | rjuju |
+| [postgresql/ref/create_view.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_view.xml) | 7 | rjuju |
+| [postgresql/ref/createdb.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/createdb.xml) | 10 | rjuju |
