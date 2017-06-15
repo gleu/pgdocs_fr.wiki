@@ -37,7 +37,7 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/planstats.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/planstats.xml) | 142 | |
 | [postgresql/plpython.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/plpython.xml) | 75 | |
 | [postgresql/pltcl.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pltcl.xml) | 312 | |
-| [postgresql/protocol.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/protocol.xml) | 1553 | |
+| [postgresql/protocol.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/protocol.xml) | 1553 | gleu |
 | [postgresql/ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_table.xml) | 209 | |
 | [postgresql/ref/alter_type.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_type.xml) | 78 | |
 | [postgresql/ref/create_subscription.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_subscription.xml) | 278 | rjuju |
