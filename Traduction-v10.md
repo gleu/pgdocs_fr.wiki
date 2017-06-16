@@ -38,7 +38,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ref/drop_publication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_publication.xml) | 108 | rjuju |
 | [postgresql/ref/drop_statistics.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_statistics.xml) | 99 | rjuju |
 | [postgresql/ref/drop_subscription.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_subscription.xml) | 106 | rjuju |
-| [postgresql/ref/initdb.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/initdb.xml) | 23 | rjuju |
 | [postgresql/ref/insert.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/insert.xml) | 60 | rjuju |
 | [postgresql/ref/pg_basebackup.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_basebackup.xml) | 133 | |
 | [postgresql/ref/pg_ctl-ref.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_ctl-ref.xml) | 220 | |
@@ -135,3 +134,4 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/func.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/func.xml) | 1041 | rjuju |
 | [postgresql/ref/explain.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/explain.xml) | 16 | rjuju |
 | [postgresql/ref/grant.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/grant.xml) | 45 | rjuju |
+| [postgresql/ref/initdb.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/initdb.xml) | 23 | rjuju |
