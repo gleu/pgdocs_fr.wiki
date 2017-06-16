@@ -39,11 +39,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/protocol.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/protocol.xml) | 1553 | gleu |
 | [postgresql/ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_table.xml) | 209 | |
 | [postgresql/ref/alter_type.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_type.xml) | 78 | |
-| [postgresql/ref/createuser.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/createuser.xml) | 23 | rjuju |
-| [postgresql/ref/delete.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/delete.xml) | 3 | rjuju |
-| [postgresql/ref/drop_aggregate.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_aggregate.xml) | 11 | rjuju |
-| [postgresql/ref/drop_function.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_function.xml) | 41 | rjuju |
-| [postgresql/ref/drop_operator.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_operator.xml) | 9 | rjuju |
 | [postgresql/ref/drop_publication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_publication.xml) | 108 | |
 | [postgresql/ref/drop_statistics.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_statistics.xml) | 99 | |
 | [postgresql/ref/drop_subscription.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_subscription.xml) | 106 | |
@@ -135,3 +130,8 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ref/create_view.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_view.xml) | 7 | rjuju |
 | [postgresql/ref/createdb.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/createdb.xml) | 10 | rjuju |
 | [postgresql/information_schema.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/information_schema.xml) | 17 | rjuju|
+| [postgresql/ref/delete.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/delete.xml) | 3 | rjuju |
+| [postgresql/ref/drop_aggregate.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_aggregate.xml) | 11 | rjuju |
+| [postgresql/ref/drop_function.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_function.xml) | 41 | rjuju |
+| [postgresql/ref/drop_operator.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_operator.xml) | 9 | rjuju |
+| [postgresql/ref/createuser.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/createuser.xml) | 23 | rjuju |
