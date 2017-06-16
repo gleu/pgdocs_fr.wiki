@@ -18,7 +18,7 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | ------- | -------------------- | ---------- |
 | [postgresql/catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/catalogs.xml) | 1109 | gleu |
 | [postgresql/charset.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/charset.xml) | 178 | nah-ko |
-| [postgresql/client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/client-auth.xml) | 120 | |
+| [postgresql/client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/client-auth.xml) | 120 | nah-ko |
 | [postgresql/config.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/config.xml) | 521 | |
 | [postgresql/datatype.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/datatype.xml) | 162 | |
 | [postgresql/ddl.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ddl.xml) | 1094 | |
