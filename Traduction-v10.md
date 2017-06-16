@@ -16,7 +16,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| [postgresql/catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/catalogs.xml) | 1109 | gleu |
 | [postgresql/charset.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/charset.xml) | 178 | nah-ko |
 | [postgresql/client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/client-auth.xml) | 120 | nah-ko |
 | [postgresql/ddl.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ddl.xml) | 1094 | |
@@ -66,6 +65,7 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
+| [postgresql/catalogs.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/catalogs.xml) | 1109 | gleu |
 | [postgresql/acronyms.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/acronyms.xml) | 10 | rjuju |
 | [postgresql/advanced.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/advanced.xml) | 25 | rjuju |
 | [postgresql/amcheck.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/amcheck.xml) | 274 | rjuju |
