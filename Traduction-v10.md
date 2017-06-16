@@ -26,7 +26,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ecpg.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ecpg.xml) | 36 | |
 | [postgresql/func.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/func.xml) | 1041 | |
 | [postgresql/high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/high-availability.xml) | 124 | superette |
-| [postgresql/information_schema.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/information_schema.xml) | 17 | |
 | [postgresql/install-windows.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/install-windows.xml) | 139 | |
 | [postgresql/installation.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/installation.xml) | 273 | superette |
 | [postgresql/libpq.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/libpq.xml) | 176 | |
@@ -135,3 +134,4 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ref/create_user_mapping.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_user_mapping.xml) | 14 | rjuju |
 | [postgresql/ref/create_view.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/create_view.xml) | 7 | rjuju |
 | [postgresql/ref/createdb.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/createdb.xml) | 10 | rjuju |
+| [postgresql/information_schema.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/information_schema.xml) | 17 | rjuju|
