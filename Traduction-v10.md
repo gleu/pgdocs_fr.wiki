@@ -21,8 +21,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/client-auth.xml) | 120 | nah-ko |
 | [postgresql/ddl.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ddl.xml) | 1094 | |
 | [postgresql/docguide.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/docguide.xml) | 632 | |
-| [postgresql/ecpg.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ecpg.xml) | 36 | rjuju |
-| [postgresql/func.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/func.xml) | 1041 | rjuju |
 | [postgresql/high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/high-availability.xml) | 124 | superette |
 | [postgresql/install-windows.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/install-windows.xml) | 139 | rjuju |
 | [postgresql/installation.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/installation.xml) | 273 | superette |
@@ -135,3 +133,5 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ref/createuser.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/createuser.xml) | 23 | rjuju |
 | [postgresql/config.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/config.xml) | 521 | rjuju |
 | [postgresql/datatype.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/datatype.xml) | 162 | rjuju |
+| [postgresql/ecpg.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ecpg.xml) | 36 | rjuju |
+| [postgresql/func.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/func.xml) | 1041 | rjuju |
