@@ -21,13 +21,9 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ddl.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ddl.xml) | 1094 | |
 | [postgresql/docguide.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/docguide.xml) | 632 | |
 | [postgresql/high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/high-availability.xml) | 124 | superette |
-| [postgresql/install-windows.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/install-windows.xml) | 139 | rjuju |
 | [postgresql/installation.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/installation.xml) | 273 | superette |
-| [postgresql/libpq.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/libpq.xml) | 176 | rjuju |
 | [postgresql/logical-replication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/logical-replication.xml) | 490 | superette |
-| [postgresql/logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/logicaldecoding.xml) | 70 | rjuju |
 | [postgresql/monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/monitoring.xml) | 764 | superette |
-| [postgresql/perform.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/perform.xml) | 234 | rjuju |
 | [postgresql/planstats.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/planstats.xml) | 142 | rjuju |
 | [postgresql/plpython.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/plpython.xml) | 75 | rjuju |
 | [postgresql/pltcl.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pltcl.xml) | 312 | rjuju |
@@ -135,3 +131,7 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ref/explain.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/explain.xml) | 16 | rjuju |
 | [postgresql/ref/grant.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/grant.xml) | 45 | rjuju |
 | [postgresql/ref/initdb.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/initdb.xml) | 23 | rjuju |
+| [postgresql/install-windows.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/install-windows.xml) | 139 | rjuju |
+| [postgresql/libpq.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/libpq.xml) | 176 | rjuju |
+| [postgresql/logicaldecoding.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/logicaldecoding.xml) | 70 | rjuju |
+| [postgresql/perform.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/perform.xml) | 234 | rjuju |
