@@ -34,7 +34,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ref/pg_dump.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_dump.xml) | 67 | |
 | [postgresql/ref/pg_dumpall.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_dumpall.xml) | 45 | |
 | [postgresql/ref/pg_receivewal.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_receivewal.xml) | 57 | |
-| [postgresql/ref/pg_recvlogical.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_recvlogical.xml) | 40 | |
 | [postgresql/ref/pg_restore.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_restore.xml) | 36 | anthony |
 | [postgresql/ref/pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pgbench.xml) | 135 | anthony |
 | [postgresql/ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/psql-ref.xml) | 448 | anthony |
@@ -135,3 +134,4 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/pltcl.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pltcl.xml) | 312 | rjuju |
 | [postgresql/ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_table.xml) | 209 | rjuju |
 | [postgresql/ref/alter_type.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_type.xml) | 78 | rjuju |
+| [postgresql/ref/pg_recvlogical.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_recvlogical.xml) | 40 | rjuju|
