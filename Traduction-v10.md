@@ -25,7 +25,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/logical-replication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/logical-replication.xml) | 490 | superette |
 | [postgresql/monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/monitoring.xml) | 764 | superette |
 | [postgresql/protocol.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/protocol.xml) | 1553 | gleu |
-| [postgresql/ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_table.xml) | 209 | rjuju |
 | [postgresql/ref/alter_type.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_type.xml) | 78 | rjuju |
 | [postgresql/ref/drop_publication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_publication.xml) | 108 | rjuju |
 | [postgresql/ref/drop_statistics.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_statistics.xml) | 99 | rjuju |
@@ -135,3 +134,4 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/planstats.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/planstats.xml) | 142 | rjuju |
 | [postgresql/plpython.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/plpython.xml) | 75 | rjuju |
 | [postgresql/pltcl.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/pltcl.xml) | 312 | rjuju |
+| [postgresql/ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_table.xml) | 209 | rjuju |
