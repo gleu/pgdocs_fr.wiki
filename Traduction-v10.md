@@ -25,11 +25,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/logical-replication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/logical-replication.xml) | 490 | superette |
 | [postgresql/monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/monitoring.xml) | 764 | superette |
 | [postgresql/protocol.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/protocol.xml) | 1553 | gleu |
-| [postgresql/ref/pg_basebackup.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_basebackup.xml) | 133 | rjuju |
-| [postgresql/ref/pg_ctl-ref.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_ctl-ref.xml) | 220 | rjuju |
-| [postgresql/ref/pg_dump.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_dump.xml) | 67 | rjuju |
-| [postgresql/ref/pg_dumpall.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_dumpall.xml) | 45 | rjuju |
-| [postgresql/ref/pg_receivewal.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_receivewal.xml) | 57 | rjuju |
 | [postgresql/ref/pg_restore.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_restore.xml) | 36 | anthony |
 | [postgresql/ref/pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pgbench.xml) | 135 | anthony |
 | [postgresql/ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/psql-ref.xml) | 448 | anthony |
@@ -135,3 +130,8 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ref/drop_statistics.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_statistics.xml) | 99 | rjuju |
 | [postgresql/ref/drop_subscription.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_subscription.xml) | 106 | rjuju |
 | [postgresql/ref/insert.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/insert.xml) | 60 | rjuju |
+| [postgresql/ref/pg_basebackup.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_basebackup.xml) | 133 | rjuju |
+| [postgresql/ref/pg_ctl-ref.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_ctl-ref.xml) | 220 | rjuju |
+| [postgresql/ref/pg_dump.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_dump.xml) | 67 | rjuju |
+| [postgresql/ref/pg_dumpall.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_dumpall.xml) | 45 | rjuju |
+| [postgresql/ref/pg_receivewal.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_receivewal.xml) | 57 | rjuju |
