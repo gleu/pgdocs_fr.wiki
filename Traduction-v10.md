@@ -25,10 +25,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/logical-replication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/logical-replication.xml) | 490 | superette |
 | [postgresql/monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/monitoring.xml) | 764 | superette |
 | [postgresql/protocol.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/protocol.xml) | 1553 | gleu |
-| [postgresql/ref/drop_publication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_publication.xml) | 108 | rjuju |
-| [postgresql/ref/drop_statistics.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_statistics.xml) | 99 | rjuju |
-| [postgresql/ref/drop_subscription.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_subscription.xml) | 106 | rjuju |
-| [postgresql/ref/insert.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/insert.xml) | 60 | rjuju |
 | [postgresql/ref/pg_basebackup.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_basebackup.xml) | 133 | |
 | [postgresql/ref/pg_ctl-ref.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_ctl-ref.xml) | 220 | |
 | [postgresql/ref/pg_dump.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_dump.xml) | 67 | |
@@ -135,3 +131,7 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ref/alter_table.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_table.xml) | 209 | rjuju |
 | [postgresql/ref/alter_type.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/alter_type.xml) | 78 | rjuju |
 | [postgresql/ref/pg_recvlogical.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_recvlogical.xml) | 40 | rjuju|
+| [postgresql/ref/drop_publication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_publication.xml) | 108 | rjuju |
+| [postgresql/ref/drop_statistics.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_statistics.xml) | 99 | rjuju |
+| [postgresql/ref/drop_subscription.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/drop_subscription.xml) | 106 | rjuju |
+| [postgresql/ref/insert.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/insert.xml) | 60 | rjuju |
