@@ -21,22 +21,10 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/logical-replication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/logical-replication.xml) | 490 | superette |
 | [postgresql/monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/monitoring.xml) | 764 | superette |
 | [postgresql/protocol.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/protocol.xml) | 1553 | gleu |
-| [postgresql/ref/pg_restore.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_restore.xml) | 36 | anthony |
-| [postgresql/ref/pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pgbench.xml) | 135 | anthony |
 | [postgresql/ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/psql-ref.xml) | 448 | anthony |
-| [postgresql/ref/truncate.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/truncate.xml) | 8 | anthony |
-| [postgresql/ref/update.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/update.xml) | 25 | anthony |
-| [postgresql/ref/vacuum.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/vacuum.xml) | 5 | anthony |
-| [postgresql/regress.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/regress.xml) | 11 | anthony |
 | [postgresql/runtime.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/runtime.xml) | 318 | anthony |
 | [postgresql/spgist.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/spgist.xml) | 62 | anthony |
 | [postgresql/spi.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/spi.xml) | 520 | anthony |
-| [postgresql/storage.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/storage.xml) | 25 | anthony |
-| [postgresql/syntax.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/syntax.xml) | 21 | anthony |
-| [postgresql/trigger.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/trigger.xml) | 72 | anthony |
-| [postgresql/typeconv.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/typeconv.xml) | 50 | anthony |
-| [postgresql/user-manag.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/user-manag.xml) | 36 | anthony |
-| [postgresql/wal.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/wal.xml) | 30 | anthony |
 
 ## Tableau des fichiers déjà traités
 
@@ -135,3 +123,15 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/ddl.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ddl.xml) | 1094 | rjuju |
 | [postgresql/charset.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/charset.xml) | 178 | nah-ko |
 | [postgresql/client-auth.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/client-auth.xml) | 120 | nah-ko |
+| [postgresql/ref/pg_restore.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pg_restore.xml) | 36 | anthony |
+| [postgresql/ref/pgbench.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/pgbench.xml) | 135 | anthony |
+| [postgresql/ref/truncate.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/truncate.xml) | 8 | anthony |
+| [postgresql/ref/update.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/update.xml) | 25 | anthony |
+| [postgresql/ref/vacuum.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/vacuum.xml) | 5 | anthony |
+| [postgresql/regress.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/regress.xml) | 11 | anthony |
+| [postgresql/storage.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/storage.xml) | 25 | anthony |
+| [postgresql/syntax.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/syntax.xml) | 21 | anthony |
+| [postgresql/trigger.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/trigger.xml) | 72 | anthony |
+| [postgresql/typeconv.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/typeconv.xml) | 50 | anthony |
+| [postgresql/user-manag.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/user-manag.xml) | 36 | anthony |
+| [postgresql/wal.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/wal.xml) | 30 | anthony |
