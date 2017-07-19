@@ -18,10 +18,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | ------- | -------------------- | ---------- |
 | [postgresql/logical-replication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/logical-replication.xml) | 490 | superette |
 | [postgresql/monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/monitoring.xml) | 764 | superette |
-| [postgresql/ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/psql-ref.xml) | 448 | anthony |
-| [postgresql/runtime.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/runtime.xml) | 318 | anthony |
-| [postgresql/spgist.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/spgist.xml) | 62 | anthony |
-| [postgresql/spi.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/spi.xml) | 520 | anthony |
 
 ## Tableau des fichiers déjà traités
 
@@ -135,3 +131,7 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/protocol.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/protocol.xml) | 1553 | gleu |
 | [postgresql/high-availability.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/high-availability.xml) | 124 | superette |
 | [postgresql/installation.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/installation.xml) | 273 | superette |
+| [postgresql/ref/psql-ref.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/ref/psql-ref.xml) | 448 | anthony |
+| [postgresql/runtime.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/runtime.xml) | 318 | anthony |
+| [postgresql/spgist.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/spgist.xml) | 62 | anthony |
+| [postgresql/spi.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/spi.xml) | 520 | anthony |
