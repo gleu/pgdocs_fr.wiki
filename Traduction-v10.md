@@ -16,7 +16,6 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| [postgresql/monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/monitoring.xml) | 764 | superette |
 
 ## Tableau des fichiers déjà traités
 
@@ -135,3 +134,4 @@ Attention, les liens github sont une aide pour savoir ce qu'il faut traduire mai
 | [postgresql/spgist.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/spgist.xml) | 62 | anthony |
 | [postgresql/spi.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/spi.xml) | 520 | anthony |
 | [postgresql/logical-replication.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/logical-replication.xml) | 490 | superette |
+| [postgresql/monitoring.xml](https://github.com/gleu/pgdocs_fr/commit/4f59562#postgresql/monitoring.xml) | 764 | gleu |
