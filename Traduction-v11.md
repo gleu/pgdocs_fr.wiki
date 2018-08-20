@@ -18,7 +18,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ------- | -------------------- | ---------- |
 | ref/analyze.xml | 18 | pgstef |
 | extend.xml | 26 | |
-| ref/pg_basebackup.xml | 38 | |
+| ref/pg_basebackup.xml | 38 | pgstef |
 | pgtrgm.xml | 40 | |
 | amcheck.xml | 41 | |
 | regress.xml | 48 | |
