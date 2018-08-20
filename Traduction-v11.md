@@ -16,7 +16,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| ref/analyze.xml | 18 | |
+| ref/analyze.xml | 18 | pgstef |
 | extend.xml | 26 | |
 | ref/pg_basebackup.xml | 38 | |
 | pgtrgm.xml | 40 | |
