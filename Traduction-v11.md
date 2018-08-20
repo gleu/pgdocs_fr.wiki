@@ -1,11 +1,11 @@
-# Traduction du manuel de PostgreSQL 10
+# Traduction du manuel de PostgreSQL 11
 
 ## Comment aider
 
 * Choisir un fichier à traduire
 * Mettre son nom ou son pseudo dans la colonne Traducteur correspondant au fichier choisi
 * Récupérer le fichier sur le GIT (ou me le demander par mail)
-* Traduire les passages en anglais (le diff est disponible dans le tableau pour retrouver plus rapidement les parties à traduire)
+* Traduire les passages en anglais (le diff est disponible sous la forme d'un patch que j'enverrais à qui le demande)
 * Me renvoyer le fichier résultat.
 
 _Mon adresse mail : guillaume@lelarge.info._
