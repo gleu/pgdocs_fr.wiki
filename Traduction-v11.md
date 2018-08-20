@@ -1,0 +1,69 @@
+# Traduction du manuel de PostgreSQL 10
+
+## Comment aider
+
+* Choisir un fichier à traduire
+* Mettre son nom ou son pseudo dans la colonne Traducteur correspondant au fichier choisi
+* Récupérer le fichier sur le GIT (ou me le demander par mail)
+* Traduire les passages en anglais (le diff est disponible dans le tableau pour retrouver plus rapidement les parties à traduire)
+* Me renvoyer le fichier résultat.
+
+_Mon adresse mail : guillaume@lelarge.info._
+
+## Tableau des fichiers à mettre à jour
+
+Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fichier patch contenant le diff entre l'ancienne et la nouvelle version. Ne pas hésiter à me le demander par mail.
+
+| Fichier | Nb lignes à traduire | Traducteur |
+| ------- | -------------------- | ---------- |
+| ref/analyze.xml | 18 | |
+| extend.xml | 26 | |
+| ref/pg_basebackup.xml | 38 | |
+| pgtrgm.xml | 40 | |
+| amcheck.xml | 41 | |
+| regress.xml | 48 | |
+| ref/create_aggregate.xml | 59 | |
+| ecpg.xml | 65 | |
+| spgist.xml | 66 | |
+| pgprewarm.xml | 69 | |
+| installation.xml | 73 | |
+| datatype.xml | 80 | |
+| textsearch.xml | 84 | |
+| client-auth.xml | 88 | |
+| fdwhandler.xml | 92 | |
+| ref/drop_routine.xml | 95 | |
+| parallel.xml | 97 | |
+| xfunc.xml | 97 | |
+| xindex.xml | 98 | |
+| monitoring.xml | 103 | |
+| ref/alter_routine.xml | 103 | |
+| ref/call.xml | 109 | |
+| syntax.xml | 119 | |
+| ref/pg_verify_checksums.xml | 124 | |
+| runtime.xml | 127 | |
+| plpgsql.xml | 129 | |
+| ref/alter_table.xml | 133 | |
+| ref/select.xml | 134 | |
+| ref/psql-ref.xml | 151 | |
+| ref/drop_procedure.xml | 163 | |
+| spi.xml | 171 | |
+| catalogs.xml | 173 | |
+| libpq.xml | 200 | |
+| standalone-install.xml | 202 | |
+| ref/create_index.xml | 219 | |
+| func.xml | 259 | |
+| ref/create_table.xml | 262 | |
+| ref/alter_procedure.xml | 282 | |
+| protocol.xml | 283 | |
+| jit.xml | 298 | |
+| ref/create_procedure.xml | 358 | |
+| ddl.xml | 423 | |
+| btree.xml | 447 | |
+| ref/pgbench.xml | 508 | |
+| bki.xml | 650 | |
+| config.xml | 716 | |
+
+## Tableau des fichiers déjà traités
+
+| Fichier | Nb lignes à traduire | Traducteur |
+| ------- | -------------------- | ---------- |
