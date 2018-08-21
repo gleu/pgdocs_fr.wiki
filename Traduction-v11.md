@@ -16,16 +16,12 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| ref/analyze.xml | 18 | pgstef |
-| extend.xml | 26 | krysztophe |
-| ref/pg_basebackup.xml | 38 | pgstef |
 | pgtrgm.xml | 40 | |
 | amcheck.xml | 41 | |
 | regress.xml | 48 | |
 | ref/create_aggregate.xml | 59 | |
 | ecpg.xml | 65 | |
 | spgist.xml | 66 | |
-| pgprewarm.xml | 69 | krysztophe |
 | installation.xml | 73 | |
 | datatype.xml | 80 | |
 | textsearch.xml | 84 | |
@@ -39,7 +35,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/alter_routine.xml | 103 | |
 | ref/call.xml | 109 | |
 | syntax.xml | 119 | |
-| ref/pg_verify_checksums.xml | 124 | pgstef |
 | runtime.xml | 127 | |
 | plpgsql.xml | 129 | |
 | ref/alter_table.xml | 133 | |
@@ -67,3 +62,8 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
+| ref/analyze.xml | 18 | pgstef |
+| ref/pg_basebackup.xml | 38 | pgstef |
+| ref/pg_verify_checksums.xml | 124 | pgstef |
+| extend.xml | 26 | krysztophe |
+| pgprewarm.xml | 69 | krysztophe |
