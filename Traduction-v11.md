@@ -25,7 +25,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/create_aggregate.xml | 59 | |
 | ecpg.xml | 65 | |
 | spgist.xml | 66 | |
-| pgprewarm.xml | 69 | |
+| pgprewarm.xml | 69 | krysztophe |
 | installation.xml | 73 | |
 | datatype.xml | 80 | |
 | textsearch.xml | 84 | |
