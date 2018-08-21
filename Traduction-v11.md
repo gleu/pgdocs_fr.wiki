@@ -55,7 +55,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/create_table.xml | 262 | |
 | ref/alter_procedure.xml | 282 | |
 | protocol.xml | 283 | |
-| jit.xml | 298 | |
+| jit.xml | 298 | krysztophe |
 | ref/create_procedure.xml | 358 | |
 | ddl.xml | 423 | |
 | btree.xml | 447 | |
