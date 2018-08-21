@@ -39,7 +39,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/alter_routine.xml | 103 | |
 | ref/call.xml | 109 | |
 | syntax.xml | 119 | |
-| ref/pg_verify_checksums.xml | 124 | |
+| ref/pg_verify_checksums.xml | 124 | pgstef |
 | runtime.xml | 127 | |
 | plpgsql.xml | 129 | |
 | ref/alter_table.xml | 133 | |
