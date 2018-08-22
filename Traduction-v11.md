@@ -43,7 +43,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/drop_procedure.xml | 163 | |
 | spi.xml | 171 | |
 | catalogs.xml | 173 | |
-| libpq.xml | 200 | |
+| libpq.xml | 200 | krysztophe |
 | standalone-install.xml | 202 | |
 | ref/create_index.xml | 219 | |
 | func.xml | 259 | |
