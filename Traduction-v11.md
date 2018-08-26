@@ -35,7 +35,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/alter_routine.xml | 103 | |
 | ref/call.xml | 109 | |
 | syntax.xml | 119 | |
-| runtime.xml | 127 | |
+| runtime.xml | 127 | krysztophe |
 | plpgsql.xml | 129 | |
 | ref/alter_table.xml | 133 | |
 | ref/select.xml | 134 | |
