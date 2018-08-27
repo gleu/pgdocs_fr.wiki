@@ -56,7 +56,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | btree.xml | 447 | |
 | ref/pgbench.xml | 508 | |
 | bki.xml | 650 | |
-| config.xml | 716 | |
+| config.xml | 716 | krysztophe |
 
 ## Tableau des fichiers déjà traités
 
