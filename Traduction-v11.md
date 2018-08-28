@@ -16,7 +16,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| pgtrgm.xml | 40 |krysztophe |
 | amcheck.xml | 41 |krysztophe |
 | regress.xml | 48 | |
 | ref/create_aggregate.xml | 59 | |
@@ -35,7 +34,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/alter_routine.xml | 103 | |
 | ref/call.xml | 109 | |
 | syntax.xml | 119 | |
-| runtime.xml | 127 | krysztophe |
 | plpgsql.xml | 129 | |
 | ref/alter_table.xml | 133 | |
 | ref/select.xml | 134 | |
@@ -43,20 +41,17 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/drop_procedure.xml | 163 | |
 | spi.xml | 171 | |
 | catalogs.xml | 173 | |
-| libpq.xml | 200 | krysztophe |
 | standalone-install.xml | 202 | |
 | ref/create_index.xml | 219 | |
 | func.xml | 259 | |
 | ref/create_table.xml | 262 | |
 | ref/alter_procedure.xml | 282 | |
 | protocol.xml | 283 | |
-| jit.xml | 298 | krysztophe |
 | ref/create_procedure.xml | 358 | |
 | ddl.xml | 423 | |
 | btree.xml | 447 | |
 | ref/pgbench.xml | 508 | krysztophe |
 | bki.xml | 650 | |
-| config.xml | 716 | krysztophe |
 
 ## Tableau des fichiers déjà traités
 
@@ -67,3 +62,8 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/pg_verify_checksums.xml | 124 | pgstef |
 | extend.xml | 26 | krysztophe |
 | pgprewarm.xml | 69 | krysztophe |
+| jit.xml | 298 | krysztophe |
+| pgtrgm.xml | 40 |krysztophe |
+| runtime.xml | 127 | krysztophe |
+| libpq.xml | 200 | krysztophe |
+| config.xml | 716 | krysztophe |
