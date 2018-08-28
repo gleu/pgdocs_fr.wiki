@@ -2,6 +2,7 @@
 
 * **Array** : tableau
 
+* **background worker** : ne pas traduire
 * **Bulk** : en masse
 
 * **Checkpoint**: point de reprise/de synchro/checkpoint (mais pas "de vérification")
@@ -12,8 +13,10 @@
 * **Flag** : drapeau / booléen / flag
 * **Fork** : fork (scission) / fichier (pour les relations)
 
+* **Handle** : Pointeur
 * **Hash join** : jointure par hachage
-* **Heap**:  table ???
+* **Heap**:  table
+* **Huge pages** : ne pas traduire
 
 * **Identifier** : identifiant
 * **Index access method** : Méthode d'accès à un index
@@ -21,7 +24,7 @@
 
 * **Literal** : constante
 
-* **Nested loop** : Boucle imbriqué
+* **Nested loop** : Boucle imbriquée
 * **NULL/null** : toujours traduire par NULL ? vide ?
 
 * **palloc'd struct** : structure issue d'un palloc / structure palloc ?
@@ -30,7 +33,7 @@
 
 * **Query plan** : plan de requête ? d'exécution ?
 
-* **To parse** : analyser
+* **To parse** : analyser, décoder
 
 * **To run** : s'exécuter
 
@@ -39,4 +42,4 @@
 
 * **True/false** : Vrai/faux (majuscules ? ne pas traduire ?)
 
-* **Worker** : Worker ? processus d'aide ?
+* **Worker** : Worker
