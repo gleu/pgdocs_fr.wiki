@@ -17,7 +17,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
 | pgtrgm.xml | 40 |krysztophe |
-| amcheck.xml | 41 | |
+| amcheck.xml | 41 |krysztophe |
 | regress.xml | 48 | |
 | ref/create_aggregate.xml | 59 | |
 | ecpg.xml | 65 | |
