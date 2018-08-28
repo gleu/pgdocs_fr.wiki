@@ -28,7 +28,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | client-auth.xml | 88 | |
 | fdwhandler.xml | 92 | |
 | ref/drop_routine.xml | 95 | |
-| parallel.xml | 97 | |
+| parallel.xml | 97 | krysztophe |
 | xfunc.xml | 97 | |
 | xindex.xml | 98 | |
 | monitoring.xml | 103 | |
