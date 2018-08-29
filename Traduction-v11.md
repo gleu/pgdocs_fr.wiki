@@ -16,7 +16,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| amcheck.xml | 41 |krysztophe |
 | regress.xml | 48 | |
 | ref/create_aggregate.xml | 59 | |
 | ecpg.xml | 65 | |
@@ -50,7 +49,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/create_procedure.xml | 358 | |
 | ddl.xml | 423 | |
 | btree.xml | 447 | |
-| ref/pgbench.xml | 508 | krysztophe |
 | bki.xml | 650 | |
 
 ## Tableau des fichiers déjà traités
@@ -67,3 +65,5 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | runtime.xml | 127 | krysztophe |
 | libpq.xml | 200 | krysztophe |
 | config.xml | 716 | krysztophe |
+| amcheck.xml | 41 |krysztophe |
+| ref/pgbench.xml | 508 | krysztophe |
