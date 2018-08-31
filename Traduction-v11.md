@@ -16,7 +16,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| regress.xml | 48 | |
+| regress.xml | 48 | ng-pe (ngo) |
 | ref/create_aggregate.xml | 59 | |
 | ecpg.xml | 65 | |
 | spgist.xml | 66 | |
