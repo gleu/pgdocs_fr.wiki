@@ -20,7 +20,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/create_aggregate.xml | 59 | |
 | ecpg.xml | 65 | |
 | spgist.xml | 66 | |
-| installation.xml | 73 | |
+| installation.xml | 73 | ng-pe (ngo) |
 | datatype.xml | 80 | |
 | textsearch.xml | 84 | |
 | client-auth.xml | 88 | |
