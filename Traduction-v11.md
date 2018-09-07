@@ -16,17 +16,14 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| regress.xml | 48 | ng-pe (ngo) |
 | ref/create_aggregate.xml | 59 | |
 | ecpg.xml | 65 | |
 | spgist.xml | 66 | |
-| installation.xml | 73 | ng-pe (ngo) |
 | datatype.xml | 80 | |
 | textsearch.xml | 84 | |
 | client-auth.xml | 88 | |
 | fdwhandler.xml | 92 | |
 | ref/drop_routine.xml | 95 | |
-| parallel.xml | 97 | krysztophe |
 | xfunc.xml | 97 | |
 | xindex.xml | 98 | |
 | monitoring.xml | 103 | ng-pe (ngo) |
@@ -67,3 +64,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | config.xml | 716 | krysztophe |
 | amcheck.xml | 41 |krysztophe |
 | ref/pgbench.xml | 508 | krysztophe |
+| regress.xml | 48 | ng-pe (ngo) |
+| installation.xml | 73 | ng-pe (ngo) |
+| parallel.xml | 97 | krysztophe |
