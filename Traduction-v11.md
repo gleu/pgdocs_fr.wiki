@@ -19,7 +19,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/create_aggregate.xml | 59 | gleu |
 | ecpg.xml | 65 | gleu |
 | spgist.xml | 66 | |
-| datatype.xml | 80 | |
+| datatype.xml | 80 | gleu |
 | textsearch.xml | 84 | |
 | client-auth.xml | 88 | |
 | fdwhandler.xml | 92 | |
