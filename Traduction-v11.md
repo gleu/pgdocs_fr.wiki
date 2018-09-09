@@ -16,7 +16,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| ref/create_aggregate.xml | 59 | |
+| ref/create_aggregate.xml | 59 | gleu |
 | ecpg.xml | 65 | |
 | spgist.xml | 66 | |
 | datatype.xml | 80 | |
