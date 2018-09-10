@@ -16,14 +16,10 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| ref/create_aggregate.xml | 59 | gleu |
-| ecpg.xml | 65 | gleu |
-| spgist.xml | 66 | gleu |
-| datatype.xml | 80 | gleu |
 | textsearch.xml | 84 | |
 | client-auth.xml | 88 | |
 | fdwhandler.xml | 92 | |
-| ref/drop_routine.xml | 95 | |
+| ref/drop_routine.xml | 95 | gleu |
 | xfunc.xml | 97 | |
 | xindex.xml | 98 | |
 | monitoring.xml | 103 | ng-pe (ngo) |
@@ -67,3 +63,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | regress.xml | 48 | ng-pe (ngo) |
 | installation.xml | 73 | ng-pe (ngo) |
 | parallel.xml | 97 | krysztophe |
+| ref/create_aggregate.xml | 59 | gleu |
+| ecpg.xml | 65 | gleu |
+| spgist.xml | 66 | gleu |
+| datatype.xml | 80 | gleu |
