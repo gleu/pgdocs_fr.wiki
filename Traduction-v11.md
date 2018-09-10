@@ -19,7 +19,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | textsearch.xml | 84 | |
 | client-auth.xml | 88 | |
 | fdwhandler.xml | 92 | |
-| ref/drop_routine.xml | 95 | gleu |
 | xfunc.xml | 97 | |
 | xindex.xml | 98 | |
 | monitoring.xml | 103 | ng-pe (ngo) |
@@ -67,3 +66,4 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ecpg.xml | 65 | gleu |
 | spgist.xml | 66 | gleu |
 | datatype.xml | 80 | gleu |
+| ref/drop_routine.xml | 95 | gleu |
