@@ -17,13 +17,13 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
 | textsearch.xml | 84 | gleu |
-| client-auth.xml | 88 | |
-| fdwhandler.xml | 92 | |
-| xfunc.xml | 97 | |
-| xindex.xml | 98 | |
+| client-auth.xml | 88 | rjuju |
+| fdwhandler.xml | 92 | rjuju |
+| xfunc.xml | 97 | rjuju |
+| xindex.xml | 98 | rjuju |
 | monitoring.xml | 103 | ng-pe (ngo) |
-| ref/alter_routine.xml | 103 | |
-| ref/call.xml | 109 | |
+| ref/alter_routine.xml | 103 | rjuju |
+| ref/call.xml | 109 | rjuju |
 | syntax.xml | 119 | |
 | plpgsql.xml | 129 | |
 | ref/alter_table.xml | 133 | |
