@@ -16,7 +16,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| textsearch.xml | 84 | |
+| textsearch.xml | 84 | gleu |
 | client-auth.xml | 88 | |
 | fdwhandler.xml | 92 | |
 | xfunc.xml | 97 | |
