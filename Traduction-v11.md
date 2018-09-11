@@ -25,7 +25,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/alter_routine.xml | 103 | rjuju |
 | ref/call.xml | 109 | rjuju |
 | syntax.xml | 119 | |
-| plpgsql.xml | 129 | |
+| plpgsql.xml | 129 | gleu |
 | ref/alter_table.xml | 133 | |
 | ref/select.xml | 134 | |
 | ref/psql-ref.xml | 151 | |
