@@ -28,7 +28,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/psql-ref.xml | 151 | gleu |
 | ref/drop_procedure.xml | 163 | |
 | spi.xml | 171 | |
-| catalogs.xml | 173 | |
+| catalogs.xml | 173 | gleu |
 | standalone-install.xml | 202 | |
 | ref/create_index.xml | 219 | |
 | func.xml | 259 | |
