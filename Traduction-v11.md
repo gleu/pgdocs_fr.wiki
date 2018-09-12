@@ -23,7 +23,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | monitoring.xml | 103 | ng-pe (ngo) |
 | ref/alter_routine.xml | 103 | rjuju |
 | ref/call.xml | 109 | rjuju |
-| ref/alter_table.xml | 133 | |
+| ref/alter_table.xml | 133 | gleu |
 | ref/select.xml | 134 | |
 | ref/psql-ref.xml | 151 | |
 | ref/drop_procedure.xml | 163 | |
