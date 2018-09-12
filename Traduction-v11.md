@@ -24,7 +24,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/alter_routine.xml | 103 | rjuju |
 | ref/call.xml | 109 | rjuju |
 | ref/alter_table.xml | 133 | gleu |
-| ref/select.xml | 134 | |
+| ref/select.xml | 134 | gleu |
 | ref/psql-ref.xml | 151 | |
 | ref/drop_procedure.xml | 163 | |
 | spi.xml | 171 | |
