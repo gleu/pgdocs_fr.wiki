@@ -20,15 +20,10 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | fdwhandler.xml | 92 | rjuju |
 | xfunc.xml | 97 | rjuju |
 | xindex.xml | 98 | rjuju |
-| monitoring.xml | 103 | ng-pe (ngo) |
 | ref/alter_routine.xml | 103 | rjuju |
 | ref/call.xml | 109 | rjuju |
-| ref/alter_table.xml | 133 | gleu |
-| ref/select.xml | 134 | gleu |
-| ref/psql-ref.xml | 151 | gleu |
 | ref/drop_procedure.xml | 163 | |
 | spi.xml | 171 | |
-| catalogs.xml | 173 | gleu |
 | standalone-install.xml | 202 | |
 | ref/create_index.xml | 219 | |
 | func.xml | 259 | |
@@ -67,3 +62,8 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | textsearch.xml | 84 | gleu |
 | syntax.xml | 119 | gleu |
 | plpgsql.xml | 129 | gleu |
+| ref/alter_table.xml | 133 | gleu |
+| ref/select.xml | 134 | gleu |
+| ref/psql-ref.xml | 151 | gleu |
+| catalogs.xml | 173 | gleu |
+| monitoring.xml | 103 | ng-pe (ngo) |
