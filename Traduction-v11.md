@@ -25,7 +25,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/drop_procedure.xml | 163 | |
 | spi.xml | 171 | gleu |
 | standalone-install.xml | 202 | |
-| ref/create_index.xml | 219 | |
+| ref/create_index.xml | 219 | gleu |
 | func.xml | 259 | |
 | ref/create_table.xml | 262 | |
 | ref/alter_procedure.xml | 282 | |
