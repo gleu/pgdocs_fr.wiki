@@ -23,10 +23,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/alter_routine.xml | 103 | rjuju |
 | ref/call.xml | 109 | rjuju |
 | ref/drop_procedure.xml | 163 | |
-| spi.xml | 171 | gleu |
 | standalone-install.xml | 202 | |
-| ref/create_index.xml | 219 | gleu |
-| func.xml | 259 | gleu |
 | ref/create_table.xml | 262 | |
 | ref/alter_procedure.xml | 282 | |
 | protocol.xml | 283 | ng-pe (ngo)|
@@ -67,3 +64,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/psql-ref.xml | 151 | gleu |
 | catalogs.xml | 173 | gleu |
 | monitoring.xml | 103 | ng-pe (ngo) |
+| spi.xml | 171 | gleu |
+| ref/create_index.xml | 219 | gleu |
+| func.xml | 259 | gleu |
