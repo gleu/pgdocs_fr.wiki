@@ -23,7 +23,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/alter_routine.xml | 103 | rjuju |
 | ref/call.xml | 109 | rjuju |
 | ref/drop_procedure.xml | 163 | |
-| spi.xml | 171 | |
+| spi.xml | 171 | gleu |
 | standalone-install.xml | 202 | |
 | ref/create_index.xml | 219 | |
 | func.xml | 259 | |
