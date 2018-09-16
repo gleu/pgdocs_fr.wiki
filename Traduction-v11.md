@@ -17,7 +17,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
 | ref/drop_procedure.xml | 163 | |
-| standalone-install.xml | 202 | |
+| standalone-install.xml | 202 | krysztophe |
 | ref/create_table.xml | 262 | |
 | ref/alter_procedure.xml | 282 | |
 | protocol.xml | 283 | ng-pe (ngo)|
