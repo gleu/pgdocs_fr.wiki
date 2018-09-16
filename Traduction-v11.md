@@ -16,12 +16,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| client-auth.xml | 88 | rjuju |
-| fdwhandler.xml | 92 | rjuju |
-| xfunc.xml | 97 | rjuju |
-| xindex.xml | 98 | rjuju |
-| ref/alter_routine.xml | 103 | rjuju |
-| ref/call.xml | 109 | rjuju |
 | ref/drop_procedure.xml | 163 | |
 | standalone-install.xml | 202 | |
 | ref/create_table.xml | 262 | |
@@ -67,3 +61,9 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | spi.xml | 171 | gleu |
 | ref/create_index.xml | 219 | gleu |
 | func.xml | 259 | gleu |
+| client-auth.xml | 88 | rjuju |
+| fdwhandler.xml | 92 | rjuju |
+| xfunc.xml | 97 | rjuju |
+| xindex.xml | 98 | rjuju |
+| ref/alter_routine.xml | 103 | rjuju |
+| ref/call.xml | 109 | rjuju |
