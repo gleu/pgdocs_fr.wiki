@@ -16,7 +16,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| ref/drop_procedure.xml | 163 | krysztophe |
 | standalone-install.xml | 202 | krysztophe |
 | ref/create_table.xml | 262 | |
 | ref/alter_procedure.xml | 282 | |
@@ -67,3 +66,4 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | xindex.xml | 98 | rjuju |
 | ref/alter_routine.xml | 103 | rjuju |
 | ref/call.xml | 109 | rjuju |
+| ref/drop_procedure.xml | 163 | krysztophe |
