@@ -16,7 +16,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| ref/alter_procedure.xml | 282 | |
+| ref/alter_procedure.xml | 282 | pgstef |
 | protocol.xml | 283 | ng-pe (ngo)|
 | ref/create_procedure.xml | 358 | krysztophe |
 | ddl.xml | 423 | |
