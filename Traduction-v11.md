@@ -16,8 +16,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| btree.xml | 447 | rjuju |
-| bki.xml | 650 | rjuju |
 
 ## Tableau des fichiers déjà traités
 
@@ -67,3 +65,5 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | protocol.xml | 283 | ng-pe (ngo)|
 | ddl.xml | 423 | ng-pe (ngo) |
 | ref/create_procedure.xml | 358 | krysztophe |
+| btree.xml | 447 | rjuju |
+| bki.xml | 650 | rjuju |
