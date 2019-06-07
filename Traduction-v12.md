@@ -1,0 +1,122 @@
+# Traduction du manuel de PostgreSQL 12
+
+## Comment aider
+
+* Choisir un fichier à traduire
+* Mettre son nom ou son pseudo dans la colonne Traducteur correspondant au fichier choisi
+* Récupérer le fichier sur le GIT (ou me le demander par mail)
+* Traduire les passages en anglais (le diff est disponible sous la forme d'un patch que j'enverrais à qui le demande)
+* Me renvoyer le fichier résultat.
+
+_Mon adresse mail : guillaume@lelarge.info._
+
+## Tableau des fichiers à mettre à jour
+
+Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fichier patch contenant le diff entre l'ancienne et la nouvelle version. Ne pas hésiter à me le demander par mail.
+
+| Fichier | Nb lignes à traduire | Traducteur |
+| ------- | -------------------- | ---------- |
+| auto-explain.xml | 39 | |
+| backup.xml | 43 | |
+| bki.xml | 129 | |
+| catalogs.xml | 121 | |
+| charset.xml | 55 | |
+| citext.xml | 21 | |
+| client-auth.xml | 87 | |
+| config.xml | 859 | |
+| datatype.xml | 65 | |
+| ddl.xml | 672 | |
+| ecpg.xml | 220 | |
+| extend.xml | 58 | |
+| fdwhandler.xml | 70 | |
+| features.xml | 331 | |
+| func.xml | 1568 | |
+| gin.xml | 9 | |
+| indexam.xml | 20 | |
+| indices.xml | 28 | |
+| information_schema.xml | 64 | |
+| installation.xml | 3 | |
+| json.xml | 280 | |
+| libpq.xml | 160 | |
+| limits.xml | 121 | |
+| maintenance.xml | 35 | |
+| monitoring.xml | 578 | |
+| oid2name.xml | 42 | |
+| perform.xml | 66 | |
+| pg_checksums.xml | 1 | |
+| pgstatstatements.xml | 10 | |
+| planstats.xml | 114 | |
+| plpgsql.xml | 105 | |
+| protocol.xml | 110 | |
+| queries.xml | 74 | |
+| ref/abort.xml | 14 | |
+| ref/alter_domain.xml | 15 | |
+| ref/alter_foreign_table.xml | 81 | |
+| ref/alter_function.xml | 18 | |
+| ref/alter_index.xml | 8 | |
+| ref/alter_table.xml | 80 | |
+| ref/alter_type.xml | 3 | |
+| ref/analyze.xml | 18 | |
+| ref/clusterdb.xml | 11 | |
+| ref/commit.xml | 19 | |
+| ref/copy.xml | 33 | |
+| ref/create_aggregate.xml | 9 | |
+| ref/create_collation.xml | 28 | |
+| ref/create_domain.xml | 24 | |
+| ref/create_foreign_table.xml | 37 | |
+| ref/create_function.xml | 13 | |
+| ref/create_index.xml | 44 | |
+| ref/create_materialized_view.xml | 15 | |
+| ref/create_statistics.xml | 34 | |
+| ref/create_table.xml | 357 | |
+| ref/create_table_as.xml | 24 | |
+| ref/create_tablespace.xml | 12 | |
+| ref/create_trigger.xml | 3 | |
+| ref/createdb.xml | 11 | |
+| ref/createuser.xml | 11 | |
+| ref/dropdb.xml | 11 | |
+| ref/dropuser.xml | 11 | |
+| ref/end.xml | 13 | |
+| ref/explain.xml | 12 | |
+| ref/grant.xml | 64 | |
+| ref/initdb.xml | 14 | |
+| ref/insert.xml | 5 | |
+| ref/pg_basebackup.xml | 12 | |
+| ref/pg_controldata.xml | 11 | |
+| ref/pg_ctl-ref.xml | 13 | |
+| ref/pg_dump.xml | 58 | |
+| ref/pg_dumpall.xml | 55 | |
+| ref/pg_isready.xml | 7 | |
+| ref/pg_receivewal.xml | 7 | |
+| ref/pg_recvlogical.xml | 7 | |
+| ref/pg_resetwal.xml | 17 | |
+| ref/pg_restore.xml | 13 | |
+| ref/pg_rewind.xml | 26 | |
+| ref/pg_waldump.xml | 26 | |
+| ref/pgbench.xml | 76 | |
+| ref/pgupgrade.xml | 59 | |
+| ref/psql-ref.xml | 129 | |
+| ref/reindex.xml | 192 | |
+| ref/reindexdb.xml | 21 | |
+| ref/revoke.xml | 9 | |
+| ref/rollback.xml | 19 | |
+| ref/select.xml | 48 | |
+| ref/select_into.xml | 7 | |
+| ref/vacuum.xml | 74 | |
+| ref/vacuumdb.xml | 95 | |
+| regress.xml | 8 | |
+| runtime.xml | 193 | |
+| sources.xml | 23 | |
+| spgist.xml | 36 | |
+| spi.xml | 16 | |
+| sslinfo.xml | 5 | |
+| storage.xml | 31 | |
+| textsearch.xml | 20 | |
+| trigger.xml | 18 | |
+| vacuumlo.xml | 24 | |
+| xfunc.xml | 121 | |
+
+## Tableau des fichiers déjà traités
+
+| Fichier | Nb lignes à traduire | Traducteur |
+| ------- | -------------------- | ---------- |
