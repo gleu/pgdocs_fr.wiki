@@ -111,7 +111,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | spi.xml | 16 | |
 | sslinfo.xml | 5 | |
 | storage.xml | 31 | |
-| textsearch.xml | 20 | |
+| textsearch.xml | 20 | dverite |
 | trigger.xml | 18 | |
 | vacuumlo.xml | 24 | |
 | xfunc.xml | 121 | |
