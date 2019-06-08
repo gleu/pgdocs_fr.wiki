@@ -95,7 +95,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/pg_waldump.xml | 26 | |
 | ref/pgbench.xml | 76 | |
 | ref/pgupgrade.xml | 59 | |
-| ref/psql-ref.xml | 129 | |
+| ref/psql-ref.xml | 129 | dverite |
 | ref/reindex.xml | 192 | |
 | ref/reindexdb.xml | 21 | |
 | ref/revoke.xml | 9 | |
