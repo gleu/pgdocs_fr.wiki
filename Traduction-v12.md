@@ -82,13 +82,13 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/initdb.xml | 14 | |
 | ref/insert.xml | 5 | |
 | ref/pg_basebackup.xml | 12 | |
-| ref/pg_controldata.xml | 11 | |
-| ref/pg_ctl-ref.xml | 13 | |
+| ref/pg_controldata.xml | 11 | gleu |
+| ref/pg_ctl-ref.xml | 13 | gleu |
 | ref/pg_dump.xml | 58 | |
 | ref/pg_dumpall.xml | 55 | |
-| ref/pg_isready.xml | 7 | |
-| ref/pg_receivewal.xml | 7 | |
-| ref/pg_recvlogical.xml | 7 | |
+| ref/pg_isready.xml | 7 | gleu |
+| ref/pg_receivewal.xml | 7 | gleu |
+| ref/pg_recvlogical.xml | 7 | gleu |
 | ref/pg_resetwal.xml | 17 | |
 | ref/pg_restore.xml | 13 | |
 | ref/pg_rewind.xml | 26 | |
