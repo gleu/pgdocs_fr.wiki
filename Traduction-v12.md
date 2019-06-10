@@ -54,7 +54,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/alter_foreign_table.xml | 81 | |
 | ref/alter_function.xml | 18 | |
 | ref/alter_index.xml | 8 | |
-| ref/alter_table.xml | 80 | Lætitia |
 | ref/alter_type.xml | 3 | |
 | ref/analyze.xml | 18 | |
 | ref/clusterdb.xml | 11 | |
@@ -82,13 +81,8 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/initdb.xml | 14 | |
 | ref/insert.xml | 5 | |
 | ref/pg_basebackup.xml | 12 | |
-| ref/pg_controldata.xml | 11 | gleu |
-| ref/pg_ctl-ref.xml | 13 | gleu |
 | ref/pg_dump.xml | 58 | |
 | ref/pg_dumpall.xml | 55 | |
-| ref/pg_isready.xml | 7 | gleu |
-| ref/pg_receivewal.xml | 7 | gleu |
-| ref/pg_recvlogical.xml | 7 | gleu |
 | ref/pg_resetwal.xml | 17 | |
 | ref/pg_restore.xml | 13 | |
 | ref/pg_rewind.xml | 26 | |
@@ -120,3 +114,9 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ------- | -------------------- | ---------- |
 | ref/psql-ref.xml | 129 | dverite |
 | textsearch.xml | 20 | dverite |
+| ref/pg_controldata.xml | 11 | gleu |
+| ref/pg_ctl-ref.xml | 13 | gleu |
+| ref/pg_isready.xml | 7 | gleu |
+| ref/pg_receivewal.xml | 7 | gleu |
+| ref/pg_recvlogical.xml | 7 | gleu |
+| ref/alter_table.xml | 80 | Lætitia |
