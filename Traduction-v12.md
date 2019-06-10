@@ -54,7 +54,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/alter_foreign_table.xml | 81 | |
 | ref/alter_function.xml | 18 | |
 | ref/alter_index.xml | 8 | |
-| ref/alter_table.xml | 80 | |
+| ref/alter_table.xml | 80 | Lætitia |
 | ref/alter_type.xml | 3 | |
 | ref/analyze.xml | 18 | |
 | ref/clusterdb.xml | 11 | |
@@ -68,7 +68,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/create_index.xml | 44 | |
 | ref/create_materialized_view.xml | 15 | |
 | ref/create_statistics.xml | 34 | |
-| ref/create_table.xml | 357 | |
+| ref/create_table.xml | 357 | Lætitia |
 | ref/create_table_as.xml | 24 | |
 | ref/create_tablespace.xml | 12 | |
 | ref/create_trigger.xml | 3 | |
