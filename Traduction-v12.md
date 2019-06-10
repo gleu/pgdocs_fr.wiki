@@ -95,7 +95,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/pg_waldump.xml | 26 | |
 | ref/pgbench.xml | 76 | |
 | ref/pgupgrade.xml | 59 | |
-| ref/psql-ref.xml | 129 | dverite |
 | ref/reindex.xml | 192 | |
 | ref/reindexdb.xml | 21 | |
 | ref/revoke.xml | 9 | |
@@ -111,7 +110,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | spi.xml | 16 | |
 | sslinfo.xml | 5 | |
 | storage.xml | 31 | |
-| textsearch.xml | 20 | dverite |
 | trigger.xml | 18 | |
 | vacuumlo.xml | 24 | |
 | xfunc.xml | 121 | |
@@ -120,3 +118,5 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
+| ref/psql-ref.xml | 129 | dverite |
+| textsearch.xml | 20 | dverite |
