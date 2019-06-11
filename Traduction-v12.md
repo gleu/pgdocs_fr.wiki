@@ -80,13 +80,8 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/grant.xml | 64 | |
 | ref/initdb.xml | 14 | |
 | ref/insert.xml | 5 | |
-| ref/pg_basebackup.xml | 12 | gleu |
 | ref/pg_dump.xml | 58 | |
 | ref/pg_dumpall.xml | 55 | |
-| ref/pg_resetwal.xml | 17 | gleu |
-| ref/pg_restore.xml | 13 | gleu |
-| ref/pg_rewind.xml | 26 | gleu |
-| ref/pg_waldump.xml | 26 | gleu |
 | ref/pgbench.xml | 76 | |
 | ref/pgupgrade.xml | 59 | |
 | ref/reindex.xml | 192 | |
@@ -120,3 +115,8 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/pg_receivewal.xml | 7 | gleu |
 | ref/pg_recvlogical.xml | 7 | gleu |
 | ref/alter_table.xml | 80 | Lætitia |
+| ref/pg_basebackup.xml | 12 | gleu |
+| ref/pg_resetwal.xml | 17 | gleu |
+| ref/pg_restore.xml | 13 | gleu |
+| ref/pg_rewind.xml | 26 | gleu |
+| ref/pg_waldump.xml | 26 | gleu |
