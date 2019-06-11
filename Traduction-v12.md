@@ -20,8 +20,8 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | backup.xml | 43 | |
 | bki.xml | 129 | |
 | catalogs.xml | 121 | |
-| charset.xml | 55 | |
-| citext.xml | 21 | |
+| charset.xml | 55 | dverite |
+| citext.xml | 21 | dverite |
 | client-auth.xml | 87 | |
 | config.xml | 859 | |
 | datatype.xml | 65 | |
@@ -37,17 +37,17 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | information_schema.xml | 64 | |
 | installation.xml | 3 | |
 | json.xml | 280 | |
-| libpq.xml | 160 | |
+| libpq.xml | 160 | dverite |
 | limits.xml | 121 | |
 | maintenance.xml | 35 | |
 | monitoring.xml | 578 | |
-| oid2name.xml | 42 | |
+| oid2name.xml | 42 | dverite |
 | perform.xml | 66 | |
 | pg_checksums.xml | 1 | |
 | pgstatstatements.xml | 10 | |
 | planstats.xml | 114 | |
 | plpgsql.xml | 105 | |
-| protocol.xml | 110 | |
+| protocol.xml | 110 | dverite |
 | queries.xml | 74 | |
 | ref/abort.xml | 14 | |
 | ref/alter_domain.xml | 15 | |
@@ -60,7 +60,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/commit.xml | 19 | |
 | ref/copy.xml | 33 | |
 | ref/create_aggregate.xml | 9 | |
-| ref/create_collation.xml | 28 | |
+| ref/create_collation.xml | 28 | dverite |
 | ref/create_domain.xml | 24 | |
 | ref/create_foreign_table.xml | 37 | |
 | ref/create_function.xml | 13 | |
@@ -105,7 +105,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | sslinfo.xml | 5 | |
 | storage.xml | 31 | |
 | trigger.xml | 18 | |
-| vacuumlo.xml | 24 | |
+| vacuumlo.xml | 24 | dverite |
 | xfunc.xml | 121 | |
 
 ## Tableau des fichiers déjà traités
