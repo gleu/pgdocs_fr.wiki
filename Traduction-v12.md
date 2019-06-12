@@ -17,7 +17,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
 | auto-explain.xml | 39 | |
-| backup.xml | 43 | |
+| backup.xml | 43 | pgstef |
 | bki.xml | 129 | |
 | catalogs.xml | 121 | |
 | charset.xml | 55 | dverite |
