@@ -78,10 +78,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/end.xml | 13 | |
 | ref/explain.xml | 12 | |
 | ref/grant.xml | 64 | |
-| ref/initdb.xml | 14 | gleu |
 | ref/insert.xml | 5 | |
-| ref/pg_dump.xml | 58 | gleu |
-| ref/pg_dumpall.xml | 55 | gleu |
 | ref/pgbench.xml | 76 | |
 | ref/pgupgrade.xml | 59 | |
 | ref/reindex.xml | 192 | |
@@ -89,9 +86,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/revoke.xml | 9 | |
 | ref/rollback.xml | 19 | |
 | ref/select.xml | 48 | |
-| ref/select_into.xml | 7 | gleu |
 | ref/vacuum.xml | 74 | |
-| ref/vacuumdb.xml | 95 | gleu |
 | regress.xml | 8 | |
 | runtime.xml | 193 | |
 | sources.xml | 23 | |
@@ -120,3 +115,8 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/pg_restore.xml | 13 | gleu |
 | ref/pg_rewind.xml | 26 | gleu |
 | ref/pg_waldump.xml | 26 | gleu |
+| ref/initdb.xml | 14 | gleu |
+| ref/pg_dump.xml | 58 | gleu |
+| ref/pg_dumpall.xml | 55 | gleu |
+| ref/select_into.xml | 7 | gleu |
+| ref/vacuumdb.xml | 95 | gleu |
