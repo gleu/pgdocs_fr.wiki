@@ -19,7 +19,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | auto-explain.xml | 39 | |
 | backup.xml | 43 | pgstef |
 | bki.xml | 129 | |
-| catalogs.xml | 121 | |
+| catalogs.xml | 121 | gleu |
 | charset.xml | 55 | dverite |
 | citext.xml | 21 | dverite |
 | client-auth.xml | 87 | |
@@ -34,18 +34,18 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | gin.xml | 9 | |
 | indexam.xml | 20 | |
 | indices.xml | 28 | |
-| information_schema.xml | 64 | |
-| installation.xml | 3 | |
+| information_schema.xml | 64 | gleu |
+| installation.xml | 3 | gleu |
 | json.xml | 280 | |
 | libpq.xml | 160 | dverite |
 | limits.xml | 121 | |
-| maintenance.xml | 35 | |
+| maintenance.xml | 35 | gleu |
 | monitoring.xml | 578 | |
 | oid2name.xml | 42 | dverite |
 | perform.xml | 66 | |
 | pg_checksums.xml | 1 | |
 | pgstatstatements.xml | 10 | |
-| planstats.xml | 114 | |
+| planstats.xml | 114 | gleu |
 | plpgsql.xml | 105 | |
 | protocol.xml | 110 | dverite |
 | queries.xml | 74 | |
@@ -57,7 +57,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/alter_type.xml | 3 | |
 | ref/analyze.xml | 18 | |
 | ref/clusterdb.xml | 11 | |
-| ref/commit.xml | 19 | gleu |
 | ref/copy.xml | 33 | |
 | ref/create_aggregate.xml | 9 | |
 | ref/create_collation.xml | 28 | dverite |
@@ -71,12 +70,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/create_table_as.xml | 24 | |
 | ref/create_tablespace.xml | 12 | |
 | ref/create_trigger.xml | 3 | |
-| ref/createdb.xml | 11 | gleu |
-| ref/createuser.xml | 11 | gleu |
-| ref/dropdb.xml | 11 | gleu |
-| ref/dropuser.xml | 11 | gleu |
-| ref/end.xml | 13 | gleu |
-| ref/explain.xml | 12 | gleu |
 | ref/grant.xml | 64 | |
 | ref/insert.xml | 5 | |
 | ref/pgbench.xml | 76 | |
@@ -84,7 +77,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/reindex.xml | 192 | |
 | ref/reindexdb.xml | 21 | |
 | ref/revoke.xml | 9 | |
-| ref/rollback.xml | 19 | gleu |
 | ref/select.xml | 48 | |
 | ref/vacuum.xml | 74 | |
 | regress.xml | 8 | |
@@ -120,3 +112,11 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/pg_dumpall.xml | 55 | gleu |
 | ref/select_into.xml | 7 | gleu |
 | ref/vacuumdb.xml | 95 | gleu |
+| ref/commit.xml | 19 | gleu |
+| ref/createdb.xml | 11 | gleu |
+| ref/createuser.xml | 11 | gleu |
+| ref/dropdb.xml | 11 | gleu |
+| ref/dropuser.xml | 11 | gleu |
+| ref/end.xml | 13 | gleu |
+| ref/explain.xml | 12 | gleu |
+| ref/rollback.xml | 19 | gleu |
