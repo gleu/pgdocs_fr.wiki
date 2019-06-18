@@ -17,9 +17,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
 | auto-explain.xml | 39 | |
-| backup.xml | 43 | pgstef |
 | bki.xml | 129 | |
-| catalogs.xml | 121 | gleu |
 | charset.xml | 55 | dverite |
 | citext.xml | 21 | dverite |
 | client-auth.xml | 87 | |
@@ -34,18 +32,14 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | gin.xml | 9 | |
 | indexam.xml | 20 | |
 | indices.xml | 28 | |
-| information_schema.xml | 64 | gleu |
-| installation.xml | 3 | gleu |
 | json.xml | 280 | |
 | libpq.xml | 160 | dverite |
 | limits.xml | 121 | |
-| maintenance.xml | 35 | gleu |
 | monitoring.xml | 578 | |
 | oid2name.xml | 42 | dverite |
 | perform.xml | 66 | |
 | pg_checksums.xml | 1 | |
 | pgstatstatements.xml | 10 | |
-| planstats.xml | 114 | gleu |
 | plpgsql.xml | 105 | |
 | protocol.xml | 110 | dverite |
 | queries.xml | 74 | |
@@ -120,3 +114,9 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/end.xml | 13 | gleu |
 | ref/explain.xml | 12 | gleu |
 | ref/rollback.xml | 19 | gleu |
+| catalogs.xml | 121 | gleu |
+| information_schema.xml | 64 | gleu |
+| installation.xml | 3 | gleu |
+| maintenance.xml | 35 | gleu |
+| planstats.xml | 114 | gleu |
+| backup.xml | 43 | pgstef |
