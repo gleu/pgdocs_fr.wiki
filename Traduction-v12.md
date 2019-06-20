@@ -68,8 +68,8 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/insert.xml | 5 | |
 | ref/pgbench.xml | 76 | |
 | ref/pgupgrade.xml | 59 | |
-| ref/reindex.xml | 192 | |
-| ref/reindexdb.xml | 21 | |
+| ref/reindex.xml | 192 | pgstef |
+| ref/reindexdb.xml | 21 | pgstef |
 | ref/revoke.xml | 9 | |
 | ref/select.xml | 48 | |
 | ref/vacuum.xml | 74 | |
