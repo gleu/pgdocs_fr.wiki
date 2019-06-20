@@ -16,7 +16,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| auto-explain.xml | 39 | |
+| auto-explain.xml | 39 | christophe |
 | bki.xml | 129 | |
 | charset.xml | 55 | dverite |
 | citext.xml | 21 | dverite |
