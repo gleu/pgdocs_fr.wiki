@@ -18,14 +18,12 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| auto-explain.xml | 39 | christophe |
 | bki.xml | 129 | |
 | charset.xml | 55 | dverite |
 | citext.xml | 21 | dverite |
 | client-auth.xml | 87 | |
 | config.xml | 859 | |
 | datatype.xml | 65 | |
-| ddl.xml | 672 | christophe |
 | ecpg.xml | 220 | |
 | extend.xml | 58 | |
 | fdwhandler.xml | 70 | |
@@ -122,3 +120,5 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | maintenance.xml | 35 | gleu |
 | planstats.xml | 114 | gleu |
 | backup.xml | 43 | pgstef |
+| ddl.xml | 672 | christophe |
+| auto-explain.xml | 39 | christophe |
