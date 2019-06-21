@@ -1,12 +1,14 @@
 # Traduction du manuel de PostgreSQL 12
 
+La traduction actuelle est sur la beta 2. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_12_BETA2.
+
 ## Comment aider
 
 * Choisir un fichier à traduire
 * Mettre son nom ou son pseudo dans la colonne Traducteur correspondant au fichier choisi
 * Récupérer le fichier sur le GIT (ou me le demander par mail)
 * Traduire les passages en anglais (le diff est disponible sous la forme d'un patch que j'enverrais à qui le demande)
-* Me renvoyer le fichier résultat.
+* Me renvoyer le fichier résultat, soit le fichier complet soit un patch soit une PR GitHub.
 
 _Mon adresse mail : guillaume@lelarge.info._
 
