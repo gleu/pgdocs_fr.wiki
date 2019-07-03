@@ -19,8 +19,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
 | bki.xml | 129 | pgstef |
-| charset.xml | 55 | dverite |
-| citext.xml | 21 | dverite |
 | client-auth.xml | 87 | |
 | config.xml | 859 | |
 | datatype.xml | 65 | |
@@ -33,10 +31,8 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | indexam.xml | 20 | |
 | indices.xml | 28 | |
 | json.xml | 280 | |
-| libpq.xml | 160 | dverite |
 | limits.xml | 121 | |
 | monitoring.xml | 578 | |
-| oid2name.xml | 42 | dverite |
 | perform.xml | 66 | |
 | pg_checksums.xml | 1 | |
 | pgstatstatements.xml | 10 | |
@@ -68,8 +64,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/insert.xml | 5 | |
 | ref/pgbench.xml | 76 | |
 | ref/pgupgrade.xml | 59 | |
-| ref/reindex.xml | 192 | pgstef |
-| ref/reindexdb.xml | 21 | pgstef |
 | ref/revoke.xml | 9 | |
 | ref/select.xml | 48 | |
 | ref/vacuum.xml | 74 | |
@@ -81,7 +75,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | sslinfo.xml | 5 | |
 | storage.xml | 31 | |
 | trigger.xml | 18 | |
-| vacuumlo.xml | 24 | dverite |
 | xfunc.xml | 121 | |
 
 ## Tableau des fichiers déjà traités
@@ -122,3 +115,10 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | backup.xml | 43 | pgstef |
 | ddl.xml | 672 | christophe |
 | auto-explain.xml | 39 | christophe |
+| charset.xml | 55 | dverite |
+| citext.xml | 21 | dverite |
+| libpq.xml | 160 | dverite |
+| oid2name.xml | 42 | dverite |
+| vacuumlo.xml | 24 | dverite |
+| ref/reindex.xml | 192 | pgstef |
+| ref/reindexdb.xml | 21 | pgstef |
