@@ -18,7 +18,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| bki.xml | 129 | |
+| bki.xml | 129 | pgstef |
 | charset.xml | 55 | dverite |
 | citext.xml | 21 | dverite |
 | client-auth.xml | 87 | |
