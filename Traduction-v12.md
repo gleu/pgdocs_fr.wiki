@@ -20,11 +20,11 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ------- | -------------------- | ---------- |
 | bki.xml | 129 | pgstef |
 | client-auth.xml | 87 | |
-| config.xml | 859 | |
-| datatype.xml | 65 | |
-| ecpg.xml | 220 | |
-| extend.xml | 58 | |
-| fdwhandler.xml | 70 | |
+| config.xml | 859 | gleu |
+| datatype.xml | 65 | gleu |
+| ecpg.xml | 220 | gleu |
+| extend.xml | 58 | gleu |
+| fdwhandler.xml | 70 | gleu |
 | features.xml | 331 | |
 | func.xml | 1568 | |
 | gin.xml | 9 | |
