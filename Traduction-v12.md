@@ -34,7 +34,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | limits.xml | 121 | |
 | monitoring.xml | 578 | |
 | perform.xml | 66 | |
-| pg_checksums.xml | 1 | |
+| pg_checksums.xml | 1 | pgstef |
 | pgstatstatements.xml | 10 | |
 | plpgsql.xml | 105 | |
 | protocol.xml | 110 | dverite |
