@@ -19,17 +19,17 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
 | bki.xml | 129 | pgstef |
-| client-auth.xml | 87 | |
+| client-auth.xml | 87 | rjuju |
 | config.xml | 859 | gleu |
 | datatype.xml | 65 | gleu |
 | ecpg.xml | 220 | gleu |
 | extend.xml | 58 | gleu |
 | fdwhandler.xml | 70 | gleu |
-| features.xml | 331 | |
-| func.xml | 1568 | |
-| gin.xml | 9 | |
-| indexam.xml | 20 | |
-| indices.xml | 28 | |
+| features.xml | 331 | rjuju |
+| func.xml | 1568 | rjuju |
+| gin.xml | 9 | rjuju |
+| indexam.xml | 20 | rjuju|
+| indices.xml | 28 | rjuju |
 | json.xml | 280 | |
 | limits.xml | 121 | |
 | monitoring.xml | 578 | |
