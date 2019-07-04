@@ -34,7 +34,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | limits.xml | 121 | |
 | monitoring.xml | 578 | |
 | perform.xml | 66 | |
-| pg_checksums.xml | 1 | pgstef |
 | pgstatstatements.xml | 10 | |
 | plpgsql.xml | 105 | |
 | protocol.xml | 110 | dverite |
@@ -62,6 +61,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/create_trigger.xml | 3 | |
 | ref/grant.xml | 64 | |
 | ref/insert.xml | 5 | |
+| pg_checksums.xml | 229 | pgstef |
 | ref/pgbench.xml | 76 | |
 | ref/pgupgrade.xml | 59 | |
 | ref/revoke.xml | 9 | |
