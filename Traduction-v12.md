@@ -18,13 +18,10 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| bki.xml | 129 | pgstef |
 | client-auth.xml | 87 | rjuju |
-| config.xml | 859 | gleu |
-| datatype.xml | 65 | gleu |
-| ecpg.xml | 220 | gleu |
-| extend.xml | 58 | gleu |
-| fdwhandler.xml | 70 | gleu |
+| ecpg.xml | 220 |  |
+| extend.xml | 58 |  |
+| fdwhandler.xml | 70 |  |
 | features.xml | 331 | rjuju |
 | func.xml | 1568 | rjuju |
 | gin.xml | 9 | rjuju |
@@ -61,7 +58,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/create_trigger.xml | 3 | |
 | ref/grant.xml | 64 | |
 | ref/insert.xml | 5 | |
-| pg_checksums.xml | 229 | pgstef |
 | ref/pgbench.xml | 76 | |
 | ref/pgupgrade.xml | 59 | |
 | ref/revoke.xml | 9 | |
@@ -122,3 +118,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | vacuumlo.xml | 24 | dverite |
 | ref/reindex.xml | 192 | pgstef |
 | ref/reindexdb.xml | 21 | pgstef |
+| config.xml | 859 | gleu |
+| datatype.xml | 65 | gleu |
+| bki.xml | 129 | pgstef |
+| pg_checksums.xml | 229 | pgstef |
