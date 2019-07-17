@@ -32,30 +32,30 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | monitoring.xml | 578 | |
 | perform.xml | 66 | |
 | pgstatstatements.xml | 10 | |
-| plpgsql.xml | 105 | |
+| plpgsql.xml | 105 | dverite |
 | protocol.xml | 110 | dverite |
 | queries.xml | 74 | |
 | ref/abort.xml | 14 | |
-| ref/alter_domain.xml | 15 | |
-| ref/alter_foreign_table.xml | 81 | |
-| ref/alter_function.xml | 18 | |
-| ref/alter_index.xml | 8 | |
-| ref/alter_type.xml | 3 | |
+| ref/alter_domain.xml | 15 | dverite |
+| ref/alter_foreign_table.xml | 81 | dverite |
+| ref/alter_function.xml | 18 | dverite |
+| ref/alter_index.xml | 8 | dverite |
+| ref/alter_type.xml | 3 | dverite |
 | ref/analyze.xml | 18 | |
 | ref/clusterdb.xml | 11 | |
 | ref/copy.xml | 33 | |
-| ref/create_aggregate.xml | 9 | |
+| ref/create_aggregate.xml | 9 | dverite |
 | ref/create_collation.xml | 28 | dverite |
-| ref/create_domain.xml | 24 | |
-| ref/create_foreign_table.xml | 37 | |
-| ref/create_function.xml | 13 | |
-| ref/create_index.xml | 44 | |
-| ref/create_materialized_view.xml | 15 | |
-| ref/create_statistics.xml | 34 | |
+| ref/create_domain.xml | 24 | dverite |
+| ref/create_foreign_table.xml | 37 | dverite |
+| ref/create_function.xml | 13 | dverite |
+| ref/create_index.xml | 44 | dverite |
+| ref/create_materialized_view.xml | 15 | dverite |
+| ref/create_statistics.xml | 34 | dverite |
 | ref/create_table.xml | 357 | Lætitia |
-| ref/create_table_as.xml | 24 | |
-| ref/create_tablespace.xml | 12 | |
-| ref/create_trigger.xml | 3 | |
+| ref/create_table_as.xml | 24 | dverite |
+| ref/create_tablespace.xml | 12 | dverite |
+| ref/create_trigger.xml | 3 | dverite |
 | ref/grant.xml | 64 | |
 | ref/insert.xml | 5 | |
 | ref/pgbench.xml | 76 | |
@@ -71,7 +71,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | sslinfo.xml | 5 | |
 | storage.xml | 31 | |
 | trigger.xml | 18 | |
-| xfunc.xml | 121 | |
+| xfunc.xml | 121 | dverite |
 
 ## Tableau des fichiers déjà traités
 
