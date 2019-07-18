@@ -41,7 +41,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/alter_function.xml | 18 | dverite |
 | ref/alter_index.xml | 8 | dverite |
 | ref/alter_type.xml | 3 | dverite |
-| ref/analyze.xml | 18 | |
+| ref/analyze.xml | 18 | christophe|
 | ref/clusterdb.xml | 11 | |
 | ref/copy.xml | 33 | |
 | ref/create_aggregate.xml | 9 | dverite |
