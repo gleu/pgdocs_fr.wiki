@@ -27,8 +27,8 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | gin.xml | 9 | rjuju |
 | indexam.xml | 20 | rjuju|
 | indices.xml | 28 | rjuju |
-| json.xml | 280 | |
-| limits.xml | 121 | |
+| json.xml | 280 | superette |
+| limits.xml | 121 | superette |
 | monitoring.xml | 578 | |
 | perform.xml | 66 | |
 | pgstatstatements.xml | 10 | |
@@ -42,8 +42,8 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/alter_index.xml | 8 | dverite |
 | ref/alter_type.xml | 3 | dverite |
 | ref/analyze.xml | 18 | christophe|
-| ref/clusterdb.xml | 11 | |
-| ref/copy.xml | 33 | |
+| ref/clusterdb.xml | 11 | superette |
+| ref/copy.xml | 33 | superette |
 | ref/create_aggregate.xml | 9 | dverite |
 | ref/create_collation.xml | 28 | dverite |
 | ref/create_domain.xml | 24 | dverite |
