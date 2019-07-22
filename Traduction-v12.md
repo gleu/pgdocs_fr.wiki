@@ -32,8 +32,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | monitoring.xml | 578 | |
 | perform.xml | 66 | |
 | pgstatstatements.xml | 10 | |
-| plpgsql.xml | 105 | dverite |
-| protocol.xml | 110 | dverite |
 | queries.xml | 74 | |
 | ref/abort.xml | 14 | |
 | ref/alter_domain.xml | 15 | dverite |
@@ -41,11 +39,9 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/alter_function.xml | 18 | dverite |
 | ref/alter_index.xml | 8 | dverite |
 | ref/alter_type.xml | 3 | dverite |
-| ref/analyze.xml | 18 | christophe|
 | ref/clusterdb.xml | 11 | superette |
 | ref/copy.xml | 33 | superette |
 | ref/create_aggregate.xml | 9 | dverite |
-| ref/create_collation.xml | 28 | dverite |
 | ref/create_domain.xml | 24 | dverite |
 | ref/create_foreign_table.xml | 37 | dverite |
 | ref/create_function.xml | 13 | dverite |
@@ -122,3 +118,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | datatype.xml | 65 | gleu |
 | bki.xml | 129 | pgstef |
 | pg_checksums.xml | 229 | pgstef |
+| plpgsql.xml | 105 | dverite |
+| protocol.xml | 110 | dverite |
+| ref/analyze.xml | 18 | christophe|
+| ref/create_collation.xml | 28 | dverite |
