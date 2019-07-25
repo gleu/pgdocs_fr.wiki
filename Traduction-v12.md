@@ -34,11 +34,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | pgstatstatements.xml | 10 | |
 | queries.xml | 74 | |
 | ref/abort.xml | 14 | |
-| ref/alter_domain.xml | 15 | dverite |
-| ref/alter_foreign_table.xml | 81 | dverite |
-| ref/alter_function.xml | 18 | dverite |
-| ref/alter_index.xml | 8 | dverite |
-| ref/alter_type.xml | 3 | dverite |
 | ref/clusterdb.xml | 11 | superette |
 | ref/copy.xml | 33 | superette |
 | ref/create_aggregate.xml | 9 | dverite |
@@ -122,3 +117,8 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | protocol.xml | 110 | dverite |
 | ref/analyze.xml | 18 | christophe|
 | ref/create_collation.xml | 28 | dverite |
+| ref/alter_domain.xml | 15 | dverite |
+| ref/alter_foreign_table.xml | 81 | dverite |
+| ref/alter_function.xml | 18 | dverite |
+| ref/alter_index.xml | 8 | dverite |
+| ref/alter_type.xml | 3 | dverite |
