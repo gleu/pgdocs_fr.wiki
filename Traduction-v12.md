@@ -57,7 +57,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | regress.xml | 8 | |
 | runtime.xml | 193 | |
 | sources.xml | 23 | |
-| spgist.xml | 36 | |
+| spgist.xml | 36 | rjuju |
 | spi.xml | 16 | |
 | sslinfo.xml | 5 | |
 | storage.xml | 31 | |
