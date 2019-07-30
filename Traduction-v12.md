@@ -18,15 +18,11 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| client-auth.xml | 87 | rjuju |
 | ecpg.xml | 220 |  |
 | extend.xml | 58 |  |
 | fdwhandler.xml | 70 |  |
-| features.xml | 331 | rjuju |
 | func.xml | 1568 | rjuju |
 | gin.xml | 9 | rjuju |
-| indexam.xml | 20 | rjuju|
-| indices.xml | 28 | rjuju |
 | json.xml | 280 | superette |
 | limits.xml | 121 | superette |
 | monitoring.xml | 578 | |
@@ -36,17 +32,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/abort.xml | 14 | |
 | ref/clusterdb.xml | 11 | superette |
 | ref/copy.xml | 33 | superette |
-| ref/create_aggregate.xml | 9 | dverite |
-| ref/create_domain.xml | 24 | dverite |
-| ref/create_foreign_table.xml | 37 | dverite |
-| ref/create_function.xml | 13 | dverite |
-| ref/create_index.xml | 44 | dverite |
-| ref/create_materialized_view.xml | 15 | dverite |
-| ref/create_statistics.xml | 34 | dverite |
 | ref/create_table.xml | 357 | Lætitia |
-| ref/create_table_as.xml | 24 | dverite |
-| ref/create_tablespace.xml | 12 | dverite |
-| ref/create_trigger.xml | 3 | dverite |
 | ref/grant.xml | 64 | |
 | ref/insert.xml | 5 | |
 | ref/pgbench.xml | 76 | |
@@ -57,12 +43,10 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | regress.xml | 8 | |
 | runtime.xml | 193 | |
 | sources.xml | 23 | |
-| spgist.xml | 36 | rjuju |
 | spi.xml | 16 | |
 | sslinfo.xml | 5 | |
 | storage.xml | 31 | |
 | trigger.xml | 18 | |
-| xfunc.xml | 121 | dverite |
 
 ## Tableau des fichiers déjà traités
 
@@ -122,3 +106,19 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/alter_function.xml | 18 | dverite |
 | ref/alter_index.xml | 8 | dverite |
 | ref/alter_type.xml | 3 | dverite |
+| client-auth.xml | 87 | rjuju |
+| features.xml | 331 | rjuju |
+| indexam.xml | 20 | rjuju|
+| indices.xml | 28 | rjuju |
+| ref/create_aggregate.xml | 9 | dverite |
+| ref/create_domain.xml | 24 | dverite |
+| ref/create_foreign_table.xml | 37 | dverite |
+| ref/create_function.xml | 13 | dverite |
+| ref/create_index.xml | 44 | dverite |
+| ref/create_materialized_view.xml | 15 | dverite |
+| ref/create_statistics.xml | 34 | dverite |
+| ref/create_table_as.xml | 24 | dverite |
+| ref/create_tablespace.xml | 12 | dverite |
+| ref/create_trigger.xml | 3 | dverite |
+| spgist.xml | 36 | rjuju |
+| xfunc.xml | 121 | dverite |
