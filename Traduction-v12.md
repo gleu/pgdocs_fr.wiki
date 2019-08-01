@@ -34,13 +34,10 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/copy.xml | 33 | superette |
 | ref/create_table.xml | 357 | Lætitia |
 | ref/grant.xml | 64 | |
-| ref/insert.xml | 5 | |
 | ref/pgbench.xml | 76 | |
 | ref/pgupgrade.xml | 59 | |
-| ref/revoke.xml | 9 | |
 | ref/select.xml | 48 | |
 | ref/vacuum.xml | 74 | |
-| regress.xml | 8 | |
 | runtime.xml | 193 | |
 | sources.xml | 23 | |
 | spi.xml | 16 | |
@@ -122,3 +119,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/create_trigger.xml | 3 | dverite |
 | spgist.xml | 36 | rjuju |
 | xfunc.xml | 121 | dverite |
+| ref/insert.xml | 5 | gleu |
+| ref/revoke.xml | 9 | gleu |
+| regress.xml | 8 | gleu |
