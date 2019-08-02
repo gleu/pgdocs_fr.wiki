@@ -27,9 +27,9 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | limits.xml | 121 | superette |
 | monitoring.xml | 578 | |
 | perform.xml | 66 | |
-| pgstatstatements.xml | 10 | |
+| pgstatstatements.xml | 10 | gleu |
 | queries.xml | 74 | |
-| ref/abort.xml | 14 | |
+| ref/abort.xml | 14 | gleu |
 | ref/clusterdb.xml | 11 | superette |
 | ref/copy.xml | 33 | superette |
 | ref/create_table.xml | 357 | Lætitia |
@@ -39,11 +39,11 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/select.xml | 48 | |
 | ref/vacuum.xml | 74 | |
 | runtime.xml | 193 | |
-| sources.xml | 23 | |
-| spi.xml | 16 | |
-| sslinfo.xml | 5 | |
+| sources.xml | 23 | gleu |
+| spi.xml | 16 | gleu |
+| sslinfo.xml | 5 | gleu |
 | storage.xml | 31 | |
-| trigger.xml | 18 | |
+| trigger.xml | 18 | gleu |
 
 ## Tableau des fichiers déjà traités
 
