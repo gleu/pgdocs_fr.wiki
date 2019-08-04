@@ -26,18 +26,18 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | json.xml | 280 | superette |
 | limits.xml | 121 | superette |
 | monitoring.xml | 578 | |
-| perform.xml | 66 | |
+| perform.xml | 66 | gleu |
 | queries.xml | 74 | |
 | ref/clusterdb.xml | 11 | superette |
 | ref/copy.xml | 33 | superette |
 | ref/create_table.xml | 357 | Lætitia |
-| ref/grant.xml | 64 | |
+| ref/grant.xml | 64 | gleu |
 | ref/pgbench.xml | 76 | |
 | ref/pgupgrade.xml | 59 | |
-| ref/select.xml | 48 | |
+| ref/select.xml | 48 | gleu |
 | ref/vacuum.xml | 74 | |
 | runtime.xml | 193 | |
-| storage.xml | 31 | |
+| storage.xml | 31 | gleu |
 
 ## Tableau des fichiers déjà traités
 
