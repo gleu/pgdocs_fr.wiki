@@ -20,19 +20,16 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ------- | -------------------- | ---------- |
 | ecpg.xml | 220 |  |
 | extend.xml | 58 |  |
-| fdwhandler.xml | 70 | christophe |
 | func.xml | 1568 | rjuju |
 | gin.xml | 9 | rjuju |
 | json.xml | 280 | superette |
 | limits.xml | 121 | superette |
-| monitoring.xml | 578 | gleu |
 | queries.xml | 74 | |
 | ref/clusterdb.xml | 11 | superette |
 | ref/copy.xml | 33 | superette |
 | ref/create_table.xml | 357 | Lætitia |
 | ref/pgbench.xml | 76 | |
 | ref/pgupgrade.xml | 59 | |
-| ref/vacuum.xml | 74 | gleu |
 | runtime.xml | 193 | |
 
 ## Tableau des fichiers déjà traités
@@ -122,3 +119,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/grant.xml | 64 | gleu |
 | ref/select.xml | 48 | gleu |
 | storage.xml | 31 | gleu |
+| ref/vacuum.xml | 74 | gleu |
+| monitoring.xml | 578 | gleu |
+| fdwhandler.xml | 70 | christophe |
