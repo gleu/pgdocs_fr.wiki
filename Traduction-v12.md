@@ -19,12 +19,10 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
 | ecpg.xml | 220 |  |
-| extend.xml | 58 |  |
 | func.xml | 1568 | rjuju |
 | gin.xml | 9 | rjuju |
 | json.xml | 280 | superette |
 | limits.xml | 121 | superette |
-| queries.xml | 74 | gleu |
 | ref/clusterdb.xml | 11 | superette |
 | ref/copy.xml | 33 | superette |
 | ref/create_table.xml | 357 | Lætitia |
@@ -122,3 +120,5 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/vacuum.xml | 74 | gleu |
 | monitoring.xml | 578 | gleu |
 | fdwhandler.xml | 70 | christophe |
+| extend.xml | 58 | gleu |
+| queries.xml | 74 | gleu |
