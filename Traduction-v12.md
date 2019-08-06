@@ -28,9 +28,9 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/clusterdb.xml | 11 | superette |
 | ref/copy.xml | 33 | superette |
 | ref/create_table.xml | 357 | Lætitia |
-| ref/pgbench.xml | 76 | |
-| ref/pgupgrade.xml | 59 | |
-| runtime.xml | 193 | |
+| ref/pgbench.xml | 76 | christophe |
+| ref/pgupgrade.xml | 59 | christophe |
+| runtime.xml | 193 | christophe |
 
 ## Tableau des fichiers déjà traités
 
