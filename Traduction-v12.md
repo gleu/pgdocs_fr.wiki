@@ -1,6 +1,6 @@
 # Traduction du manuel de PostgreSQL 12
 
-La traduction actuelle est sur la beta 2. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_12_BETA2.
+La traduction actuelle est sur la beta 3. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_12_BETA3.
 
 ## Comment aider
 
