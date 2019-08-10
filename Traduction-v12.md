@@ -19,8 +19,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
 | ecpg.xml | 220 |  |
-| func.xml | 1568 | rjuju |
-| gin.xml | 9 | rjuju |
+| func.xml | 1568 | |
 | json.xml | 280 | superette |
 | limits.xml | 121 | superette |
 | ref/clusterdb.xml | 11 | superette |
@@ -103,6 +102,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/create_tablespace.xml | 12 | dverite |
 | ref/create_trigger.xml | 3 | dverite |
 | spgist.xml | 36 | rjuju |
+| gin.xml | 9 | rjuju |
 | xfunc.xml | 121 | dverite |
 | ref/insert.xml | 5 | gleu |
 | ref/revoke.xml | 9 | gleu |
