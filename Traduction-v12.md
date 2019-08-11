@@ -18,7 +18,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| ecpg.xml | 220 |  |
+| ecpg.xml | 220 | dverite |
 | func.xml | 1568 | |
 | json.xml | 280 | superette |
 | limits.xml | 121 | superette |
