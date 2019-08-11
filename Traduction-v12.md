@@ -18,15 +18,12 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| ecpg.xml | 220 | dverite |
 | func.xml | 1568 | |
 | json.xml | 280 | superette |
 | limits.xml | 121 | superette |
 | ref/clusterdb.xml | 11 | superette |
 | ref/copy.xml | 33 | superette |
 | ref/create_table.xml | 357 | Lætitia |
-| ref/pgbench.xml | 76 | gleu |
-| ref/pgupgrade.xml | 59 | gleu |
 | runtime.xml | 193 | christophe |
 
 ## Tableau des fichiers déjà traités
@@ -122,3 +119,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | fdwhandler.xml | 70 | christophe |
 | extend.xml | 58 | gleu |
 | queries.xml | 74 | gleu |
+| ecpg.xml | 220 | gleu |
+| ref/pgbench.xml | 76 | gleu |
+| ref/pgupgrade.xml | 59 | gleu |
