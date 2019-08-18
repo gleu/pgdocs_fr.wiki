@@ -18,7 +18,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| func.xml | 1568 | |
+| func.xml | 1568 | gleu |
 | json.xml | 280 | superette |
 | limits.xml | 121 | superette |
 | ref/clusterdb.xml | 11 | superette |
