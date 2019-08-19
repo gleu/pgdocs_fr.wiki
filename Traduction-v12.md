@@ -18,7 +18,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| func.xml | 1568 | gleu |
 | json.xml | 280 | superette |
 | limits.xml | 121 | superette |
 | ref/clusterdb.xml | 11 | superette |
@@ -122,3 +121,4 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ecpg.xml | 220 | gleu |
 | ref/pgbench.xml | 76 | gleu |
 | ref/pgupgrade.xml | 59 | gleu |
+| func.xml | 1568 | gleu |
