@@ -23,7 +23,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/clusterdb.xml | 11 | superette |
 | ref/copy.xml | 33 | superette |
 | ref/create_table.xml | 357 | Lætitia |
-| runtime.xml | 193 | christophe |
+
 
 ## Tableau des fichiers déjà traités
 
@@ -97,6 +97,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/create_table_as.xml | 24 | dverite |
 | ref/create_tablespace.xml | 12 | dverite |
 | ref/create_trigger.xml | 3 | dverite |
+| runtime.xml | 193 | christophe |
 | spgist.xml | 36 | rjuju |
 | gin.xml | 9 | rjuju |
 | xfunc.xml | 121 | dverite |
