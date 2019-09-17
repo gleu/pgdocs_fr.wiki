@@ -15,7 +15,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 ## Tableau des fichiers à mettre à jour
 
 Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fichier patch contenant le diff entre l'ancienne et la nouvelle version. Ne pas hésiter à me le demander par mail.
-Vous pouvez aussi cloner tous le repo et récupérer le diff de votre fichier avec un `git diff HEAD^ HEAD <file_path>`
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
