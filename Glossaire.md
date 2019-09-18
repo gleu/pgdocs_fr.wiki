@@ -5,7 +5,7 @@
 * **background worker** : ne pas traduire
 * **Bulk** : en masse
 
-* **Checkpoint**: point de reprise/de synchro/checkpoint (mais pas "de vérification")
+* **Checkpoint**: checkpoint (ou point de reprise/de synchro, mais pas "de vérification")
 
 * **Deferrable** : déferrable
 * **Driving table** : table directrice
