@@ -18,10 +18,6 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-| json.xml | 280 | superette |
-| limits.xml | 121 | superette |
-| ref/clusterdb.xml | 11 | superette |
-| ref/copy.xml | 33 | superette |
 
 
 ## Tableau des fichiers déjà traités
@@ -123,3 +119,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ref/pgupgrade.xml | 59 | gleu |
 | func.xml | 1568 | gleu |
 | ref/create_table.xml | 357 | Lætitia |
+| json.xml | 280 | superette |
+| limits.xml | 121 | superette |
+| ref/clusterdb.xml | 11 | superette |
+| ref/copy.xml | 33 | superette |
