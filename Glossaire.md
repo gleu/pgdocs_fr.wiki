@@ -6,7 +6,7 @@
 * **Bulk** : en masse
 
 * **Checkpoint**: checkpoint (ou point de reprise/de synchro, mais pas "de vérification")
-* **Concurrently** : en paralléle ? concurremment ?  FIXME
+* **Concurrently** : en paralléle ? concurremment ? de manière concurrente FIXME
 
 * **Deferrable** : déferrable
 * **Driving table** : table directrice
