@@ -40,7 +40,7 @@
 
 * **Scan (index scan, table scan)** : Parcours
 * **To set** : affecter ? 
-* **Skipping** (dans les messages de PG) : ignoré   FIXME
+* **Skipping** (dans les messages de PG) : ignoré
 
 * **True/false** : Vrai/faux (majuscules ? ne pas traduire ?)
 
