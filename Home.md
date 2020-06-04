@@ -6,10 +6,11 @@
 
 ## Travaux en cours
 
-* [[Traduction v12]]
+* [[Traduction v13]]
 
 ## Travaux terminés
 
+* [[Traduction v12]]
 * [[Traduction v11]]
 * [[Traduction v10]]
 * [[Translation 9.6]]
