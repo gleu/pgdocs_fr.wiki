@@ -39,8 +39,8 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  earthdistance.xml  |  6  | |
 |  extend.xml  |  213  | |
 |  fuzzystrmatch.xml  |  6  | |
-|  geqo.xml  |  11  | |
-|  glossary.xml | NOUVEAU | |
+|  geqo.xml  |  11  | frost242 |
+|  glossary.xml | NOUVEAU | frost242 |
 |  high-availability.xml  |  13  | |
 |  hstore.xml  |  245  | |
 |  installation.xml  |  625  | |
