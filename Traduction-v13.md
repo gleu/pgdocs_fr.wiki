@@ -1,0 +1,122 @@
+# Traduction du manuel de PostgreSQL 13
+
+La traduction actuelle est sur la beta 1. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_13_BETA1.
+
+## Comment aider
+
+* Choisir un fichier à traduire
+* Mettre son nom ou son pseudo dans la colonne Traducteur correspondant au fichier choisi
+* Récupérer le fichier sur le GIT (ou me le demander par mail)
+* Traduire les passages en anglais (le diff est disponible sous la forme d'un patch que j'enverrais à qui le demande)
+* Me renvoyer le fichier résultat, soit le fichier complet soit un patch soit une PR GitHub.
+
+_Mon adresse mail : guillaume@lelarge.info._
+
+## Tableau des fichiers à mettre à jour
+
+Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fichier patch contenant le diff entre l'ancienne et la nouvelle version. Ne pas hésiter à me le demander par mail.
+
+| Fichier | Nb lignes à traduire | Traducteur |
+| ------- | -------------------- | ---------- |
+|  amcheck.xml  |  21  | |
+|  auto-explain.xml  |  20  | |
+|  btree-gin.xml  |  6  | |
+|  btree-gist.xml  |  6  | |
+|  btree.xml  |  510  | |
+|  charset.xml  |  992  | |
+|  citext.xml  |  14  | |
+|  config.xml  |  482  | |
+|  contrib.xml  |  10  | |
+|  cube.xml  |  83  | |
+|  datatype.xml  |  92  | |
+|  ddl.xml  |  13  | |
+|  dict-int.xml  |  16  | |
+|  docguide.xml  |  7  | |
+|  earthdistance.xml  |  6  | |
+|  extend.xml  |  213  | |
+|  fuzzystrmatch.xml  |  6  | |
+|  geqo.xml  |  11  | |
+|  high-availability.xml  |  13  | |
+|  hstore.xml  |  245  | |
+|  installation.xml  |  625  | |
+|  intarray.xml  |  339  | |
+|  isn.xml  |  6  | |
+|  json.xml  |  15  | |
+|  libpq.xml  |  228  | |
+|  lo.xml  |  6  | |
+|  lobj.xml  |  76  | |
+|  logical-replication.xml  |  17  | |
+|  ltree.xml  |  230  | |
+|  maintenance.xml  |  27  | |
+|  manage-ag.xml  |  3  | |
+|  oid2name.xml  |  7  | |
+|  pageinspect.xml  |  103  | |
+|  perform.xml  |  50  | |
+|  pgcrypto.xml  |  8  | |
+|  pgstatstatements.xml  |  255  | |
+|  pgtrgm.xml  |  153  | |
+|  plperl.xml  |  40  | |
+|  plpgsql.xml  |  32  | |
+|  plpython.xml  |  3  | |
+|  postgres-fdw.xml  |  42  | |
+|  protocol.xml  |  35  | |
+|  ref/alter_collation.xml  |  11  | |
+|  ref/alter_function.xml  |  6  | |
+|  ref/alter_index.xml  |  6  | |
+|  ref/alter_materialized_view.xml  |  4  | |
+|  ref/alter_opfamily.xml  |  1  | |
+|  ref/alter_statistics.xml  |  16  | |
+|  ref/alter_table.xml  |  54  | |
+|  ref/alter_tablespace.xml  |  6  | |
+|  ref/alter_trigger.xml  |  4  | |
+|  ref/alter_type.xml  |  126  | |
+|  ref/alter_view.xml  |  18  | |
+|  ref/create_conversion.xml  |  7  | |
+|  ref/create_database.xml  |  22  | |
+|  ref/create_extension.xml  |  18  | |
+|  ref/create_index.xml  |  48  | |
+|  ref/create_language.xml  |  26  | |
+|  ref/create_opclass.xml  |  12  | |
+|  ref/create_publication.xml  |  34  | |
+|  ref/create_table.xml  |  51  | |
+|  ref/create_tablespace.xml  |  14  | |
+|  ref/drop_database.xml  |  33  | |
+|  ref/dropdb.xml  |  12  | |
+|  ref/explain.xml  |  13  | |
+|  ref/insert.xml  |  20  | |
+|  ref/listen.xml  |  23  | |
+|  ref/notify.xml  |  2  | |
+|  ref/pg_basebackup.xml  |  95  | |
+|  ref/pg_dump.xml  |  30  | |
+|  ref/pg_rewind.xml  |  111  | |
+|  ref/pg_waldump.xml  |  12  | |
+|  ref/pgbench.xml  |  694  | |
+|  ref/pgupgrade.xml  |  12  | |
+|  ref/psql-ref.xml  |  204  | |
+|  ref/reindex.xml  |  6  | |
+|  ref/reindexdb.xml  |  23  | |
+|  ref/select.xml  |  4  | |
+|  ref/update.xml  |  4  | |
+|  ref/vacuum.xml  |  54  | |
+|  ref/vacuumdb.xml  |  18  | |
+|  ref/values.xml  |  4  | |
+|  seg.xml  |  80  | |
+|  sepgsql.xml  |  3  | |
+|  spi.xml  |  21  | |
+|  syntax.xml  |  48  | |
+|  tablefunc.xml  |  93  | |
+|  tcn.xml  |  6  | |
+|  textsearch.xml  |  20  | |
+|  trigger.xml  |  25  | |
+|  tsm-system-rows.xml  |  6  | |
+|  tsm-system-time.xml  |  6  | |
+|  unaccent.xml  |  6  | |
+|  uuid-ossp.xml  |  9  | |
+|  vacuumlo.xml  |  7  | |
+|  xfunc.xml  |  59  | |
+|  xindex.xml  |  7  | |
+|  xml2.xml  |  112  | |
+|  xoper.xml  |  12  | |
+
+
+## Tableau des fichiers déjà traités
