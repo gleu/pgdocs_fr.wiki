@@ -20,11 +20,13 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 | ------- | -------------------- | ---------- |
 |  amcheck.xml  |  21  | |
 |  auto-explain.xml  |  20  | |
+|  backup-manifest.xml | NOUVEAU | |
 |  btree-gin.xml  |  6  | |
 |  btree-gist.xml  |  6  | |
 |  btree.xml  |  510  | |
 |  charset.xml  |  992  | |
 |  citext.xml  |  14  | |
+|  color.xml | NOUVEAU | |
 |  config.xml  |  482  | |
 |  contrib.xml  |  10  | |
 |  cube.xml  |  83  | |
@@ -36,6 +38,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 |  extend.xml  |  213  | |
 |  fuzzystrmatch.xml  |  6  | |
 |  geqo.xml  |  11  | |
+|  glossary.xml | NOUVEAU | |
 |  high-availability.xml  |  13  | |
 |  hstore.xml  |  245  | |
 |  installation.xml  |  625  | |
@@ -89,6 +92,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 |  ref/pg_basebackup.xml  |  95  | |
 |  ref/pg_dump.xml  |  30  | |
 |  ref/pg_rewind.xml  |  111  | |
+|  ref/pg_verifybackup.xml | NOUVEAU | |
 |  ref/pg_waldump.xml  |  12  | |
 |  ref/pgbench.xml  |  694  | |
 |  ref/pgupgrade.xml  |  12  | |
