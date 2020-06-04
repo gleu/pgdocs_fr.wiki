@@ -16,6 +16,8 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fichier patch contenant le diff entre l'ancienne et la nouvelle version. Ne pas hésiter à me le demander par mail.
 
+Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4906e30e
+
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
 |  amcheck.xml  |  21  | |
