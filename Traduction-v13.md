@@ -20,7 +20,6 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-|  amcheck.xml  |  21  | Stéphane Lorek |
 |  auto-explain.xml  |  20  | |
 |  backup-manifest.xml | NOUVEAU | |
 |  btree-gin.xml  |  6  | |
@@ -126,3 +125,7 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 
 
 ## Tableau des fichiers déjà traités
+
+| Fichier | Nb lignes à traduire | Traducteur |
+| ------- | -------------------- | ---------- |
+|  amcheck.xml  |  21  | Stéphane Lorek |
