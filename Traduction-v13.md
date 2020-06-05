@@ -41,7 +41,7 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  fuzzystrmatch.xml  |  6  | |
 |  geqo.xml  |  11  | frost242 |
 |  glossary.xml | NOUVEAU | frost242 |
-|  high-availability.xml  |  13  | |
+|  high-availability.xml  |  13  | pgstef |
 |  hstore.xml  |  245  | |
 |  installation.xml  |  625  | |
 |  intarray.xml  |  339  | |
