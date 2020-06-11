@@ -41,7 +41,7 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  glossary.xml | NOUVEAU | frost242 |
 |  high-availability.xml  |  13  | pgstef |
 |  hstore.xml  |  245  | krysztophe |
-|  installation.xml  |  625  | |
+|  installation.xml  |  625  | krysztophe |
 |  intarray.xml  |  339  | |
 |  isn.xml  |  6  | |
 |  json.xml  |  15  | |
@@ -57,7 +57,7 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  perform.xml  |  50  | |
 |  pgcrypto.xml  |  8  | |
 |  pgstatstatements.xml  |  255  | |
-|  pgtrgm.xml  |  153  | |
+|  pgtrgm.xml  |  153  | krysztophe |
 |  plperl.xml  |  40  | |
 |  plpgsql.xml  |  32  | |
 |  plpython.xml  |  3  | |
@@ -89,10 +89,10 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  ref/insert.xml  |  20  | |
 |  ref/listen.xml  |  23  | |
 |  ref/notify.xml  |  2  | |
-|  ref/pg_basebackup.xml  |  95  | |
+|  ref/pg_basebackup.xml  |  95  | krysztophe |
 |  ref/pg_dump.xml  |  30  | |
 |  ref/pg_rewind.xml  |  111  | |
-|  ref/pg_verifybackup.xml | NOUVEAU | |
+|  ref/pg_verifybackup.xml | NOUVEAU | krysztophe |
 |  ref/pg_waldump.xml  |  12  | |
 |  ref/pgbench.xml  |  694  | |
 |  ref/pgupgrade.xml  |  12  | |
