@@ -21,7 +21,7 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
 |  backup-manifest.xml | NOUVEAU |Stéphane Lorek |
-|  btree-gin.xml  |  6  | |
+|  btree-gin.xml  |  6  | pgstef |
 |  btree-gist.xml  |  6  | |
 |  btree.xml  |  510  | |
 |  charset.xml  |  992  | |
