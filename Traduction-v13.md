@@ -20,9 +20,7 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-|  backup-manifest.xml | NOUVEAU |Stéphane Lorek |
-|  btree-gin.xml  |  6  | pgstef |
-|  btree-gist.xml  |  6  | pgstef |
+| functions.xml | COMPLET | gleu |
 |  btree.xml  |  510  |Stéphane Lorek |
 |  charset.xml  |  992  | |
 |  citext.xml  |  14  | |
@@ -39,8 +37,6 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  fuzzystrmatch.xml  |  6  | |
 |  geqo.xml  |  11  | frost242 |
 |  glossary.xml | NOUVEAU | frost242 |
-|  high-availability.xml  |  13  | pgstef |
-|  hstore.xml  |  245  | krysztophe |
 |  installation.xml  |  625  | krysztophe |
 |  intarray.xml  |  339  | |
 |  isn.xml  |  6  | |
@@ -127,5 +123,13 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
-|  amcheck.xml  |  21  | Stéphane Lorek |
-|  auto-explain.xml  |  20  | Stéphane Lorek |
+| amcheck.xml  |  21  | Stéphane Lorek |
+| auto-explain.xml  |  20  | Stéphane Lorek |
+| backup-manifest.xml | NOUVEAU |Stéphane Lorek |
+| btree-gin.xml  |  6  | pgstef |
+| btree-gist.xml  |  6  | pgstef |
+| high-availability.xml  |  13  | pgstef |
+| hstore.xml  |  245  | krysztophe |
+| catalogs.xml  |  ?  | gleu |
+| information_schema.xml  |  ?  | gleu |
+| monitoring.xml  |  ?  | gleu |
