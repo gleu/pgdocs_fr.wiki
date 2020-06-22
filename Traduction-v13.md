@@ -22,16 +22,11 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 | ------- | -------------------- | ---------- |
 | functions.xml | COMPLET | gleu |
 |  charset.xml  |  992  | |
-|  citext.xml  |  14  | gleu |
 |  color.xml | NOUVEAU | |
 |  config.xml  |  482  | |
-|  contrib.xml  |  10  | gleu |
 |  cube.xml  |  83  | Stéphane Lorek |
 |  datatype.xml  |  92  | |
-|  ddl.xml  |  13  | gleu |
 |  dict-int.xml  |  16  | |
-|  docguide.xml  |  7  | gleu |
-|  earthdistance.xml  |  6  | gleu |
 |  extend.xml  |  213  | |
 |  fuzzystrmatch.xml  |  6  | |
 |  geqo.xml  |  11  | frost242 |
@@ -107,11 +102,6 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  tcn.xml  |  6  | |
 |  textsearch.xml  |  20  | |
 |  trigger.xml  |  25  | |
-|  tsm-system-rows.xml  |  6  | gleu |
-|  tsm-system-time.xml  |  6  | gleu |
-|  unaccent.xml  |  6  | gleu |
-|  uuid-ossp.xml  |  9  | gleu |
-|  vacuumlo.xml  |  7  | gleu |
 |  xfunc.xml  |  59  | |
 |  xindex.xml  |  7  | |
 |  xml2.xml  |  112  | |
@@ -133,3 +123,13 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 | information_schema.xml  |  ?  | gleu |
 | monitoring.xml  |  ?  | gleu |
 |  btree.xml  |  510  |Stéphane Lorek |
+|  citext.xml  |  14  | gleu |
+|  contrib.xml  |  10  | gleu |
+|  ddl.xml  |  13  | gleu |
+|  docguide.xml  |  7  | gleu |
+|  earthdistance.xml  |  6  | gleu |
+|  tsm-system-rows.xml  |  6  | gleu |
+|  tsm-system-time.xml  |  6  | gleu |
+|  unaccent.xml  |  6  | gleu |
+|  uuid-ossp.xml  |  9  | gleu |
+|  vacuumlo.xml  |  7  | gleu |
