@@ -107,11 +107,11 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  tcn.xml  |  6  | |
 |  textsearch.xml  |  20  | |
 |  trigger.xml  |  25  | |
-|  tsm-system-rows.xml  |  6  | |
-|  tsm-system-time.xml  |  6  | |
-|  unaccent.xml  |  6  | |
-|  uuid-ossp.xml  |  9  | |
-|  vacuumlo.xml  |  7  | |
+|  tsm-system-rows.xml  |  6  | gleu |
+|  tsm-system-time.xml  |  6  | gleu |
+|  unaccent.xml  |  6  | gleu |
+|  uuid-ossp.xml  |  9  | gleu |
+|  vacuumlo.xml  |  7  | gleu |
 |  xfunc.xml  |  59  | |
 |  xindex.xml  |  7  | |
 |  xml2.xml  |  112  | |
