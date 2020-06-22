@@ -22,16 +22,16 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 | ------- | -------------------- | ---------- |
 | functions.xml | COMPLET | gleu |
 |  charset.xml  |  992  | |
-|  citext.xml  |  14  | |
+|  citext.xml  |  14  | gleu |
 |  color.xml | NOUVEAU | |
 |  config.xml  |  482  | |
-|  contrib.xml  |  10  | |
+|  contrib.xml  |  10  | gleu |
 |  cube.xml  |  83  | |
 |  datatype.xml  |  92  | |
-|  ddl.xml  |  13  | |
+|  ddl.xml  |  13  | gleu |
 |  dict-int.xml  |  16  | |
-|  docguide.xml  |  7  | |
-|  earthdistance.xml  |  6  | |
+|  docguide.xml  |  7  | gleu |
+|  earthdistance.xml  |  6  | gleu |
 |  extend.xml  |  213  | |
 |  fuzzystrmatch.xml  |  6  | |
 |  geqo.xml  |  11  | frost242 |
