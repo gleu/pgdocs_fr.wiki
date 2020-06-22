@@ -26,7 +26,7 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  color.xml | NOUVEAU | |
 |  config.xml  |  482  | |
 |  contrib.xml  |  10  | gleu |
-|  cube.xml  |  83  | |
+|  cube.xml  |  83  | Stéphane Lorek |
 |  datatype.xml  |  92  | |
 |  ddl.xml  |  13  | gleu |
 |  dict-int.xml  |  16  | |
