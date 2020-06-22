@@ -21,7 +21,6 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 | Fichier | Nb lignes à traduire | Traducteur |
 | ------- | -------------------- | ---------- |
 | functions.xml | COMPLET | gleu |
-|  btree.xml  |  510  |Stéphane Lorek |
 |  charset.xml  |  992  | |
 |  citext.xml  |  14  | |
 |  color.xml | NOUVEAU | |
@@ -133,3 +132,4 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 | catalogs.xml  |  ?  | gleu |
 | information_schema.xml  |  ?  | gleu |
 | monitoring.xml  |  ?  | gleu |
+|  btree.xml  |  510  |Stéphane Lorek |
