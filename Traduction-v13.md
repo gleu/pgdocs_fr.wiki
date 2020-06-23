@@ -47,7 +47,6 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  perform.xml  |  50  | |
 |  pgcrypto.xml  |  8  | |
 |  pgstatstatements.xml  |  255  | |
-|  pgtrgm.xml  |  153  | krysztophe |
 |  plperl.xml  |  40  | |
 |  plpgsql.xml  |  32  | |
 |  plpython.xml  |  3  | |
@@ -133,3 +132,4 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  unaccent.xml  |  6  | gleu |
 |  uuid-ossp.xml  |  9  | gleu |
 |  vacuumlo.xml  |  7  | gleu |
+|  pgtrgm.xml  |  153  | krysztophe |
