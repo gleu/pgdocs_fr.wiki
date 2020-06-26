@@ -27,7 +27,7 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  cube.xml  |  83  | Stéphane Lorek |
 |  datatype.xml  |  92  |Stéphane Lorek |
 |  dict-int.xml  |  16  |Stéphane Lorek |
-|  extend.xml  |  213  | |
+|  extend.xml  |  213  | Stéphane Lorek |
 |  fuzzystrmatch.xml  |  6  | |
 |  geqo.xml  |  11  | frost242 |
 |  glossary.xml | NOUVEAU | frost242 |
