@@ -24,9 +24,6 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  charset.xml  |  992  | |
 |  color.xml | NOUVEAU | |
 |  config.xml  |  482  | |
-|  cube.xml  |  83  | Stéphane Lorek |
-|  datatype.xml  |  92  |Stéphane Lorek |
-|  dict-int.xml  |  16  |Stéphane Lorek |
 |  extend.xml  |  213  | Stéphane Lorek |
 |  fuzzystrmatch.xml  |  6  | |
 |  geqo.xml  |  11  | frost242 |
@@ -133,3 +130,6 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  uuid-ossp.xml  |  9  | gleu |
 |  vacuumlo.xml  |  7  | gleu |
 |  pgtrgm.xml  |  153  | krysztophe |
+|  cube.xml  |  83  | Stéphane Lorek |
+|  datatype.xml  |  92  |Stéphane Lorek |
+|  dict-int.xml  |  16  |Stéphane Lorek |
