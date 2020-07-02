@@ -25,11 +25,11 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  color.xml | NOUVEAU | |
 |  config.xml  |  482  | |
 |  extend.xml  |  213  | Stéphane Lorek |
-|  fuzzystrmatch.xml  |  6  | |
+|  fuzzystrmatch.xml  |  6  | Stéphane Lorek |
 |  geqo.xml  |  11  | frost242 |
 |  glossary.xml | NOUVEAU | frost242 |
 |  installation.xml  |  625  | krysztophe |
-|  intarray.xml  |  339  | |
+|  intarray.xml  |  339  |Stéphane Lorek |
 |  isn.xml  |  6  | |
 |  json.xml  |  15  | |
 |  libpq.xml  |  228  | |
