@@ -24,11 +24,9 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  charset.xml  |  992  | |
 |  color.xml | NOUVEAU | |
 |  config.xml  |  482  | |
-|  extend.xml  |  213  | Stéphane Lorek |
 |  fuzzystrmatch.xml  |  6  | Stéphane Lorek |
 |  geqo.xml  |  11  | frost242 |
 |  glossary.xml | NOUVEAU | frost242 |
-|  installation.xml  |  625  | krysztophe |
 |  intarray.xml  |  339  |Stéphane Lorek |
 |  isn.xml  |  6  | |
 |  json.xml  |  15  | |
@@ -78,7 +76,6 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  ref/pg_basebackup.xml  |  95  | krysztophe |
 |  ref/pg_dump.xml  |  30  | |
 |  ref/pg_rewind.xml  |  111  | |
-|  ref/pg_verifybackup.xml | NOUVEAU | krysztophe |
 |  ref/pg_waldump.xml  |  12  | |
 |  ref/pgbench.xml  |  694  | |
 |  ref/pgupgrade.xml  |  12  | |
@@ -133,3 +130,6 @@ Le commit du merge est disponible sur https://github.com/gleu/pgdocs_fr/commit/4
 |  cube.xml  |  83  | Stéphane Lorek |
 |  datatype.xml  |  92  |Stéphane Lorek |
 |  dict-int.xml  |  16  |Stéphane Lorek |
+|  ref/pg_verifybackup.xml | NOUVEAU | krysztophe |
+|  extend.xml  |  213  | Stéphane Lorek |
+|  installation.xml  |  625  | krysztophe |
