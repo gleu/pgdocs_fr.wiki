@@ -39,36 +39,36 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | isn.xml  |  6  | gleu |
 | json.xml  |  15  | |
 | libpq.xml  |  228  | |
-| lo.xml  |  6  | |
+| lo.xml  |  6  | gleu |
 | lobj.xml  |  76  | |
 | logical-replication.xml  |  17  | |
 | ltree.xml  |  230  | |
 | maintenance.xml  |  27  | |
-| manage-ag.xml  |  3  | |
-| monitoring.xml | 10 | |
+| manage-ag.xml  |  3  | gleu |
+| monitoring.xml | 10 | gleu |
 | mvcc.xml | 39 | |
-| oid2name.xml  |  7  | |
+| oid2name.xml  |  7  | gleu |
 | pageinspect.xml  |  103  | |
 | perform.xml  |  50  | |
-| pgcrypto.xml  |  8  | |
+| pgcrypto.xml  |  8  | gleu |
 | pgstatstatements.xml  |  255  | |
 | plperl.xml  |  40  | |
 | plpgsql.xml  |  32  | |
-| plpython.xml  |  3  | |
+| plpython.xml  |  3  | gleu |
 | postgres-fdw.xml  |  42  | |
 | protocol.xml  |  35  | |
 | ref/alter_collation.xml  |  11  | |
-| ref/alter_function.xml  |  6  | |
-| ref/alter_index.xml  |  6  | |
-| ref/alter_materialized_view.xml  |  4  | |
-| ref/alter_opfamily.xml  |  1  | |
+| ref/alter_function.xml  |  6  | gleu |
+| ref/alter_index.xml  |  6  | gleu |
+| ref/alter_materialized_view.xml  |  4  | gleu |
+| ref/alter_opfamily.xml  |  1  | gleu |
 | ref/alter_statistics.xml  |  16  | |
 | ref/alter_table.xml  |  54  | |
-| ref/alter_tablespace.xml  |  6  | |
-| ref/alter_trigger.xml  |  4  | |
+| ref/alter_tablespace.xml  |  6  | gleu |
+| ref/alter_trigger.xml  |  4  | gleu |
 | ref/alter_type.xml  |  126  | |
 | ref/alter_view.xml  |  18  | |
-| ref/create_conversion.xml  |  7  | |
+| ref/create_conversion.xml  |  7  | gleu |
 | ref/create_database.xml  |  22  | |
 | ref/create_extension.xml  |  18  | |
 | ref/create_index.xml  |  48  | |
@@ -82,7 +82,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ref/explain.xml  |  13  | |
 | ref/insert.xml  |  20  | |
 | ref/listen.xml  |  23  | |
-| ref/notify.xml  |  2  | |
+| ref/notify.xml  |  2  | gleu |
 | ref/pg_basebackup.xml  |  95  | krysztophe |
 | ref/pg_dump.xml  |  30  | |
 | ref/pg_rewind.xml  |  111  | |
@@ -90,25 +90,25 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ref/pgbench.xml  |  694  | |
 | ref/pgupgrade.xml  |  12  | |
 | ref/psql-ref.xml  |  204  | |
-| ref/reindex.xml  |  6  | |
+| ref/reindex.xml  |  6  | gleu |
 | ref/reindexdb.xml  |  23  | |
-| ref/select.xml  |  4  | |
-| ref/update.xml  |  4  | |
+| ref/select.xml  |  4  | gleu |
+| ref/update.xml  |  4  | gleu |
 | ref/vacuum.xml  |  54  | |
 | ref/vacuumdb.xml  |  18  | |
-| ref/values.xml  |  4  | |
+| ref/values.xml  |  4  | gleu |
 | runtime.xml | 62 | |
 | seg.xml  |  80  | |
-| sepgsql.xml  |  3  | |
+| sepgsql.xml  |  3  | gleu |
 | spgist.xml | 42 | |
 | spi.xml  |  21  | |
 | syntax.xml  |  48  | |
 | tablefunc.xml  |  93  | |
-| tcn.xml  |  6  | |
+| tcn.xml  |  6  | gleu |
 | textsearch.xml  |  20  | |
 | trigger.xml  |  25  | |
 | xfunc.xml  |  59  | |
-| xindex.xml  |  7  | |
+| xindex.xml  |  7  | gleu |
 | xml2.xml  |  112  | |
 | xoper.xml  |  12  | |
 
