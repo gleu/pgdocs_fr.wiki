@@ -27,16 +27,16 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | color.xml | NOUVEAU | |
 | config.xml  |  482  | |
 | datetime.xml | 224 | |
-| datatype.xml | 6 | |
+| datatype.xml | 6 | gleu |
 | func.xml | COMPLET | gleu |
 | fuzzystrmatch.xml  |  6  | Stéphane Lorek |
 | geqo.xml  |  11  | frost242 |
 | gin.xml | 25 | |
 | gist.xml | 160 | |
 | glossary.xml | NOUVEAU | frost242 |
-| indices.xml | 3 | |
+| indices.xml | 3 | gleu |
 | intarray.xml  |  339  |Stéphane Lorek |
-| isn.xml  |  6  | |
+| isn.xml  |  6  | gleu |
 | json.xml  |  15  | |
 | libpq.xml  |  228  | |
 | lo.xml  |  6  | |
