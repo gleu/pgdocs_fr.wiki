@@ -27,14 +27,14 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | func.xml                        | COMPLET              | gleu           |
 | fuzzystrmatch.xml               | 6                    | Stéphane Lorek |
 | geqo.xml                        | 11                   | frost242       |
-| gin.xml                         | 25                   |                |
+| gin.xml                         | 25                   | gleu           |
 | gist.xml                        | 160                  |                |
 | glossary.xml                    | NOUVEAU              | frost242       |
 | intarray.xml                    | 339                  | Stéphane Lorek |
 | libpq.xml                       | 228                  |                |
 | lobj.xml                        | 76                   |                |
 | ltree.xml                       | 230                  |                |
-| maintenance.xml                 | 27                   |                |
+| maintenance.xml                 | 27                   | gleu           |
 | mvcc.xml                        | 39                   |                |
 | pageinspect.xml                 | 103                  |                |
 | perform.xml                     | 50                   |                |
@@ -45,27 +45,27 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | protocol.xml                    | 35                   |                |
 | ref/alter_table.xml             | 54                   |                |
 | ref/alter_type.xml              | 126                  |                |
-| ref/create_database.xml         | 22                   |                |
+| ref/create_database.xml         | 22                   | gleu           |
 | ref/create_publication.xml      | 34                   |                |
 | ref/create_table.xml            | 51                   |                |
 | ref/drop_database.xml           | 33                   |                |
-| ref/insert.xml                  | 20                   |                |
-| ref/listen.xml                  | 23                   |                |
+| ref/insert.xml                  | 20                   | gleu           |
+| ref/listen.xml                  | 23                   | gleu           |
 | ref/pg_dump.xml                 | 30                   |                |
 | ref/pg_rewind.xml               | 111                  |                |
 | ref/pg_basebackup.xml           | 95                   | krysztophe     |
 | ref/pgbench.xml                 | 694                  |                |
 | ref/psql-ref.xml                | 204                  |                |
-| ref/reindexdb.xml               | 23                   |                |
+| ref/reindexdb.xml               | 23                   | gleu           |
 | ref/vacuum.xml                  | 54                   |                |
 | runtime.xml                     | 62                   |                |
 | seg.xml                         | 80                   |                |
 | spgist.xml                      | 42                   |                |
-| spi.xml                         | 21                   |                |
+| spi.xml                         | 21                   | gleu           |
 | syntax.xml                      | 48                   |                |
 | tablefunc.xml                   | 93                   |                |
-| textsearch.xml                  | 20                   |                |
-| trigger.xml                     | 25                   |                |
+| textsearch.xml                  | 20                   | gleu           |
+| trigger.xml                     | 25                   | gleu           |
 | xfunc.xml                       | 59                   |                |
 | xml2.xml                        | 112                  |                |
 
