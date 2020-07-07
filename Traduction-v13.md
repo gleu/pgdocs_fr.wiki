@@ -19,7 +19,7 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdocs_fr/commit/4906e30e, et celui de la beta 2 est disponible sur https://github.com/gleu/pgdocs_fr/commit/5e195698
 
 | Fichier                         | Nb lignes à traduire | Traducteur     |
-|:--------------------------------|:---------------------|:---------------|
+|:--------------------------------|---------------------:|:---------------|
 | charset.xml                     | 992                  |                |
 | color.xml                       | NOUVEAU              |                |
 | config.xml                      | 482                  |                |
@@ -27,45 +27,36 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | func.xml                        | COMPLET              | gleu           |
 | fuzzystrmatch.xml               | 6                    | Stéphane Lorek |
 | geqo.xml                        | 11                   | frost242       |
-| gin.xml                         | 25                   | gleu           |
 | gist.xml                        | 160                  |                |
 | glossary.xml                    | NOUVEAU              | frost242       |
 | intarray.xml                    | 339                  | Stéphane Lorek |
 | libpq.xml                       | 228                  |                |
 | lobj.xml                        | 76                   |                |
 | ltree.xml                       | 230                  |                |
-| maintenance.xml                 | 27                   | gleu           |
-| mvcc.xml                        | 39                   |                |
+| mvcc.xml                        | 39                   | gleu           |
 | pageinspect.xml                 | 103                  |                |
 | perform.xml                     | 50                   |                |
 | pgstatstatements.xml            | 255                  |                |
-| plperl.xml                      | 40                   |                |
-| plpgsql.xml                     | 32                   |                |
-| postgres-fdw.xml                | 42                   |                |
-| protocol.xml                    | 35                   |                |
+| plperl.xml                      | 40                   | gleu           |
+| plpgsql.xml                     | 32                   | gleu           |
+| postgres-fdw.xml                | 42                   | gleu           |
+| protocol.xml                    | 35                   | gleu           |
 | ref/alter_table.xml             | 54                   |                |
 | ref/alter_type.xml              | 126                  |                |
-| ref/create_database.xml         | 22                   | gleu           |
-| ref/create_publication.xml      | 34                   |                |
+| ref/create_publication.xml      | 34                   | gleu           |
 | ref/create_table.xml            | 51                   |                |
-| ref/drop_database.xml           | 33                   |                |
-| ref/insert.xml                  | 20                   | gleu           |
-| ref/listen.xml                  | 23                   | gleu           |
-| ref/pg_dump.xml                 | 30                   |                |
+| ref/drop_database.xml           | 33                   | gleu           |
+| ref/pg_dump.xml                 | 30                   | gleu           |
 | ref/pg_rewind.xml               | 111                  |                |
 | ref/pg_basebackup.xml           | 95                   | krysztophe     |
 | ref/pgbench.xml                 | 694                  |                |
 | ref/psql-ref.xml                | 204                  |                |
-| ref/reindexdb.xml               | 23                   | gleu           |
 | ref/vacuum.xml                  | 54                   |                |
 | runtime.xml                     | 62                   |                |
 | seg.xml                         | 80                   |                |
-| spgist.xml                      | 42                   |                |
-| spi.xml                         | 21                   | gleu           |
-| syntax.xml                      | 48                   |                |
+| spgist.xml                      | 42                   | gleu           |
+| syntax.xml                      | 48                   | gleu           |
 | tablefunc.xml                   | 93                   |                |
-| textsearch.xml                  | 20                   | gleu           |
-| trigger.xml                     | 25                   | gleu           |
 | xfunc.xml                       | 59                   |                |
 | xml2.xml                        | 112                  |                |
 
@@ -143,3 +134,12 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | tcn.xml                         | 6                    | gleu           |
 | xindex.xml                      | 7                    | gleu           |
 | xoper.xml                       | 12                   | gleu           |
+| gin.xml                         | 25                   | gleu           |
+| maintenance.xml                 | 27                   | gleu           |
+| ref/create_database.xml         | 22                   | gleu           |
+| ref/insert.xml                  | 20                   | gleu           |
+| ref/listen.xml                  | 23                   | gleu           |
+| ref/reindexdb.xml               | 23                   | gleu           |
+| spi.xml                         | 21                   | gleu           |
+| textsearch.xml                  | 20                   | gleu           |
+| trigger.xml                     | 25                   | gleu           |
