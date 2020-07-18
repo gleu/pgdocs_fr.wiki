@@ -25,11 +25,9 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | config.xml            |                  482 |                |
 | datetime.xml          |                  224 |                |
 | func.xml              |              COMPLET | gleu           |
-| fuzzystrmatch.xml     |                    6 | Stéphane Lorek |
 | geqo.xml              |                   11 | frost242       |
 | gist.xml              |                  160 | Stéphane Lorek |
 | glossary.xml          |              NOUVEAU | frost242       |
-| intarray.xml          |                  339 | Stéphane Lorek |
 | libpq.xml             |                  228 |                |
 | lobj.xml              |                   76 |                |
 | ltree.xml             |                  230 |                |
@@ -143,3 +141,5 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ref/pg_dump.xml                 |                   30 | gleu           |
 | spgist.xml                      |                   42 | gleu           |
 | syntax.xml                      |                   48 | gleu           |
+| fuzzystrmatch.xml     |                    6 | Stéphane Lorek |
+| intarray.xml          |                  339 | Stéphane Lorek |
