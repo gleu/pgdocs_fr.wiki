@@ -41,6 +41,8 @@
 * **Scan (index scan, table scan)** : Parcours
 * **To set** : affecter ? 
 * **Skipping** (dans les messages de PG) : ignoré
+* **Standby** : secondaire (standby acceptable aussi)
+* **Streaming** : streaming  (« par flux » serait juste mais inusité)
 
 * **True/false** : Vrai/faux (majuscules ? ne pas traduire ?)
 
