@@ -37,7 +37,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ref/alter_type.xml    |                  126 |                |
 | ref/create_table.xml  |                   51 |                |
 | ref/pg_rewind.xml     |                  111 |                |
-| ref/pg_basebackup.xml |                   95 | krysztophe     |
 | ref/pgbench.xml       |                  694 | krysztophe     |
 | ref/psql-ref.xml      |                  204 |                |
 | ref/vacuum.xml        |                   54 |                |
@@ -143,3 +142,4 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | fuzzystrmatch.xml               |                    6 | Stéphane Lorek |
 | intarray.xml                    |                  339 | Stéphane Lorek |
 | gist.xml                        |                  160 | Stéphane Lorek |
+| ref/pg_basebackup.xml           |                   95 | krysztophe     |
