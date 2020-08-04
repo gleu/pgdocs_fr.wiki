@@ -28,7 +28,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | geqo.xml              |                   11 | frost242       |
 | glossary.xml          |              NOUVEAU | frost242       |
 | libpq.xml             |                  228 | Stéphane Lorek |
-| lobj.xml              |                   76 |                |
+| lobj.xml              |                   76 | Stéphane Lorek |
 | ltree.xml             |                  230 |                |
 | pageinspect.xml       |                  103 |                |
 | perform.xml           |                   50 |                |
