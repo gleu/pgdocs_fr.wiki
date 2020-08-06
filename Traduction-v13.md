@@ -30,8 +30,8 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | libpq.xml             |                  228 | Stéphane Lorek |
 | lobj.xml              |                   76 | Stéphane Lorek |
 | ltree.xml             |                  230 |                |
-| pageinspect.xml       |                  103 |                |
-| perform.xml           |                   50 |                |
+| pageinspect.xml       |                  103 | gleu           |
+| perform.xml           |                   50 | gleu           |
 | pgstatstatements.xml  |                  255 |                |
 | ref/alter_table.xml   |                   54 |                |
 | ref/alter_type.xml    |                  126 |                |
