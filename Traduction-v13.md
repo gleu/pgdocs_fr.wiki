@@ -27,12 +27,8 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | func.xml              |              COMPLET | gleu           |
 | geqo.xml              |                   11 | frost242       |
 | glossary.xml          |              NOUVEAU | frost242       |
-| libpq.xml             |                  228 | Stéphane Lorek |
 | lobj.xml              |                   76 | Stéphane Lorek |
 | ltree.xml             |                  230 |                |
-| pageinspect.xml       |                  103 | gleu           |
-| perform.xml           |                   50 | gleu           |
-| pgstatstatements.xml  |                  255 | gleu           |
 | ref/alter_table.xml   |                   54 |                |
 | ref/alter_type.xml    |                  126 |                |
 | ref/create_table.xml  |                   51 |                |
@@ -143,3 +139,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | intarray.xml                    |                  339 | Stéphane Lorek |
 | gist.xml                        |                  160 | Stéphane Lorek |
 | ref/pg_basebackup.xml           |                   95 | krysztophe     |
+| libpq.xml                       |                  228 | Stéphane Lorek |
+| pageinspect.xml                 |                  103 | gleu           |
+| perform.xml                     |                   50 | gleu           |
+| pgstatstatements.xml            |                  255 | gleu           |
