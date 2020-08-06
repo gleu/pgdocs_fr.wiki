@@ -32,7 +32,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ltree.xml             |                  230 |                |
 | pageinspect.xml       |                  103 | gleu           |
 | perform.xml           |                   50 | gleu           |
-| pgstatstatements.xml  |                  255 |                |
+| pgstatstatements.xml  |                  255 | gleu           |
 | ref/alter_table.xml   |                   54 |                |
 | ref/alter_type.xml    |                  126 |                |
 | ref/create_table.xml  |                   51 |                |
