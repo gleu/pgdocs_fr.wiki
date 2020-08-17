@@ -29,7 +29,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | glossary.xml          |              NOUVEAU | frost242       |
 | lobj.xml              |                   76 | Stéphane Lorek |
 | ltree.xml             |                  230 |                |
-| ref/alter_table.xml   |                   54 |                |
+| ref/alter_table.xml   |                   54 | pierrehilbert  |
 | ref/alter_type.xml    |                  126 |                |
 | ref/create_table.xml  |                   51 |                |
 | ref/pg_rewind.xml     |                  111 |                |
