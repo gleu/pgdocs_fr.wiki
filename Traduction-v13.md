@@ -26,7 +26,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | func.xml              |              COMPLET | gleu           |
 | geqo.xml              |                   11 | frost242       |
 | glossary.xml          |              NOUVEAU | frost242       |
-| ltree.xml             |                  230 | Stéphane Lorek |
 | ref/alter_type.xml    |                  126 |                |
 | ref/pg_rewind.xml     |                  111 |                |
 | ref/psql-ref.xml      |                  204 |                |
@@ -143,3 +142,4 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ref/create_table.xml            |                   51 | pierrehilbert  |
 | ref/pgbench.xml                 |                  694 | krysztophe     |
 | datetime.xml                    |                  224 | gleu           |
+| ltree.xml                       |                  230 | Stéphane Lorek |
