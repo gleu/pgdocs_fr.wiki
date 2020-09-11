@@ -30,7 +30,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ref/pg_rewind.xml     |                  111 |                |
 | ref/psql-ref.xml      |                  204 |                |
 | ref/vacuum.xml        |                   54 |                |
-| runtime.xml           |                   62 | Stéphane Lorek |
 | seg.xml               |                   80 |                |
 | tablefunc.xml         |                   93 |                |
 | xfunc.xml             |                   59 |                |
@@ -143,3 +142,4 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ref/pgbench.xml                 |                  694 | krysztophe     |
 | datetime.xml                    |                  224 | gleu           |
 | ltree.xml                       |                  230 | Stéphane Lorek |
+| runtime.xml           |                   62 | Stéphane Lorek |
