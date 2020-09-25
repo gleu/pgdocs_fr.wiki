@@ -21,7 +21,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | Fichier               | Nb lignes à traduire | Traducteur     |
 |:----------------------|---------------------:|:---------------|
 | charset.xml           |                  992 |                |
-| color.xml             |              NOUVEAU |                |
+| color.xml             |              NOUVEAU | Stéphane Lorek |
 | config.xml            |                  482 |                |
 | func.xml              |              COMPLET | gleu           |
 | geqo.xml              |                   11 | frost242       |
