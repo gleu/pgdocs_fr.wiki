@@ -16,17 +16,15 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fichier patch contenant le diff entre l'ancienne et la nouvelle version. Ne pas hésiter à me le demander par mail.
 
-Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdocs_fr/commit/4906e30e, et celui de la beta 2 est disponible sur https://github.com/gleu/pgdocs_fr/commit/5e195698
+Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdocs_fr/commit/4906e30e, celui de la beta 2 est disponible sur https://github.com/gleu/pgdocs_fr/commit/5e195698.
 
 | Fichier               | Nb lignes à traduire | Traducteur     |
 |:----------------------|---------------------:|:---------------|
 | charset.xml           |                  992 |                |
-| color.xml             |              NOUVEAU | Stéphane Lorek |
 | config.xml            |                  482 |                |
 | func.xml              |              COMPLET | gleu           |
 | geqo.xml              |                   11 | frost242       |
 | glossary.xml          |              NOUVEAU | frost242       |
-| ref/alter_type.xml    |                  126 | Stéphane Lorek |
 | ref/pg_rewind.xml     |                  111 | Stéphane Lorek |
 | ref/psql-ref.xml      |                  204 |                |
 | ref/vacuum.xml        |                   54 |                |
@@ -142,4 +140,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ref/pgbench.xml                 |                  694 | krysztophe     |
 | datetime.xml                    |                  224 | gleu           |
 | ltree.xml                       |                  230 | Stéphane Lorek |
-| runtime.xml           |                   62 | Stéphane Lorek |
+| runtime.xml                     |                   62 | Stéphane Lorek |
+| ref/alter_type.xml              |                  126 | Stéphane Lorek |
+| color.xml                       |              NOUVEAU | Stéphane Lorek |
