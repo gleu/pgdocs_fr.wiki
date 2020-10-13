@@ -26,7 +26,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | geqo.xml              |                   11 | frost242       |
 | glossary.xml          |              NOUVEAU | frost242       |
 | ref/psql-ref.xml      |                  204 | Stéphane Lorek |
-| ref/vacuum.xml        |                   54 |                |
+| ref/vacuum.xml        |                   54 | Stéphane Lorek |
 | seg.xml               |                   80 |                |
 | tablefunc.xml         |                   93 |                |
 | xfunc.xml             |                   59 |                |
