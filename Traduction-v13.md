@@ -20,10 +20,9 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier               | Nb lignes à traduire | Traducteur     |
 |:----------------------|---------------------:|:---------------|
-| geqo.xml              |                   11 | gleu           |
-| glossary.xml          |              NOUVEAU | frost242       |
+| glossary.xml          |              NOUVEAU |                |
 | seg.xml               |                   80 | Stéphane Lorek |
-| xfunc.xml             |                   59 |                |
+| xfunc.xml             |                   59 | gleu           |
 
 
 ## Tableau des fichiers déjà traités
@@ -143,3 +142,4 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | config.xml                      |                  482 | gleu           |
 | xml2.xml                        |                  112 | gleu           |
 | tablefunc.xml                   |                   93 | gleu           |
+| geqo.xml                        |                   11 | gleu           |
