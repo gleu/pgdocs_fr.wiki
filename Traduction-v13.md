@@ -22,7 +22,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 |:----------------------|---------------------:|:---------------|
 | glossary.xml          |              NOUVEAU |                |
 | seg.xml               |                   80 | Stéphane Lorek |
-| xfunc.xml             |                   59 | gleu           |
 
 
 ## Tableau des fichiers déjà traités
@@ -143,3 +142,4 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | xml2.xml                        |                  112 | gleu           |
 | tablefunc.xml                   |                   93 | gleu           |
 | geqo.xml                        |                   11 | gleu           |
+| xfunc.xml                       |                   59 | gleu           |
