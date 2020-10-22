@@ -2,6 +2,7 @@
 
 ## Aide
 
+* [[Générer la doc]]
 * [[Glossaire]]
 
 ## Travaux en cours
