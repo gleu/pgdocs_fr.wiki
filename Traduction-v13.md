@@ -16,7 +16,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fichier patch contenant le diff entre l'ancienne et la nouvelle version. Ne pas hésiter à me le demander par mail.
 
-Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdocs_fr/commit/4906e30e, celui de la beta 2 est disponible sur https://github.com/gleu/pgdocs_fr/commit/5e195698.
+Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdocs_fr/commit/4906e30e, celui de la beta 2 sur https://github.com/gleu/pgdocs_fr/commit/5e195698, celui de la beta 3 sur d25b80bad880a8ecec87fdffe1765974e2fde24f et celui de la RC1 sur c152544cc8439d1398d35beb77e961cba146933b.
 
 | Fichier               | Nb lignes à traduire | Traducteur     |
 |:----------------------|---------------------:|:---------------|
