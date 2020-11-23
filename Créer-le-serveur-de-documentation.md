@@ -1,17 +1,15 @@
-# Créer le serveur de documentation
-
 Voici les différentes étapes pour mettre en place un serveur web proposant la documentation et son moteur de recherche.
 
 Les étapes fonctionnent sur un CentOS 8, installation minimale.
 
-## Installation des logiciels divers
+# Installation des logiciels divers
 
 ```
 dnf install -y epel-release
 dnf install -y vim git tar bzip2 tidy
 ```
 
-## Installation de PostgreSQL
+# Installation de PostgreSQL
 
 ```
 dnf install -y https://download.postgresql.org/pub/repos/yum/reporpms/EL-8-x86_64/pgdg-redhat-repo-latest.noarch.rpm
@@ -22,7 +20,7 @@ systemctl enable postgresql-13
 systemctl start postgresql-13
 ```
 
-## Installation de nginx
+# Installation de nginx
 
 ```
 dnf -y install nginx php php-pgsql php-fpm
@@ -52,7 +50,7 @@ firewall-cmd --permanent --list-all
 firewall-cmd --reload
 ```
 
-## Installation du site web
+# Installation du site web
 
 ```
 cd /home/guillaume
@@ -66,7 +64,7 @@ chown -R nginx:nginx .
 chcon -Rt httpd_sys_content_t .
 ```
 
-## Installation de la base de données
+# Installation de la base de données
 
 ```
 createuser docspgfr
@@ -75,7 +73,7 @@ psql -c "\password docspgfr"
 psql -f ~guillaume/pgdocs_fr/www-docs.postgresql.fr/tools/docspgfr_schema.dump -h localhost -U docspgfr docspgfr
 ```
 
-## Intégration des versions
+# Intégration des versions
 
 ```
 ./tools/addrelease.php -d docspgfr -h localhost -U docspgfr -W 9.5 9.5
