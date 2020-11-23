@@ -3,6 +3,7 @@
 ## Aide
 
 * [[Générer la doc]]
+* [[Créer le serveur de documentation]]
 * [[Glossaire]]
 
 ## Travaux en cours
