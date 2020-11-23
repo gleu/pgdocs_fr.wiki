@@ -1,12 +1,10 @@
-# Générer la doc
-
 À partir de la version 10, générer la documentation est plus facile et plus rapide.
 
 Il faut avoir installé au minimum les outils make (pour utiliser le Makefile), git (pour récupérer le dépôt de la traduction) et xsltproc (pour générer à peu près tout).
 
 Pour générer les PDF, il faudra en plus les outils fop et java (fop étant programmé en Java).
 
-## Installation des outils nécessaires
+# Installation des outils nécessaires
 
 Sur CentOS 8 par exemple :
 
@@ -25,7 +23,7 @@ export PATH=~/fop-2.5/fop/fop:$PATH
 
 Sur Fedora 31, il existe un paquet fop pour la version 2.4. C'est celui que j'utilise pour la génération de la documentation.
 
-## Récupération du dépôt git de la traduction
+# Récupération du dépôt git de la traduction
 
 Cette commande suffit pour récupérer tout le dépôt :
 
@@ -33,7 +31,7 @@ Cette commande suffit pour récupérer tout le dépôt :
 git clone https://github.com/gleu/pgdocs_fr.git
 ```
 
-## Génération de la doc
+# Génération de la doc
 
 La génération se fait en utilisant la commande `make` dans le répertoire `pgdocs_fr.git/postgresql`. Plusieurs cibles de restauration sont disponibles :
 
