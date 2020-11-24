@@ -2,8 +2,10 @@
 
 ## Aide
 
-* [[Générer la doc]]
 * [[Créer le serveur de documentation]]
+* [[Générer la doc]]
+* [[Nouvelle version majeure]]
+* [[Nouvelle version mineure]]
 * [[Glossaire]]
 
 ## Travaux en cours
