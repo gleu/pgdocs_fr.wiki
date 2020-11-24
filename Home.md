@@ -3,7 +3,7 @@
 ## Aide
 
 * [[Créer le serveur de documentation]]
-* [[Générer la doc]]
+* [[Générer la documentation]]
 * [[Nouvelle version majeure]]
 * [[Nouvelle version mineure]]
 * [[Glossaire]]
