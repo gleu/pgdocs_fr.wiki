@@ -44,6 +44,7 @@
 * **Standby** : secondaire (standby acceptable aussi)
 * **Streaming** : streaming  (« par flux » serait juste mais inusité)
 
+* **Trigger** : Trigger (supprimer <strike>déclencheur</strike> s'il traîne encore)
 * **True/false** : Vrai/faux (majuscules ? ne pas traduire ?)
 
 * **Worker** : Worker
