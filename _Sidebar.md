@@ -4,4 +4,4 @@
 * [[Nouvelle version mineure]]
 * [[Glossaire]]
 * Traduction en cours
-  * aucune
+  * [[Traduction v14]]
