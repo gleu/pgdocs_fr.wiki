@@ -30,14 +30,12 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | catalogs.xml                        |                  562 |            |
 | client-auth.xml                     |                   32 |            |
 | config.xml                          |                  668 |            |
-| contrib.xml                         |                    3 | gleu       |
 | datatype.xml                        |                  137 |            |
 | ddl.xml                             |                   10 | gleu       |
 | ecpg.xml                            |                  252 |            |
 | extend.xml                          |                   44 |            |
 | fdwhandler.xml                      |                  263 |            |
 | func.xml                            |                 1449 |            |
-| gin.xml                             |                    4 | gleu       |
 | gist.xml                            |                  106 |            |
 | glossary.xml                        |                   13 |            |
 | high-availability.xml               |                   64 |            |
@@ -51,7 +49,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | json.xml                            |                   99 |            |
 | keywords.xml                        |                   13 |            |
 | libpq.xml                           |                  699 |            |
-| lobj.xml                            |                    4 | gleu       |
 | logicaldecoding.xml                 |                  509 |            |
 | logical-replication.xml             |                   30 |            |
 | maintenance.xml                     |                    6 | gleu       |
@@ -62,8 +59,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | perform.xml                         |                    7 | gleu       |
 | pgstatstatements.xml                |                   94 |            |
 | pgsurgery.xml                       |                  108 |            |
-| pgtrgm.xml                          |                    4 | gleu       |
-| plhandler.xml                       |                    4 | gleu       |
 | plpgsql.xml                         |                  144 |            |
 | postgres-fdw.xml                    |                  233 |            |
 | protocol.xml                        |                  408 |            |
@@ -71,7 +66,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | query.xml                           |                   24 |            |
 | rangetypes.xml                      |                   82 |            |
 | ref/alter_collation.xml             |                   17 |            |
-| ref/alter_extension.xml             |                    3 | gleu       |
 | ref/alter_subscription.xml          |                   34 |            |
 | ref/alter_table.xml                 |                   53 |            |
 | ref/alter_type.xml                  |                    8 |            |
@@ -127,5 +121,11 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 
 ## Tableau des fichiers déjà traités
 
-| Fichier                         | Nb lignes à traduire | Traducteur     |
-|:--------------------------------|---------------------:|:---------------|
+| Fichier                             | Nb lignes à traduire | Traducteur |
+|:------------------------------------|---------------------:|:-----------|
+| contrib.xml                         |                    3 | gleu       |
+| gin.xml                             |                    4 | gleu       |
+| lobj.xml                            |                    4 | gleu       |
+| pgtrgm.xml                          |                    4 | gleu       |
+| plhandler.xml                       |                    4 | gleu       |
+| ref/alter_extension.xml             |                    3 | gleu       |
