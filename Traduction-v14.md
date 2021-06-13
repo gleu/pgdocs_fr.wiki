@@ -22,7 +22,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 |:------------------------------------|---------------------:|:-----------|
 | amcheck.xml                         |                  199 |  slor          |
 | appendix-obsolete-default-roles.xml |                   23 |  slor          |
-| arch-dev.xml                        |                   26 |            |
+| arch-dev.xml                        |                   26 |  slor          |
 | backup.xml                          |                    9 | gleu       |
 | bki.xml                             |                   28 |            |
 | brin.xml                            |                  718 |            |
