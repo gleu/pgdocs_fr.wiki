@@ -20,12 +20,10 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                             | Nb lignes à traduire | Traducteur |
 |:------------------------------------|---------------------:|:-----------|
-| amcheck.xml                         |                  199 |  slor          |
-| appendix-obsolete-default-roles.xml |                   23 |  slor          |
-| arch-dev.xml                        |                   26 |  slor          |
+| arch-dev.xml                        |                   26 |  slor      |
 | backup.xml                          |                    9 | gleu       |
-| bki.xml                             |                   28 |  slor          |
-| brin.xml                            |                  718 |  slor          |
+| bki.xml                             |                   28 |  slor      |
+| brin.xml                            |                  718 |  slor      |
 | btree.xml                           |                  117 |            |
 | catalogs.xml                        |                  562 |            |
 | client-auth.xml                     |                   32 |            |
@@ -38,7 +36,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | func.xml                            |                 1449 |            |
 | gist.xml                            |                  106 |            |
 | glossary.xml                        |                   13 |            |
-| high-availability.xml               |                   64 | pgstef     |
 | hstore.xml                          |                   42 |            |
 | indexam.xml                         |                   55 |            |
 | indices.xml                         |                   46 |            |
@@ -51,7 +48,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | libpq.xml                           |                  699 |            |
 | logicaldecoding.xml                 |                  509 |            |
 | logical-replication.xml             |                   30 |            |
-| maintenance.xml                     |                    6 | gleu       |
 | monitoring.xml                      |                  609 |            |
 | oldsnapshot.xml                     |                   34 |            |
 | pageinspect.xml                     |                   91 |            |
@@ -129,3 +125,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | pgtrgm.xml                          |                    4 | gleu       |
 | plhandler.xml                       |                    4 | gleu       |
 | ref/alter_extension.xml             |                    3 | gleu       |
+| maintenance.xml                     |                    6 | gleu       |
+| amcheck.xml                         |                  199 | slor       |
+| appendix-obsolete-default-roles.xml |                   23 | slor       |
+| high-availability.xml               |                   64 | pgstef     |
