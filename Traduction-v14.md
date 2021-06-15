@@ -38,7 +38,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | func.xml                            |                 1449 |            |
 | gist.xml                            |                  106 |            |
 | glossary.xml                        |                   13 |            |
-| high-availability.xml               |                   64 |            |
+| high-availability.xml               |                   64 | pgstef     |
 | hstore.xml                          |                   42 |            |
 | indexam.xml                         |                   55 |            |
 | indices.xml                         |                   46 |            |
