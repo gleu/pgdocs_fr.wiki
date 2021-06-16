@@ -24,7 +24,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | backup.xml                          |                    9 | gleu       |
 | bki.xml                             |                   28 |  slor      |
 | brin.xml                            |                  718 |  slor      |
-| btree.xml                           |                  117 |            |
+| btree.xml                           |                  117 |  slor      |
 | catalogs.xml                        |                  562 |            |
 | client-auth.xml                     |                   32 |            |
 | config.xml                          |                  668 |            |
