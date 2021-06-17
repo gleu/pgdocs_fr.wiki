@@ -20,10 +20,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                             | Nb lignes à traduire | Traducteur |
 |:------------------------------------|---------------------:|:-----------|
-| arch-dev.xml                        |                   26 |  slor      |
 | backup.xml                          |                    9 | gleu       |
-| bki.xml                             |                   28 |  slor      |
-| brin.xml                            |                  718 |  slor      |
 | btree.xml                           |                  117 |  slor      |
 | catalogs.xml                        |                  562 |            |
 | client-auth.xml                     |                   32 |            |
@@ -129,3 +126,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | amcheck.xml                         |                  199 | slor       |
 | appendix-obsolete-default-roles.xml |                   23 | slor       |
 | high-availability.xml               |                   64 | pgstef     |
+| arch-dev.xml                        |                   26 |  slor      |
+| bki.xml                             |                   28 |  slor      |
+| brin.xml                            |                  718 |  slor      |
