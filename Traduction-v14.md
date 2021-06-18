@@ -42,7 +42,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | install-windows.xml                 |                   28 |            |
 | json.xml                            |                   99 |            |
 | keywords.xml                        |                   13 |            |
-| libpq.xml                           |                  699 |  laetiia   |
+| libpq.xml                           |                  699 |            |
 | logicaldecoding.xml                 |                  509 |            |
 | logical-replication.xml             |                   30 |            |
 | monitoring.xml                      |                  609 |            |
