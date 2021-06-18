@@ -76,7 +76,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | logical-replication.xml          |                   30 |            |
 | install-windows.xml              |                   28 |            |
 | ref/declare.xml                  |                   25 |            |
-| install-binaries.xml             |                   25 |            |
+| install-binaries.xml             |                   25 | krysztophe |
 | ref/vacuum.xml                   |                   24 |            |
 | query.xml                        |                   24 |            |
 | test-decoding.xml                |                   22 |            |
