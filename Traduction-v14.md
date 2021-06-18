@@ -74,7 +74,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | oldsnapshot.xml                  |                   34 |            |
 | client-auth.xml                  |                   32 |            |
 | logical-replication.xml          |                   30 |            |
-| install-windows.xml              |                   28 |            |
+| install-windows.xml              |                   28 | krysztophe |
 | ref/declare.xml                  |                   25 |            |
 | install-binaries.xml             |                   25 | krysztophe |
 | ref/vacuum.xml                   |                   24 |            |
