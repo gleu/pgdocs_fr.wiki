@@ -46,7 +46,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | wal.xml                          |                   96 |            |
 | pgstatstatements.xml             |                   94 |            |
 | pageinspect.xml                  |                   91 |            |
-| ref/pgbench.xml                  |                   90 |            |
+| ref/pgbench.xml                  |                   90 | krysztophe |
 | rangetypes.xml                   |                   82 |            |
 | ref/create_type.xml              |                   81 |            |
 | ref/reindex.xml                  |                   71 |            |
