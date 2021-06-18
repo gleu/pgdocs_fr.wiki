@@ -30,7 +30,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ecpg.xml                            |                  252 |            |
 | extend.xml                          |                   44 |            |
 | fdwhandler.xml                      |                  263 |            |
-| func.xml                            |                 1449 |            |
+| func.xml                            |                 1449 |  laetitia  |
 | gist.xml                            |                  106 |            |
 | glossary.xml                        |                   13 |            |
 | hstore.xml                          |                   42 |            |
