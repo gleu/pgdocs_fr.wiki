@@ -46,14 +46,12 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | wal.xml                          |                   96 |            |
 | pgstatstatements.xml             |                   94 |            |
 | pageinspect.xml                  |                   91 |            |
-| ref/pgbench.xml                  |                   90 | krysztophe |
 | rangetypes.xml                   |                   82 |            |
 | ref/create_type.xml              |                   81 |            |
 | ref/reindex.xml                  |                   71 |            |
 | spgist.xml                       |                   68 |            |
 | ref/select.xml                   |                   62 |            |
 | ref/pg_dump.xml                  |                   60 |            |
-| xfunc.xml                        |                   59 |            |
 | indexam.xml                      |                   55 |            |
 | ref/create_procedure.xml         |                   54 |            |
 | ref/create_trigger.xml           |                   53 |            |
@@ -74,7 +72,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | oldsnapshot.xml                  |                   34 |            |
 | client-auth.xml                  |                   32 |            |
 | logical-replication.xml          |                   30 |            |
-| install-windows.xml              |                   28 | krysztophe |
 | ref/declare.xml                  |                   25 |            |
 | install-binaries.xml             |                   25 | krysztophe |
 | ref/vacuum.xml                   |                   24 |            |
@@ -129,3 +126,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | arch-dev.xml                        |                   26 |  slor      |
 | bki.xml                             |                   28 |  slor      |
 | brin.xml                            |                  718 |  slor      |
+| xfunc.xml                           |                   59 | Laetitia   |
+| ref/pgbench.xml                     |                   90 | krysztophe |
+| install-windows.xml                 |                   28 | krysztophe |
