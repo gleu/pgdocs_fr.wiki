@@ -20,9 +20,8 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                          | Nb lignes à traduire | Traducteur |
 |:---------------------------------|---------------------:|:-----------|
-| func.xml                         |                 1449 | laetitia   |
 | libpq.xml                        |                  699 |            |
-| config.xml                       |                  668 |            |
+| config.xml                       |                  668 | laetitia   |
 | ref/pg_amcheck.xml               |                  627 |            |
 | monitoring.xml                   |                  609 |            |
 | spi.xml                          |                  604 |            |
@@ -129,3 +128,4 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ref/pgbench.xml                     |                   90 | krysztophe |
 | install-windows.xml                 |                   28 | krysztophe |
 | backup.xml                          |                    9 | gleu       |
+| func.xml                            |                 1449 | laetitia   |
