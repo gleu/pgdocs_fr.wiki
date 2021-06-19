@@ -87,7 +87,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ddl.xml                          |                   10 | gleu       |
 | ref/pg_restore.xml               |                    9 |            |
 | ref/grant.xml                    |                    9 |            |
-| backup.xml                       |                    9 | gleu       |
 | sources.xml                      |                    8 |            |
 | ref/create_conversion.xml        |                    8 |            |
 | ref/alter_type.xml               |                    8 |            |
@@ -129,3 +128,4 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | xfunc.xml                           |                   59 | Laetitia   |
 | ref/pgbench.xml                     |                   90 | krysztophe |
 | install-windows.xml                 |                   28 | krysztophe |
+| backup.xml                          |                    9 | gleu       |
