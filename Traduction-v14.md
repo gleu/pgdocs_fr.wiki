@@ -128,4 +128,3 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ref/pgbench.xml                     |                   90 | krysztophe |
 | install-windows.xml                 |                   28 | krysztophe |
 | backup.xml                          |                    9 | gleu       |
-| func.xml                            |                 1449 | laetitia   |
