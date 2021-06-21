@@ -50,7 +50,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ref/reindex.xml                  |                   71 |            |
 | spgist.xml                       |                   68 |            |
 | ref/select.xml                   |                   62 |            |
-| ref/pg_dump.xml                  |                   60 |            |
+| ref/pg_dump.xml                  |                   60 | krysztophe |
 | indexam.xml                      |                   55 |            |
 | ref/create_procedure.xml         |                   54 |            |
 | ref/create_trigger.xml           |                   53 |            |
