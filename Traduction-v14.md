@@ -1,6 +1,6 @@
 # Traduction du manuel de PostgreSQL 14
 
-La traduction actuelle est sur la beta 1. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_14_BETA1.
+La traduction actuelle est sur la beta 2. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_14_BETA2.
 
 ## Comment aider
 
@@ -16,93 +16,96 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fichier patch contenant le diff entre l'ancienne et la nouvelle version. Ne pas hésiter à me le demander par mail.
 
-Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdocs_fr/commit/c51772abc3e4a7b070885a201d1eb6243b987eae.
+Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdocs_fr/commit/c51772abc3e4a7b070885a201d1eb6243b987eae. Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdocs_fr/commit/9bd7d78618113519a65ef864aa9392299bcf505c.
 
-| Fichier                          | Nb lignes à traduire | Traducteur |
-|:---------------------------------|---------------------:|:-----------|
-| libpq.xml                        |                  699 |            |
-| config.xml                       |                  668 | laetitia   |
-| ref/pg_amcheck.xml               |                  627 |            |
-| monitoring.xml                   |                  609 |            |
-| spi.xml                          |                  604 |            |
-| catalogs.xml                     |                  562 |            |
-| logicaldecoding.xml              |                  509 | gleu       |
-| information_schema.xml           |                  443 |            |
-| protocol.xml                     |                  408 |            |
-| fdwhandler.xml                   |                  263 |            |
-| ecpg.xml                         |                  252 |            |
-| queries.xml                      |                  240 |            |
-| postgres-fdw.xml                 |                  233 |            |
-| plpgsql.xml                      |                  144 |            |
-| datatype.xml                     |                  137 |            |
-| btree.xml                        |                  117 | slor       |
-| ref/create_function.xml          |                  112 |            |
-| ref/create_statistics.xml        |                  108 |            |
-| pgsurgery.xml                    |                  108 |            |
-| gist.xml                         |                  106 |            |
-| ref/psql-ref.xml                 |                  101 |            |
-| json.xml                         |                   99 |            |
-| wal.xml                          |                   96 |            |
-| pgstatstatements.xml             |                   94 |            |
-| pageinspect.xml                  |                   91 |            |
-| rangetypes.xml                   |                   82 |            |
-| ref/create_type.xml              |                   81 |            |
-| ref/reindex.xml                  |                   71 |            |
-| spgist.xml                       |                   68 |            |
-| ref/select.xml                   |                   62 |            |
-| indexam.xml                      |                   55 |            |
-| ref/create_procedure.xml         |                   54 |            |
-| ref/create_trigger.xml           |                   53 |            |
-| ref/alter_table.xml              |                   53 |            |
-| typeconv.xml                     |                   48 |            |
-| ref/create_index.xml             |                   47 |            |
-| indices.xml                      |                   46 |            |
-| ref/vacuumdb.xml                 |                   45 |            |
-| extend.xml                       |                   44 |            |
-| runtime.xml                      |                   43 |            |
-| ref/create_table.xml             |                   42 |            |
-| hstore.xml                       |                   42 |            |
-| regress.xml                      |                   39 |            |
-| ref/analyze.xml                  |                   37 |            |
-| installation.xml                 |                   35 |            |
-| ref/create_subscription.xml      |                   34 |            |
-| ref/alter_subscription.xml       |                   34 |            |
-| oldsnapshot.xml                  |                   34 |            |
-| client-auth.xml                  |                   32 |            |
-| logical-replication.xml          |                   30 |            |
-| install-windows.xml              |                   28 | krysztophe |
-| ref/declare.xml                  |                   25 |            |
-| ref/vacuum.xml                   |                   24 |            |
-| query.xml                        |                   24 |            |
-| test-decoding.xml                |                   22 |            |
-| ref/cluster.xml                  |                   20 |            |
-| parallel.xml                     |                   19 |            |
-| ref/alter_collation.xml          |                   17 |            |
-| ref/initdb.xml                   |                   15 |            |
-| keywords.xml                     |                   13 |            |
-| glossary.xml                     |                   13 |            |
-| ref/reindexdb.xml                |                   10 |            |
-| ref/pg_restore.xml               |                    9 |            |
-| ref/grant.xml                    |                    9 |            |
-| sources.xml                      |                    8 |            |
-| ref/create_conversion.xml        |                    8 |            |
-| ref/alter_type.xml               |                    8 |            |
-| xindex.xml                       |                    7 |            |
-| storage.xml                      |                    6 |            |
-| ref/create_materialized_view.xml |                    6 |            |
-| ref/copy.xml                     |                    6 |            |
-| rules.xml                        |                    5 |            |
-| ref/create_table_as.xml          |                    5 |            |
-| ref/select_into.xml              |                    4 |            |
-| ref/pg_dumpall.xml               |                    4 |            |
-| ref/drop_subscription.xml        |                    4 |            |
-| uuid-ossp.xml                    |                    3 |            |
-| ref/truncate.xml                 |                    3 |            |
-| ref/security_label.xml           |                    3 |            |
-| ref/explain.xml                  |                    3 |            |
-| ref/create_operator.xml          |                    3 |            |
-| ref/comment.xml                  |                    3 |            |
-| ref/revoke.xml                   |                    1 |            |
+| Fichier                             | Nb lignes à traduire | Traducteur |
+|:------------------------------------|---------------------:|:-----------|
+| libpq.xml                           |                  699 |            |
+| config.xml                          |                  668 | laetitia   |
+| ref/pg_amcheck.xml                  |                  627 |            |
+| monitoring.xml                      |                  609 |            |
+| spi.xml                             |                  604 |            |
+| catalogs.xml                        |                  562 |            |
+| logicaldecoding.xml                 |                  509 | gleu       |
+| information_schema.xml              |                  443 |            |
+| protocol.xml                        |                  408 |            |
+| fdwhandler.xml                      |                  263 |            |
+| ecpg.xml                            |                  252 |            |
+| queries.xml                         |                  240 |            |
+| postgres-fdw.xml                    |                  233 |            |
+| plpgsql.xml                         |                  144 |            |
+| datatype.xml                        |                  137 |            |
+| btree.xml                           |                  117 | slor       |
+| ref/create_function.xml             |                  112 |            |
+| ref/create_statistics.xml           |                  108 |            |
+| pgsurgery.xml                       |                  108 |            |
+| gist.xml                            |                  106 |            |
+| ref/psql-ref.xml                    |                  101 |            |
+| json.xml                            |                   99 |            |
+| wal.xml                             |                   96 |            |
+| pgstatstatements.xml                |                   94 |            |
+| pageinspect.xml                     |                   91 |            |
+| rangetypes.xml                      |                   82 |            |
+| ref/create_type.xml                 |                   81 |            |
+| ref/drop_procedure.xml              |                   75 |            |
+| ref/reindex.xml                     |                   71 |            |
+| spgist.xml                          |                   68 |            |
+| ref/vacuum.xml                      |                   64 |            |
+| ref/select.xml                      |                   62 |            |
+| ref/vacuumdb.xml                    |                   60 |            |
+| ref/create_table.xml                |                   56 |            |
+| indexam.xml                         |                   55 |            |
+| ref/create_procedure.xml            |                   54 |            |
+| ref/create_trigger.xml              |                   53 |            |
+| ref/alter_table.xml                 |                   53 |            |
+| typeconv.xml                        |                   48 |            |
+| ref/create_index.xml                |                   47 |            |
+| indices.xml                         |                   46 |            |
+| extend.xml                          |                   44 |            |
+| runtime.xml                         |                   43 |            |
+| hstore.xml                          |                   42 |            |
+| regress.xml                         |                   39 |            |
+| ref/analyze.xml                     |                   37 |            |
+| ref/drop_routine.xml                |                   36 |            |
+| installation.xml                    |                   35 |            |
+| ref/create_subscription.xml         |                   34 |            |
+| ref/alter_subscription.xml          |                   34 |            |
+| oldsnapshot.xml                     |                   34 |            |
+| client-auth.xml                     |                   32 |            |
+| logical-replication.xml             |                   30 |            |
+| ref/declare.xml                     |                   30 |            |
+| install-windows.xml                 |                   28 | krysztophe |
+| query.xml                           |                   24 |            |
+| test-decoding.xml                   |                   22 |            |
+| ref/call.xml                        |                   21 |            |
+| ref/cluster.xml                     |                   20 |            |
+| parallel.xml                        |                   19 |            |
+| ref/alter_collation.xml             |                   17 |            |
+| storage.xml                         |                   16 |            |
+| ref/initdb.xml                      |                   15 |            |
+| keywords.xml                        |                   13 |            |
+| glossary.xml                        |                   13 |            |
+| ref/reindexdb.xml                   |                   10 |            |
+| ref/pg_restore.xml                  |                    9 |            |
+| ref/grant.xml                       |                    9 |            |
+| sources.xml                         |                    8 |            |
+| ref/create_conversion.xml           |                    8 |            |
+| ref/alter_type.xml                  |                    8 |            |
+| xindex.xml                          |                    7 |            |
+| ref/create_materialized_view.xml    |                    6 |            |
+| ref/copy.xml                        |                    6 |            |
+| rules.xml                           |                    5 |            |
+| ref/create_table_as.xml             |                    5 |            |
+| ref/select_into.xml                 |                    4 |            |
+| ref/pg_dumpall.xml                  |                   16 |            |
+| ref/drop_subscription.xml           |                    4 |            |
+| uuid-ossp.xml                       |                    3 |            |
+| ref/truncate.xml                    |                    3 |            |
+| ref/security_label.xml              |                    3 |            |
+| ref/explain.xml                     |                    3 |            |
+| ref/create_operator.xml             |                    3 |            |
+| ref/comment.xml                     |                    3 |            |
+| ref/revoke.xml                      |                    1 |            |
 
 ## Tableau des fichiers déjà traités
 
