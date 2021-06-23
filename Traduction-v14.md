@@ -26,7 +26,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | monitoring.xml                   |                  609 |            |
 | spi.xml                          |                  604 |            |
 | catalogs.xml                     |                  562 |            |
-| logicaldecoding.xml              |                  509 |            |
+| logicaldecoding.xml              |                  509 | gleu       |
 | information_schema.xml           |                  443 |            |
 | protocol.xml                     |                  408 |            |
 | fdwhandler.xml                   |                  263 |            |
