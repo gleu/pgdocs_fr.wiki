@@ -33,7 +33,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | queries.xml                         |                  240 |            |
 | postgres-fdw.xml                    |                  233 |            |
 | plpgsql.xml                         |                  144 |            |
-| datatype.xml                        |                  137 |            |
+| datatype.xml                        |                  137 | slor       |
 | btree.xml                           |                  117 | slor       |
 | ref/create_function.xml             |                  112 |            |
 | ref/create_statistics.xml           |                  108 |            |
