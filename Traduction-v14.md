@@ -31,7 +31,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | fdwhandler.xml                      |                  263 |            |
 | ecpg.xml                            |                  252 |            |
 | queries.xml                         |                  240 |            |
-| postgres-fdw.xml                    |                  233 |            |
+| postgres-fdw.xml                    |                  233 | krysztophe |
 | plpgsql.xml                         |                  144 |            |
 | ref/create_function.xml             |                  112 |            |
 | ref/create_statistics.xml           |                  108 |            |
