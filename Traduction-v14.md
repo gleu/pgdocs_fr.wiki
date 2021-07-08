@@ -71,7 +71,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | client-auth.xml                     |                   32 |            |
 | logical-replication.xml             |                   30 |            |
 | ref/declare.xml                     |                   30 |            |
-| install-windows.xml                 |                   28 | krysztophe |
 | query.xml                           |                   24 |            |
 | test-decoding.xml                   |                   22 |            |
 | ref/call.xml                        |                   21 |            |
@@ -131,3 +130,4 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | logicaldecoding.xml                 |                  509 | gleu       |
 | btree.xml                           |                  117 | slor       |
 | datatype.xml                        |                  137 | slor       |
+| install-windows.xml                 |                   28 | krysztophe |
