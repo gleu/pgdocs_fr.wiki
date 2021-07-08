@@ -76,7 +76,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ref/call.xml                        |                   21 |            |
 | ref/cluster.xml                     |                   20 |            |
 | parallel.xml                        |                   19 |            |
-| ref/alter_collation.xml             |                   17 | krysztophe |
 | storage.xml                         |                   16 |            |
 | ref/initdb.xml                      |                   15 |            |
 | keywords.xml                        |                   13 |            |
@@ -101,7 +100,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ref/explain.xml                     |                    3 |            |
 | ref/create_operator.xml             |                    3 |            |
 | ref/comment.xml                     |                    3 |            |
-| ref/revoke.xml                      |                    1 | robindabird|
 
 ## Tableau des fichiers déjà traités
 
@@ -131,3 +129,5 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | btree.xml                           |                  117 | slor       |
 | datatype.xml                        |                  137 | slor       |
 | install-windows.xml                 |                   28 | krysztophe |
+| ref/alter_collation.xml             |                   17 | krysztophe |
+| ref/revoke.xml                      |                    1 | robindabird|
