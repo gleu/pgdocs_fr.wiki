@@ -76,7 +76,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ref/call.xml                        |                   21 |            |
 | ref/cluster.xml                     |                   20 |            |
 | parallel.xml                        |                   19 |            |
-| ref/alter_collation.xml             |                   17 |            |
+| ref/alter_collation.xml             |                   17 | krysztophe |
 | storage.xml                         |                   16 |            |
 | ref/initdb.xml                      |                   15 |            |
 | keywords.xml                        |                   13 |            |
