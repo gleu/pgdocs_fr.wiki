@@ -101,7 +101,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ref/explain.xml                     |                    3 |            |
 | ref/create_operator.xml             |                    3 |            |
 | ref/comment.xml                     |                    3 |            |
-| ref/revoke.xml                      |                    1 |            |
+| ref/revoke.xml                      |                    1 | robindabird|
 
 ## Tableau des fichiers déjà traités
 
