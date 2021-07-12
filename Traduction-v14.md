@@ -97,7 +97,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | uuid-ossp.xml                       |                    3 |            |
 | ref/truncate.xml                    |                    3 |            |
 | ref/security_label.xml              |                    3 |            |
-| ref/explain.xml                     |                    3 |            |
+| ref/explain.xml                     |                    3 | robindabird|
 | ref/create_operator.xml             |                    3 | robindabird|
 | ref/comment.xml                     |                    3 | robindabird|
 
