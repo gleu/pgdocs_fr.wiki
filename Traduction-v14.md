@@ -16,7 +16,9 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fichier patch contenant le diff entre l'ancienne et la nouvelle version. Ne pas hésiter à me le demander par mail.
 
-Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdocs_fr/commit/c51772abc3e4a7b070885a201d1eb6243b987eae. Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdocs_fr/commit/9bd7d78618113519a65ef864aa9392299bcf505c.
+Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdocs_fr/commit/c51772abc3e4a7b070885a201d1eb6243b987eae.
+
+Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdocs_fr/commit/9bd7d78618113519a65ef864aa9392299bcf505c.
 
 | Fichier                             | Nb lignes à traduire | Traducteur |
 |:------------------------------------|---------------------:|:-----------|
@@ -95,7 +97,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | ref/pg_dumpall.xml                  |                   16 |            |
 | ref/drop_subscription.xml           |                    4 |            |
 | uuid-ossp.xml                       |                    3 |            |
-| ref/truncate.xml                    |                    3 |            |
+| ref/truncate.xml                    |                    3 | robinportigliatti|
 | ref/security_label.xml              |                    3 | robinportigliatti|
 | ref/explain.xml                     |                    3 | robinportigliatti|
 | ref/create_operator.xml             |                    3 | robinportigliatti|
