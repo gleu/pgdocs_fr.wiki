@@ -97,9 +97,9 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | uuid-ossp.xml                       |                    3 |            |
 | ref/truncate.xml                    |                    3 |            |
 | ref/security_label.xml              |                    3 |            |
-| ref/explain.xml                     |                    3 | robindabird|
-| ref/create_operator.xml             |                    3 | robindabird|
-| ref/comment.xml                     |                    3 | robindabird|
+| ref/explain.xml                     |                    3 | robinportigliatti|
+| ref/create_operator.xml             |                    3 | robinportigliatti|
+| ref/comment.xml                     |                    3 | robinportigliatti|
 
 ## Tableau des fichiers déjà traités
 
@@ -130,4 +130,4 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | datatype.xml                        |                  137 | slor       |
 | install-windows.xml                 |                   28 | krysztophe |
 | ref/alter_collation.xml             |                   17 | krysztophe |
-| ref/revoke.xml                      |                    1 | robindabird|
+| ref/revoke.xml                      |                    1 | robinportigliatti|
