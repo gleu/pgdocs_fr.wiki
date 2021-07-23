@@ -25,8 +25,6 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | libpq.xml                           |                  699 |            |
 | config.xml                          |                  668 | laetitia   |
 | ref/pg_amcheck.xml                  |                  627 |            |
-| monitoring.xml                      |                  609 |  slor      |
-| spi.xml                             |                  604 |  slor      |
 | catalogs.xml                        |                  562 |            |
 | information_schema.xml              |                  443 |            |
 | protocol.xml                        |                  408 |            |
@@ -97,10 +95,6 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | ref/pg_dumpall.xml                  |                   16 |            |
 | ref/drop_subscription.xml           |                    4 |            |
 | uuid-ossp.xml                       |                    3 |            |
-| ref/truncate.xml                    |                    3 | robinportigliatti|
-| ref/security_label.xml              |                    3 | robinportigliatti|
-| ref/explain.xml                     |                    3 | robinportigliatti|
-| ref/create_operator.xml             |                    3 | robinportigliatti|
 | ref/comment.xml                     |                    3 | robinportigliatti|
 
 ## Tableau des fichiers déjà traités
@@ -133,3 +127,9 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | install-windows.xml                 |                   28 | krysztophe |
 | ref/alter_collation.xml             |                   17 | krysztophe |
 | ref/revoke.xml                      |                    1 | robinportigliatti|
+| monitoring.xml                      |                  609 |  slor      |
+| spi.xml                             |                  604 |  slor      |
+| ref/truncate.xml                    |                    3 | robinportigliatti|
+| ref/security_label.xml              |                    3 | robinportigliatti|
+| ref/explain.xml                     |                    3 | robinportigliatti|
+| ref/create_operator.xml             |                    3 | robinportigliatti|
