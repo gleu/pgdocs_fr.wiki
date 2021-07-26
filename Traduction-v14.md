@@ -26,7 +26,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | config.xml                          |                  668 | laetitia   |
 | ref/pg_amcheck.xml                  |                  627 |            |
 | catalogs.xml                        |                  562 |            |
-| information_schema.xml              |                  443 |            |
+| information_schema.xml              |                  443 |   slor         |
 | protocol.xml                        |                  408 |            |
 | fdwhandler.xml                      |                  263 |            |
 | ecpg.xml                            |                  252 |            |
