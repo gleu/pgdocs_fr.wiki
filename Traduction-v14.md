@@ -27,7 +27,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | ref/pg_amcheck.xml                  |                  627 |            |
 | catalogs.xml                        |                  562 |            |
 | protocol.xml                        |                  408 |   slor         |
-| fdwhandler.xml                      |                  263 |            |
+| fdwhandler.xml                      |                  263 |   slor         |
 | ecpg.xml                            |                  252 |            |
 | queries.xml                         |                  240 |            |
 | postgres-fdw.xml                    |                  233 | krysztophe |
