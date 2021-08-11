@@ -58,7 +58,7 @@ git clone https://github.com/gleu/pgdocs_fr.git
 cd /var/www/html
 cp -r ~guillaume/pgdocs_fr/www-docs.postgresql.fr/* .
 echo "<?php
-$DSN = "host=localhost dbname=docspgfr user=docspgfr password=XXXXXXXX";
+$DSN = \"host=localhost dbname=docspgfr user=docspgfr password=XXXXXXXX\";
 ?>" > lib/config.php
 chown -R nginx:nginx .
 chcon -Rt httpd_sys_content_t .
