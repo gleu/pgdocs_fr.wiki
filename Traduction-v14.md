@@ -55,12 +55,12 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | ref/create_procedure.xml         |                   54 |                   |
 | ref/create_trigger.xml           |                   53 |                   |
 | ref/alter_table.xml              |                   53 |                   |
-| typeconv.xml                     |                   48 |                   |
-| ref/create_index.xml             |                   47 |                   |
-| indices.xml                      |                   46 |                   |
-| extend.xml                       |                   44 |                   |
-| runtime.xml                      |                   43 |                   |
-| hstore.xml                       |                   42 |                   |
+| typeconv.xml                     |                   48 | gleu              |
+| ref/create_index.xml             |                   47 | gleu              |
+| indices.xml                      |                   46 | gleu              |
+| extend.xml                       |                   44 | gleu              |
+| runtime.xml                      |                   43 | gleu              |
+| hstore.xml                       |                   42 | gleu              |
 | ref/comment.xml                  |                    3 | robinportigliatti |
 
 ## Tableau des fichiers déjà traités
