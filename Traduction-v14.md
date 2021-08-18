@@ -50,11 +50,11 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | ref/vacuum.xml                   |                   64 |                   |
 | ref/select.xml                   |                   62 |                   |
 | ref/vacuumdb.xml                 |                   60 |                   |
-| ref/create_table.xml             |                   56 |                   |
-| indexam.xml                      |                   55 |                   |
-| ref/create_procedure.xml         |                   54 |                   |
-| ref/create_trigger.xml           |                   53 |                   |
-| ref/alter_table.xml              |                   53 |                   |
+| ref/create_table.xml             |                   56 | gleu              |
+| indexam.xml                      |                   55 | gleu              |
+| ref/create_procedure.xml         |                   54 | gleu              |
+| ref/create_trigger.xml           |                   53 | gleu              |
+| ref/alter_table.xml              |                   53 | gleu              |
 | ref/comment.xml                  |                    3 | robinportigliatti |
 
 ## Tableau des fichiers déjà traités
