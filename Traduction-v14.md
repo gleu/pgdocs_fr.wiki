@@ -24,7 +24,7 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                          | Nb lignes à traduire | Traducteur        |
 |:---------------------------------|---------------------:|:------------------|
-| libpq.xml                        |                  699 |                   |
+| libpq.xml                        |                  699 | gleu              |
 | config.xml                       |                  668 | laetitia          |
 | ref/pg_amcheck.xml               |                  627 |                   |
 | catalogs.xml                     |                  562 |                   |
@@ -50,11 +50,6 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | ref/vacuum.xml                   |                   64 |                   |
 | ref/select.xml                   |                   62 |                   |
 | ref/vacuumdb.xml                 |                   60 |                   |
-| ref/create_table.xml             |                   56 | gleu              |
-| indexam.xml                      |                   55 | gleu              |
-| ref/create_procedure.xml         |                   54 | gleu              |
-| ref/create_trigger.xml           |                   53 | gleu              |
-| ref/alter_table.xml              |                   53 | gleu              |
 | ref/comment.xml                  |                    3 | robinportigliatti |
 
 ## Tableau des fichiers déjà traités
@@ -135,3 +130,8 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | indices.xml                         |                   46 | gleu              |
 | ref/create_index.xml                |                   47 | gleu              |
 | typeconv.xml                        |                   48 | gleu              |
+| ref/create_trigger.xml              |                   53 | gleu              |
+| ref/alter_table.xml                 |                   53 | gleu              |
+| ref/create_procedure.xml            |                   54 | gleu              |
+| indexam.xml                         |                   55 | gleu              |
+| ref/create_table.xml                |                   56 | gleu              |
