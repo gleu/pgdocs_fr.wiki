@@ -64,7 +64,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | ref/drop_routine.xml                |                   36 |            |
 | installation.xml                    |                   35 |            |
 | ref/create_subscription.xml         |                   34 |            |
-| ref/alter_subscription.xml          |                   34 |            |
+| ref/alter_subscription.xml          |                   34 | gleu       |
 | oldsnapshot.xml                     |                   34 |            |
 | client-auth.xml                     |                   32 |            |
 | logical-replication.xml             |                   30 |            |
@@ -75,7 +75,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | ref/cluster.xml                     |                   20 |            |
 | parallel.xml                        |                   19 |            |
 | storage.xml                         |                   16 |            |
-| ref/initdb.xml                      |                   15 |            |
+| ref/initdb.xml                      |                   15 | gleu       |
 | keywords.xml                        |                   13 |            |
 | glossary.xml                        |                   13 |            |
 | ref/reindexdb.xml                   |                   10 |            |
