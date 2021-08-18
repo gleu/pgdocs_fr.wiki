@@ -1,6 +1,6 @@
 # Traduction du manuel de PostgreSQL 14
 
-La traduction actuelle est sur la beta 2. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_14_BETA2.
+La traduction actuelle est sur la beta 3. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_14_BETA3.
 
 ## Comment aider
 
@@ -19,6 +19,8 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdocs_fr/commit/c51772abc3e4a7b070885a201d1eb6243b987eae.
 
 Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdocs_fr/commit/9bd7d78618113519a65ef864aa9392299bcf505c.
+
+Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdocs_fr/commit/f32abc94e2451d568cb0569a6abe85c0b7305cdc.
 
 | Fichier                          | Nb lignes à traduire | Traducteur        |
 |:---------------------------------|---------------------:|:------------------|
