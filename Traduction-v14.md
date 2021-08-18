@@ -61,25 +61,6 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | extend.xml                       |                   44 |                   |
 | runtime.xml                      |                   43 |                   |
 | hstore.xml                       |                   42 |                   |
-| regress.xml                      |                   39 | gleu              |
-| ref/analyze.xml                  |                   37 | gleu              |
-| ref/drop_routine.xml             |                   36 | gleu              |
-| installation.xml                 |                   35 | gleu              |
-| ref/create_subscription.xml      |                   34 | gleu              |
-| oldsnapshot.xml                  |                   34 | gleu              |
-| client-auth.xml                  |                   32 | gleu              |
-| logical-replication.xml          |                   30 | gleu              |
-| ref/declare.xml                  |                   30 | gleu              |
-| query.xml                        |                   24 | gleu              |
-| test-decoding.xml                |                   22 | gleu              |
-| ref/call.xml                     |                   21 | gleu              |
-| ref/cluster.xml                  |                   20 | gleu              |
-| parallel.xml                     |                   19 | gleu              |
-| storage.xml                      |                   16 | gleu              |
-| ref/pg_dumpall.xml               |                   16 | gleu              |
-| keywords.xml                     |                   13 | gleu              |
-| glossary.xml                     |                   13 | gleu              |
-| ref/reindexdb.xml                |                   10 | gleu              |
 | ref/comment.xml                  |                    3 | robinportigliatti |
 
 ## Tableau des fichiers déjà traités
@@ -135,3 +116,22 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | ref/alter_type.xml                  |                    8 | gleu              |
 | ref/pg_restore.xml                  |                    9 | gleu              |
 | ref/grant.xml                       |                    9 | gleu              |
+| ref/reindexdb.xml                   |                   10 | gleu              |
+| keywords.xml                        |                   13 | gleu              |
+| glossary.xml                        |                   13 | gleu              |
+| storage.xml                         |                   16 | gleu              |
+| ref/pg_dumpall.xml                  |                   16 | gleu              |
+| parallel.xml                        |                   19 | gleu              |
+| ref/cluster.xml                     |                   20 | gleu              |
+| ref/call.xml                        |                   21 | gleu              |
+| test-decoding.xml                   |                   22 | gleu              |
+| query.xml                           |                   24 | gleu              |
+| logical-replication.xml             |                   30 | gleu              |
+| ref/declare.xml                     |                   30 | gleu              |
+| client-auth.xml                     |                   32 | gleu              |
+| ref/create_subscription.xml         |                   34 | gleu              |
+| oldsnapshot.xml                     |                   34 | gleu              |
+| installation.xml                    |                   35 | gleu              |
+| ref/drop_routine.xml                |                   36 | gleu              |
+| ref/analyze.xml                     |                   37 | gleu              |
+| regress.xml                         |                   39 | gleu              |
