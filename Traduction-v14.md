@@ -20,116 +20,116 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 
 Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdocs_fr/commit/9bd7d78618113519a65ef864aa9392299bcf505c.
 
-| Fichier                             | Nb lignes à traduire | Traducteur |
-|:------------------------------------|---------------------:|:-----------|
-| libpq.xml                           |                  699 |            |
-| config.xml                          |                  668 | laetitia   |
-| ref/pg_amcheck.xml                  |                  627 |            |
-| catalogs.xml                        |                  562 |            |
-| fdwhandler.xml                      |                  263 |   slor         |
-| ecpg.xml                            |                  252 |   slor         |
-| queries.xml                         |                  240 |            |
-| postgres-fdw.xml                    |                  233 | krysztophe |
-| plpgsql.xml                         |                  144 |            |
-| ref/create_function.xml             |                  112 |            |
-| ref/create_statistics.xml           |                  108 |            |
-| pgsurgery.xml                       |                  108 |            |
-| gist.xml                            |                  106 |            |
-| ref/psql-ref.xml                    |                  101 |            |
-| json.xml                            |                   99 |            |
-| wal.xml                             |                   96 |            |
-| pgstatstatements.xml                |                   94 |            |
-| pageinspect.xml                     |                   91 |            |
-| rangetypes.xml                      |                   82 |            |
-| ref/create_type.xml                 |                   81 |            |
-| ref/drop_procedure.xml              |                   75 |            |
-| ref/reindex.xml                     |                   71 |            |
-| spgist.xml                          |                   68 |            |
-| ref/vacuum.xml                      |                   64 |            |
-| ref/select.xml                      |                   62 |            |
-| ref/vacuumdb.xml                    |                   60 |            |
-| ref/create_table.xml                |                   56 |            |
-| indexam.xml                         |                   55 |            |
-| ref/create_procedure.xml            |                   54 |            |
-| ref/create_trigger.xml              |                   53 |            |
-| ref/alter_table.xml                 |                   53 |            |
-| typeconv.xml                        |                   48 |            |
-| ref/create_index.xml                |                   47 |            |
-| indices.xml                         |                   46 |            |
-| extend.xml                          |                   44 |            |
-| runtime.xml                         |                   43 |            |
-| hstore.xml                          |                   42 |            |
-| regress.xml                         |                   39 |            |
-| ref/analyze.xml                     |                   37 |            |
-| ref/drop_routine.xml                |                   36 |            |
-| installation.xml                    |                   35 |            |
-| ref/create_subscription.xml         |                   34 |            |
-| ref/alter_subscription.xml          |                   34 | gleu       |
-| oldsnapshot.xml                     |                   34 |            |
-| client-auth.xml                     |                   32 |            |
-| logical-replication.xml             |                   30 |            |
-| ref/declare.xml                     |                   30 |            |
-| query.xml                           |                   24 |            |
-| test-decoding.xml                   |                   22 |            |
-| ref/call.xml                        |                   21 |            |
-| ref/cluster.xml                     |                   20 |            |
-| parallel.xml                        |                   19 |            |
-| storage.xml                         |                   16 |            |
-| ref/initdb.xml                      |                   15 | gleu       |
-| keywords.xml                        |                   13 |            |
-| glossary.xml                        |                   13 |            |
-| ref/reindexdb.xml                   |                   10 |            |
-| ref/pg_restore.xml                  |                    9 |            |
-| ref/grant.xml                       |                    9 |            |
-| sources.xml                         |                    8 |            |
-| ref/create_conversion.xml           |                    8 |            |
-| ref/alter_type.xml                  |                    8 |            |
-| xindex.xml                          |                    7 |            |
-| ref/create_materialized_view.xml    |                    6 |            |
-| ref/copy.xml                        |                    6 |            |
-| rules.xml                           |                    5 |            |
-| ref/create_table_as.xml             |                    5 |            |
-| ref/select_into.xml                 |                    4 |            |
-| ref/pg_dumpall.xml                  |                   16 |            |
-| ref/drop_subscription.xml           |                    4 |            |
-| uuid-ossp.xml                       |                    3 |            |
-| ref/comment.xml                     |                    3 | robinportigliatti|
+| Fichier                          | Nb lignes à traduire | Traducteur        |
+|:---------------------------------|---------------------:|:------------------|
+| libpq.xml                        |                  699 |                   |
+| config.xml                       |                  668 | laetitia          |
+| ref/pg_amcheck.xml               |                  627 |                   |
+| catalogs.xml                     |                  562 |                   |
+| fdwhandler.xml                   |                  263 | slor              |
+| ecpg.xml                         |                  252 | slor              |
+| queries.xml                      |                  240 |                   |
+| postgres-fdw.xml                 |                  233 | krysztophe        |
+| plpgsql.xml                      |                  144 |                   |
+| ref/create_function.xml          |                  112 |                   |
+| ref/create_statistics.xml        |                  108 |                   |
+| pgsurgery.xml                    |                  108 |                   |
+| gist.xml                         |                  106 |                   |
+| ref/psql-ref.xml                 |                  101 |                   |
+| json.xml                         |                   99 |                   |
+| wal.xml                          |                   96 |                   |
+| pgstatstatements.xml             |                   94 |                   |
+| pageinspect.xml                  |                   91 |                   |
+| rangetypes.xml                   |                   82 |                   |
+| ref/create_type.xml              |                   81 |                   |
+| ref/drop_procedure.xml           |                   75 |                   |
+| ref/reindex.xml                  |                   71 |                   |
+| spgist.xml                       |                   68 |                   |
+| ref/vacuum.xml                   |                   64 |                   |
+| ref/select.xml                   |                   62 |                   |
+| ref/vacuumdb.xml                 |                   60 |                   |
+| ref/create_table.xml             |                   56 |                   |
+| indexam.xml                      |                   55 |                   |
+| ref/create_procedure.xml         |                   54 |                   |
+| ref/create_trigger.xml           |                   53 |                   |
+| ref/alter_table.xml              |                   53 |                   |
+| typeconv.xml                     |                   48 |                   |
+| ref/create_index.xml             |                   47 |                   |
+| indices.xml                      |                   46 |                   |
+| extend.xml                       |                   44 |                   |
+| runtime.xml                      |                   43 |                   |
+| hstore.xml                       |                   42 |                   |
+| regress.xml                      |                   39 |                   |
+| ref/analyze.xml                  |                   37 |                   |
+| ref/drop_routine.xml             |                   36 |                   |
+| installation.xml                 |                   35 |                   |
+| ref/create_subscription.xml      |                   34 |                   |
+| oldsnapshot.xml                  |                   34 |                   |
+| client-auth.xml                  |                   32 |                   |
+| logical-replication.xml          |                   30 |                   |
+| ref/declare.xml                  |                   30 |                   |
+| query.xml                        |                   24 |                   |
+| test-decoding.xml                |                   22 |                   |
+| ref/call.xml                     |                   21 |                   |
+| ref/cluster.xml                  |                   20 |                   |
+| parallel.xml                     |                   19 |                   |
+| storage.xml                      |                   16 |                   |
+| ref/pg_dumpall.xml               |                   16 |                   |
+| keywords.xml                     |                   13 |                   |
+| glossary.xml                     |                   13 |                   |
+| ref/reindexdb.xml                |                   10 |                   |
+| ref/pg_restore.xml               |                    9 | gleu              |
+| ref/grant.xml                    |                    9 | gleu              |
+| sources.xml                      |                    8 | gleu              |
+| ref/create_conversion.xml        |                    8 | gleu              |
+| ref/alter_type.xml               |                    8 | gleu              |
+| xindex.xml                       |                    7 | gleu              |
+| ref/create_materialized_view.xml |                    6 | gleu              |
+| ref/copy.xml                     |                    6 | gleu              |
+| rules.xml                        |                    5 | gleu              |
+| ref/create_table_as.xml          |                    5 | gleu              |
+| ref/select_into.xml              |                    4 | gleu              |
+| ref/drop_subscription.xml        |                    4 | gleu              |
+| uuid-ossp.xml                    |                    3 | gleu              |
+| ref/comment.xml                  |                    3 | robinportigliatti |
 
 ## Tableau des fichiers déjà traités
 
-| Fichier                             | Nb lignes à traduire | Traducteur |
-|:------------------------------------|---------------------:|:-----------|
-| contrib.xml                         |                    3 | gleu       |
-| gin.xml                             |                    4 | gleu       |
-| lobj.xml                            |                    4 | gleu       |
-| pgtrgm.xml                          |                    4 | gleu       |
-| plhandler.xml                       |                    4 | gleu       |
-| ref/alter_extension.xml             |                    3 | gleu       |
-| maintenance.xml                     |                    6 | gleu       |
-| amcheck.xml                         |                  199 | slor       |
-| appendix-obsolete-default-roles.xml |                   23 | slor       |
-| high-availability.xml               |                   64 | pgstef     |
-| arch-dev.xml                        |                   26 |  slor      |
-| bki.xml                             |                   28 |  slor      |
-| brin.xml                            |                  718 |  slor      |
-| xfunc.xml                           |                   59 | Laetitia   |
-| ref/pgbench.xml                     |                   90 | krysztophe |
-| install-binaries.xml                |                   25 | krysztophe |
-| backup.xml                          |                    9 | gleu       |
-| ddl.xml                             |                   10 | gleu       |
-| perform.xml                         |                    7 | gleu       |
-| ref/pg_dump.xml                     |                   60 | krysztophe |
-| logicaldecoding.xml                 |                  509 | gleu       |
-| btree.xml                           |                  117 | slor       |
-| datatype.xml                        |                  137 | slor       |
-| install-windows.xml                 |                   28 | krysztophe |
-| ref/alter_collation.xml             |                   17 | krysztophe |
-| ref/revoke.xml                      |                    1 | robinportigliatti|
-| monitoring.xml                      |                  609 |  slor      |
-| spi.xml                             |                  604 |  slor      |
-| ref/truncate.xml                    |                    3 | robinportigliatti|
-| ref/security_label.xml              |                    3 | robinportigliatti|
-| ref/explain.xml                     |                    3 | robinportigliatti|
-| ref/create_operator.xml             |                    3 | robinportigliatti|
-| information_schema.xml              |                  443 |   slor         |
-| protocol.xml                        |                  408 |   slor         |
+| Fichier                             | Nb lignes à traduire | Traducteur        |
+|:------------------------------------|---------------------:|:------------------|
+| contrib.xml                         |                    3 | gleu              |
+| gin.xml                             |                    4 | gleu              |
+| lobj.xml                            |                    4 | gleu              |
+| pgtrgm.xml                          |                    4 | gleu              |
+| plhandler.xml                       |                    4 | gleu              |
+| ref/alter_extension.xml             |                    3 | gleu              |
+| maintenance.xml                     |                    6 | gleu              |
+| amcheck.xml                         |                  199 | slor              |
+| appendix-obsolete-default-roles.xml |                   23 | slor              |
+| high-availability.xml               |                   64 | pgstef            |
+| arch-dev.xml                        |                   26 | slor              |
+| bki.xml                             |                   28 | slor              |
+| brin.xml                            |                  718 | slor              |
+| xfunc.xml                           |                   59 | Laetitia          |
+| ref/pgbench.xml                     |                   90 | krysztophe        |
+| install-binaries.xml                |                   25 | krysztophe        |
+| backup.xml                          |                    9 | gleu              |
+| ddl.xml                             |                   10 | gleu              |
+| perform.xml                         |                    7 | gleu              |
+| ref/pg_dump.xml                     |                   60 | krysztophe        |
+| logicaldecoding.xml                 |                  509 | gleu              |
+| btree.xml                           |                  117 | slor              |
+| datatype.xml                        |                  137 | slor              |
+| install-windows.xml                 |                   28 | krysztophe        |
+| ref/alter_collation.xml             |                   17 | krysztophe        |
+| ref/revoke.xml                      |                    1 | robinportigliatti |
+| monitoring.xml                      |                  609 | slor              |
+| spi.xml                             |                  604 | slor              |
+| ref/truncate.xml                    |                    3 | robinportigliatti |
+| ref/security_label.xml              |                    3 | robinportigliatti |
+| ref/explain.xml                     |                    3 | robinportigliatti |
+| ref/create_operator.xml             |                    3 | robinportigliatti |
+| information_schema.xml              |                  443 | slor              |
+| protocol.xml                        |                  408 | slor              |
+| ref/alter_subscription.xml          |                   34 | gleu              |
+| ref/initdb.xml                      |                   15 | gleu              |
