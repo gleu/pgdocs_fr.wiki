@@ -27,7 +27,7 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | libpq.xml                        |                  699 | gleu              |
 | config.xml                       |                  668 | laetitia          |
 | ref/pg_amcheck.xml               |                  627 |                   |
-| catalogs.xml                     |                  562 |                   |
+| catalogs.xml                     |                  562 | gleu              |
 | fdwhandler.xml                   |                  263 | slor              |
 | ecpg.xml                         |                  252 | slor              |
 | queries.xml                      |                  240 |                   |
