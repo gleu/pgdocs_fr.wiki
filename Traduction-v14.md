@@ -24,13 +24,11 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                          | Nb lignes à traduire | Traducteur        |
 |:---------------------------------|---------------------:|:------------------|
-| libpq.xml                        |                  699 | gleu              |
 | config.xml                       |                  668 | laetitia          |
 | ref/pg_amcheck.xml               |                  627 |                   |
-| catalogs.xml                     |                  562 | gleu              |
 | fdwhandler.xml                   |                  263 | slor              |
 | ecpg.xml                         |                  252 | slor              |
-| queries.xml                      |                  240 |                   |
+| queries.xml                      |                  240 | gleu              |
 | postgres-fdw.xml                 |                  233 | krysztophe        |
 | plpgsql.xml                      |                  144 |                   |
 | ref/create_function.xml          |                  112 |                   |
@@ -135,3 +133,5 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | ref/create_procedure.xml            |                   54 | gleu              |
 | indexam.xml                         |                   55 | gleu              |
 | ref/create_table.xml                |                   56 | gleu              |
+| libpq.xml                           |                  699 | gleu              |
+| catalogs.xml                        |                  562 | gleu              |
