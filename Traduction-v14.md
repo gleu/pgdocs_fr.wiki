@@ -44,10 +44,10 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | ref/create_type.xml              |                   81 |                   |
 | ref/drop_procedure.xml           |                   75 |                   |
 | ref/reindex.xml                  |                   71 |                   |
-| spgist.xml                       |                   68 |                   |
-| ref/vacuum.xml                   |                   64 |                   |
-| ref/select.xml                   |                   62 |                   |
-| ref/vacuumdb.xml                 |                   60 |                   |
+| spgist.xml                       |                   68 | gleu              |
+| ref/vacuum.xml                   |                   64 | gleu              |
+| ref/select.xml                   |                   62 | gleu              |
+| ref/vacuumdb.xml                 |                   60 | gleu              |
 | ref/comment.xml                  |                    3 | robinportigliatti |
 
 ## Tableau des fichiers déjà traités
