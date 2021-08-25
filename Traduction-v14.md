@@ -36,10 +36,10 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | pgsurgery.xml                    |                  108 |                   |
 | gist.xml                         |                  106 |                   |
 | ref/psql-ref.xml                 |                  101 |                   |
-| json.xml                         |                   99 |                   |
-| wal.xml                          |                   96 |                   |
-| pgstatstatements.xml             |                   94 |                   |
-| pageinspect.xml                  |                   91 |                   |
+| json.xml                         |                   99 | gleu              |
+| wal.xml                          |                   96 | gleu              |
+| pgstatstatements.xml             |                   94 | gleu              |
+| pageinspect.xml                  |                   91 | gleu              |
 | rangetypes.xml                   |                   82 | gleu              |
 | ref/create_type.xml              |                   81 | gleu              |
 | ref/drop_procedure.xml           |                   75 | gleu              |
