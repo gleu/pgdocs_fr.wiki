@@ -40,10 +40,10 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | wal.xml                          |                   96 |                   |
 | pgstatstatements.xml             |                   94 |                   |
 | pageinspect.xml                  |                   91 |                   |
-| rangetypes.xml                   |                   82 |                   |
-| ref/create_type.xml              |                   81 |                   |
-| ref/drop_procedure.xml           |                   75 |                   |
-| ref/reindex.xml                  |                   71 |                   |
+| rangetypes.xml                   |                   82 | gleu              |
+| ref/create_type.xml              |                   81 | gleu              |
+| ref/drop_procedure.xml           |                   75 | gleu              |
+| ref/reindex.xml                  |                   71 | gleu              |
 | ref/comment.xml                  |                    3 | robinportigliatti |
 
 ## Tableau des fichiers déjà traités
