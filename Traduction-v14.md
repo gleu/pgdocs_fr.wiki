@@ -30,7 +30,7 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | ecpg.xml                         |                  252 | slor              |
 | queries.xml                      |                  240 | gleu              |
 | postgres-fdw.xml                 |                  233 | krysztophe        |
-| plpgsql.xml                      |                  144 |                   |
+| plpgsql.xml                      |                  144 | gleu              |
 | ref/create_function.xml          |                  112 |                   |
 | ref/create_statistics.xml        |                  108 |                   |
 | pgsurgery.xml                    |                  108 |                   |
