@@ -28,22 +28,9 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | ref/pg_amcheck.xml               |                  627 |                   |
 | fdwhandler.xml                   |                  263 | slor              |
 | ecpg.xml                         |                  252 | slor              |
-| queries.xml                      |                  240 | gleu              |
 | postgres-fdw.xml                 |                  233 | krysztophe        |
-| plpgsql.xml                      |                  144 | gleu              |
-| ref/create_function.xml          |                  112 | gleu              |
 | ref/create_statistics.xml        |                  108 |                   |
 | pgsurgery.xml                    |                  108 |                   |
-| gist.xml                         |                  106 | gleu              |
-| ref/psql-ref.xml                 |                  101 | gleu              |
-| json.xml                         |                   99 | gleu              |
-| wal.xml                          |                   96 | gleu              |
-| pgstatstatements.xml             |                   94 | gleu              |
-| pageinspect.xml                  |                   91 | gleu              |
-| rangetypes.xml                   |                   82 | gleu              |
-| ref/create_type.xml              |                   81 | gleu              |
-| ref/drop_procedure.xml           |                   75 | gleu              |
-| ref/reindex.xml                  |                   71 | gleu              |
 | ref/comment.xml                  |                    3 | robinportigliatti |
 
 ## Tableau des fichiers déjà traités
@@ -135,3 +122,16 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | ref/vacuum.xml                      |                   64 | gleu              |
 | ref/select.xml                      |                   62 | gleu              |
 | ref/vacuumdb.xml                    |                   60 | gleu              |
+| queries.xml                         |                  240 | gleu              |
+| gist.xml                            |                  106 | gleu              |
+| ref/psql-ref.xml                    |                  101 | gleu              |
+| json.xml                            |                   99 | gleu              |
+| wal.xml                             |                   96 | gleu              |
+| pgstatstatements.xml                |                   94 | gleu              |
+| pageinspect.xml                     |                   91 | gleu              |
+| rangetypes.xml                      |                   82 | gleu              |
+| ref/create_type.xml                 |                   81 | gleu              |
+| ref/drop_procedure.xml              |                   75 | gleu              |
+| ref/reindex.xml                     |                   71 | gleu              |
+| plpgsql.xml                         |                  144 | gleu              |
+| ref/create_function.xml             |                  112 | gleu              |
