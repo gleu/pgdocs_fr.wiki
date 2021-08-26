@@ -34,8 +34,8 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | ref/create_function.xml          |                  112 |                   |
 | ref/create_statistics.xml        |                  108 |                   |
 | pgsurgery.xml                    |                  108 |                   |
-| gist.xml                         |                  106 |                   |
-| ref/psql-ref.xml                 |                  101 |                   |
+| gist.xml                         |                  106 | gleu              |
+| ref/psql-ref.xml                 |                  101 | gleu              |
 | json.xml                         |                   99 | gleu              |
 | wal.xml                          |                   96 | gleu              |
 | pgstatstatements.xml             |                   94 | gleu              |
