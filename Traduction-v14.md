@@ -26,8 +26,6 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 |:---------------------------------|---------------------:|:------------------|
 | config.xml                       |                  668 | laetitia          |
 | ref/pg_amcheck.xml               |                  627 |                   |
-| fdwhandler.xml                   |                  263 | slor              |
-| ecpg.xml                         |                  252 | slor              |
 | postgres-fdw.xml                 |                  233 | krysztophe        |
 | ref/create_statistics.xml        |                  108 |                   |
 | pgsurgery.xml                    |                  108 |                   |
@@ -135,3 +133,5 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | ref/reindex.xml                     |                   71 | gleu              |
 | plpgsql.xml                         |                  144 | gleu              |
 | ref/create_function.xml             |                  112 | gleu              |
+| fdwhandler.xml                      |                  263 | slor              |
+| ecpg.xml                            |                  252 | slor              |
