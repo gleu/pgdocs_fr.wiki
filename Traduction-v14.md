@@ -27,7 +27,7 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | config.xml                       |                  668 | laetitia          |
 | ref/pg_amcheck.xml               |                  627 |                   |
 | postgres-fdw.xml                 |                  233 | krysztophe        |
-| ref/create_statistics.xml        |                  108 |                   |
+| ref/create_statistics.xml        |                  108 | gleu              |
 | pgsurgery.xml                    |                  108 |                   |
 | ref/comment.xml                  |                    3 | robinportigliatti |
 
