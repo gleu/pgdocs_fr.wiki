@@ -25,7 +25,7 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | Fichier                          | Nb lignes à traduire | Traducteur        |
 |:---------------------------------|---------------------:|:------------------|
 | config.xml                       |                  668 | laetitia          |
-| postgres-fdw.xml                 |                  233 | krysztophe        |
+| postgres-fdw.xml                 |                  233 |         |
 
 ## Tableau des fichiers déjà traités
 
