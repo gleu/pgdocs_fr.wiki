@@ -25,7 +25,6 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | Fichier                          | Nb lignes à traduire | Traducteur        |
 |:---------------------------------|---------------------:|:------------------|
 | config.xml                       |                  668 | laetitia          |
-| postgres-fdw.xml                 |                  233 |  slor       |
 
 ## Tableau des fichiers déjà traités
 
@@ -135,3 +134,4 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | pgsurgery.xml                       |                  108 | gleu              |
 | ref/comment.xml                     |                    3 | robinportigliatti |
 | ref/pg_amcheck.xml                  |                  627 | gleu              |
+| postgres-fdw.xml                    |                  233 |  slor             |
