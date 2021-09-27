@@ -1,6 +1,6 @@
 # Traduction du manuel de PostgreSQL 14
 
-La traduction actuelle est sur la beta 3. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_14_BETA3.
+La traduction actuelle est sur la RC1. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_14_RC1.
 
 ## Comment aider
 
@@ -22,9 +22,10 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 
 Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdocs_fr/commit/f32abc94e2451d568cb0569a6abe85c0b7305cdc.
 
+Le commit du merge de la RC 1 est disponible sur https://github.com/gleu/pgdocs_fr/commit/5d6b955c06d2beab5cb49f0a8f9f59aff3571336.
+
 | Fichier                          | Nb lignes à traduire | Traducteur        |
 |:---------------------------------|---------------------:|:------------------|
-| config.xml                       |                  668 | laetitia          |
 
 ## Tableau des fichiers déjà traités
 
@@ -135,3 +136,4 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | ref/comment.xml                     |                    3 | robinportigliatti |
 | ref/pg_amcheck.xml                  |                  627 | gleu              |
 | postgres-fdw.xml                    |                  233 |  slor             |
+| config.xml                          |                  668 | laetitia          |
