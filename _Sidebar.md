@@ -4,4 +4,4 @@
 * [[Nouvelle version mineure]]
 * [[Glossaire]]
 * Traduction en cours
-  * [[Traduction v14]]
+  * [[Traduction v15]]
