@@ -27,69 +27,42 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/bki.xml"                          |                   22 |            |
 | "postgresql/catalogs.xml"                     |                  422 |            |
 | "postgresql/charset.xml"                      |                  102 |            |
-| "postgresql/client-auth.xml"                  |                   10 | gleu       |
 | "postgresql/config.xml"                       |                  521 |            |
 | "postgresql/custom-rmgr.xml"                  | NOUVEAU           99 |            |
-| "postgresql/custom-scan.xml"                  |                   10 | gleu       |
 | "postgresql/datatype.xml"                     |                   40 |            |
 | "postgresql/ddl.xml"                          |                  148 |            |
 | "postgresql/func.xml"                         |                 3245 |            |
-| "postgresql/generic-wal.xml"                  |                   16 | gleu       |
 | "postgresql/glossary.xml"                     |                  108 |            |
-| "postgresql/information_schema.xml"           |                   12 | gleu       |
 | "postgresql/libpq.xml"                        |                   44 |            |
 | "postgresql/lobj.xml"                         |                   32 |            |
-| "postgresql/logicaldecoding.xml"              |                   15 | gleu       |
 | "postgresql/logical-replication.xml"          |                  631 |            |
-| "postgresql/ltree.xml"                        |                   11 | gleu       |
 | "postgresql/maintenance.xml"                  |                   36 |            |
 | "postgresql/monitoring.xml"                   |                  380 |            |
 | "postgresql/mvcc.xml"                         |                  105 |            |
-| "postgresql/pgcrypto.xml"                     |                   12 | gleu       |
 | "postgresql/pgstatstatements.xml"             |                  114 |            |
 | "postgresql/pgwalinspect.xml"                 | NOUVEAU          276 |            |
-| "postgresql/plpgsql.xml"                      |                   12 | gleu       |
 | "postgresql/plpython.xml"                     |                   22 |            |
 | "postgresql/postgres-fdw.xml"                 |                  164 |            |
-| "postgresql/ref/alter_collation.xml"          |                   13 | gleu       |
-| "postgresql/ref/alter_database.xml"           |                   10 | gleu       |
 | "postgresql/ref/alter_publication.xml"        |                   84 |            |
-| "postgresql/ref/alter_sequence.xml"           |                   12 | gleu       |
 | "postgresql/ref/alter_subscription.xml"       |                   64 |            |
 | "postgresql/ref/alter_table.xml"              |                   47 |            |
-| "postgresql/ref/alter_trigger.xml"            |                   13 | gleu       |
-| "postgresql/ref/alter_view.xml"               |                   10 | gleu       |
 | "postgresql/ref/create_database.xml"          |                   84 |            |
 | "postgresql/ref/createdb.xml"                 |                   30 |            |
-| "postgresql/ref/create_index.xml"             |                   17 | gleu       |
-| "postgresql/ref/create_policy.xml"            |                   13 | gleu       |
 | "postgresql/ref/create_sequence.xml"          |                   21 |            |
 | "postgresql/ref/create_subscription.xml"      |                  153 |            |
 | "postgresql/ref/create_table.xml"             |                   36 |            |
 | "postgresql/ref/create_view.xml"              |                   87 |            |
-| "postgresql/ref/grant.xml"                    |                   10 | gleu       |
 | "postgresql/ref/initdb.xml"                   |                   70 |            |
-| "postgresql/ref/insert.xml"                   |                   12 | gleu       |
 | "postgresql/ref/merge.xml"                    | NOUVEAU          619 |            |
 | "postgresql/ref/pg_basebackup.xml"            |                   89 |            |
 | "postgresql/ref/pgbench.xml"                  |                  617 |            |
-| "postgresql/ref/pg_dumpall.xml"               |                   11 | gleu       |
 | "postgresql/ref/pg_dump.xml"                  |                   21 |            |
 | "postgresql/ref/pg_receivewal.xml"            |                   38 |            |
-| "postgresql/ref/pg_recvlogical.xml"           |                   16 | gleu       |
-| "postgresql/ref/pg_restore.xml"               |                   11 | gleu       |
-| "postgresql/ref/pg_rewind.xml"                |                   15 | gleu       |
-| "postgresql/ref/pgupgrade.xml"                |                   16 | gleu       |
 | "postgresql/ref/pg_waldump.xml"               |                   69 |            |
 | "postgresql/ref/psql-ref.xml"                 |                  142 |            |
-| "postgresql/ref/vacuumdb.xml"                 |                   12 | gleu       |
-| "postgresql/regress.xml"                      |                   11 | gleu       |
 | "postgresql/runtime.xml"                      |                   37 |            |
 | "postgresql/spi.xml"                          |                  213 |            |
 | "postgresql/trigger.xml"                      |                   22 |            |
-| "postgresql/user-manag.xml"                   |                   15 | gleu       |
-| "postgresql/wal.xml"                          |                   12 | gleu       |
-| "postgresql/xfunc.xml"                        |                   14 | gleu       |
 | "postgresql/ref/create_publication.xml"       |                  136 |            |
 
 ## Tableau des fichiers déjà traités
@@ -114,3 +87,30 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/ref/update.xml"                   |                    7 | gleu       |
 | "postgresql/rules.xml"                        |                    9 | gleu       |
 | "postgresql/sources.xml"                      |                    8 | gleu       |
+| "postgresql/client-auth.xml"                  |                   10 | gleu       |
+| "postgresql/custom-scan.xml"                  |                   10 | gleu       |
+| "postgresql/generic-wal.xml"                  |                   16 | gleu       |
+| "postgresql/information_schema.xml"           |                   12 | gleu       |
+| "postgresql/logicaldecoding.xml"              |                   15 | gleu       |
+| "postgresql/ltree.xml"                        |                   11 | gleu       |
+| "postgresql/pgcrypto.xml"                     |                   12 | gleu       |
+| "postgresql/plpgsql.xml"                      |                   12 | gleu       |
+| "postgresql/ref/alter_collation.xml"          |                   13 | gleu       |
+| "postgresql/ref/alter_database.xml"           |                   10 | gleu       |
+| "postgresql/ref/alter_sequence.xml"           |                   12 | gleu       |
+| "postgresql/ref/alter_trigger.xml"            |                   13 | gleu       |
+| "postgresql/ref/alter_view.xml"               |                   10 | gleu       |
+| "postgresql/ref/create_index.xml"             |                   17 | gleu       |
+| "postgresql/ref/create_policy.xml"            |                   13 | gleu       |
+| "postgresql/ref/grant.xml"                    |                   10 | gleu       |
+| "postgresql/ref/insert.xml"                   |                   12 | gleu       |
+| "postgresql/ref/pg_dumpall.xml"               |                   11 | gleu       |
+| "postgresql/ref/pg_recvlogical.xml"           |                   16 | gleu       |
+| "postgresql/ref/pg_restore.xml"               |                   11 | gleu       |
+| "postgresql/ref/pg_rewind.xml"                |                   15 | gleu       |
+| "postgresql/ref/pgupgrade.xml"                |                   16 | gleu       |
+| "postgresql/ref/vacuumdb.xml"                 |                   12 | gleu       |
+| "postgresql/regress.xml"                      |                   11 | gleu       |
+| "postgresql/user-manag.xml"                   |                   15 | gleu       |
+| "postgresql/wal.xml"                          |                   12 | gleu       |
+| "postgresql/xfunc.xml"                        |                   14 | gleu       |
