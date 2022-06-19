@@ -36,8 +36,8 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/func.xml"                         |                 3245 |            |
 | "postgresql/generic-wal.xml"                  |                   16 |            |
 | "postgresql/glossary.xml"                     |                  108 |            |
-| "postgresql/high-availability.xml"            |                    8 |            |
-| "postgresql/indexam.xml"                      |                    8 |            |
+| "postgresql/high-availability.xml"            |                    8 | gleu       |
+| "postgresql/indexam.xml"                      |                    8 | gleu       |
 | "postgresql/information_schema.xml"           |                   12 |            |
 | "postgresql/libpq.xml"                        |                   44 |            |
 | "postgresql/lobj.xml"                         |                   32 |            |
@@ -45,7 +45,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/logical-replication.xml"          |                  631 |            |
 | "postgresql/ltree.xml"                        |                   11 |            |
 | "postgresql/maintenance.xml"                  |                   36 |            |
-| "postgresql/manage-ag.xml"                    |                    9 |            |
+| "postgresql/manage-ag.xml"                    |                    9 | gleu       |
 | "postgresql/monitoring.xml"                   |                  380 |            |
 | "postgresql/mvcc.xml"                         |                  105 |            |
 | "postgresql/pgcrypto.xml"                     |                   12 |            |
@@ -56,20 +56,20 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/postgres-fdw.xml"                 |                  164 |            |
 | "postgresql/ref/alter_collation.xml"          |                   13 |            |
 | "postgresql/ref/alter_database.xml"           |                   10 |            |
-| "postgresql/ref/alter_materialized_view.xml"  |                    1 |            |
+| "postgresql/ref/alter_materialized_view.xml"  |                    1 | gleu       |
 | "postgresql/ref/alter_publication.xml"        |                   84 |            |
 | "postgresql/ref/alter_sequence.xml"           |                   12 |            |
 | "postgresql/ref/alter_subscription.xml"       |                   64 |            |
 | "postgresql/ref/alter_table.xml"              |                   47 |            |
 | "postgresql/ref/alter_trigger.xml"            |                   13 |            |
 | "postgresql/ref/alter_view.xml"               |                   10 |            |
-| "postgresql/ref/checkpoint.xml"               |                    3 |            |
-| "postgresql/ref/cluster.xml"                  |                    6 |            |
-| "postgresql/ref/copy.xml"                     |                    6 |            |
+| "postgresql/ref/checkpoint.xml"               |                    3 | gleu       |
+| "postgresql/ref/cluster.xml"                  |                    6 | gleu       |
+| "postgresql/ref/copy.xml"                     |                    6 | gleu       |
 | "postgresql/ref/create_database.xml"          |                   84 |            |
 | "postgresql/ref/createdb.xml"                 |                   30 |            |
 | "postgresql/ref/create_index.xml"             |                   17 |            |
-| "postgresql/ref/create_materialized_view.xml" |                    3 |            |
+| "postgresql/ref/create_materialized_view.xml" |                    3 | gleu       |
 | "postgresql/ref/create_policy.xml"            |                   13 |            |
 | "postgresql/ref/create_sequence.xml"          |                   21 |            |
 | "postgresql/ref/create_subscription.xml"      |                  153 |            |
@@ -78,12 +78,12 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/ref/grant.xml"                    |                   10 |            |
 | "postgresql/ref/initdb.xml"                   |                   70 |            |
 | "postgresql/ref/insert.xml"                   |                   12 |            |
-| "postgresql/ref/lock.xml"                     |                    6 |            |
+| "postgresql/ref/lock.xml"                     |                    6 | gleu       |
 | "postgresql/ref/merge.xml"                    | NOUVEAU          619 |            |
-| "postgresql/ref/pg_amcheck.xml"               |                    3 |            |
+| "postgresql/ref/pg_amcheck.xml"               |                    3 | gleu       |
 | "postgresql/ref/pg_basebackup.xml"            |                   89 |            |
 | "postgresql/ref/pgbench.xml"                  |                  617 |            |
-| "postgresql/ref/pg_checksums.xml"             |                    5 |            |
+| "postgresql/ref/pg_checksums.xml"             |                    5 | gleu       |
 | "postgresql/ref/pg_dumpall.xml"               |                   11 |            |
 | "postgresql/ref/pg_dump.xml"                  |                   21 |            |
 | "postgresql/ref/pg_receivewal.xml"            |                   38 |            |
@@ -92,17 +92,17 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/ref/pg_rewind.xml"                |                   15 |            |
 | "postgresql/ref/pgupgrade.xml"                |                   16 |            |
 | "postgresql/ref/pg_waldump.xml"               |                   69 |            |
-| "postgresql/ref/postgres-ref.xml"             |                    9 |            |
+| "postgresql/ref/postgres-ref.xml"             |                    9 | gleu       |
 | "postgresql/ref/psql-ref.xml"                 |                  142 |            |
-| "postgresql/ref/reindex.xml"                  |                    8 |            |
-| "postgresql/ref/revoke.xml"                   |                    7 |            |
-| "postgresql/ref/set.xml"                      |                    4 |            |
-| "postgresql/ref/update.xml"                   |                    7 |            |
+| "postgresql/ref/reindex.xml"                  |                    8 | gleu       |
+| "postgresql/ref/revoke.xml"                   |                    7 | gleu       |
+| "postgresql/ref/set.xml"                      |                    4 | gleu       |
+| "postgresql/ref/update.xml"                   |                    7 | gleu       |
 | "postgresql/ref/vacuumdb.xml"                 |                   12 |            |
 | "postgresql/regress.xml"                      |                   11 |            |
-| "postgresql/rules.xml"                        |                    9 |            |
+| "postgresql/rules.xml"                        |                    9 | gleu       |
 | "postgresql/runtime.xml"                      |                   37 |            |
-| "postgresql/sources.xml"                      |                    8 |            |
+| "postgresql/sources.xml"                      |                    8 | gleu       |
 | "postgresql/spi.xml"                          |                  213 |            |
 | "postgresql/trigger.xml"                      |                   22 |            |
 | "postgresql/user-manag.xml"                   |                   15 |            |
