@@ -24,7 +24,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/backup.xml"                       |                   42 |            |
 | "postgresql/basebackup-to-shell.xml"          | NOUVEAU           86 |            |
 | "postgresql/basic-archive.xml"                | NOUVEAU           82 |            |
-| "postgresql/bki.xml"                          |                   22 |            |
+| "postgresql/bki.xml"                          |                   22 | gleu       |
 | "postgresql/catalogs.xml"                     |                  422 |            |
 | "postgresql/charset.xml"                      |                  102 |            |
 | "postgresql/config.xml"                       |                  521 |            |
@@ -34,41 +34,41 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/func.xml"                         |                 3245 |            |
 | "postgresql/glossary.xml"                     |                  108 |            |
 | "postgresql/libpq.xml"                        |                   44 |            |
-| "postgresql/lobj.xml"                         |                   32 |            |
+| "postgresql/lobj.xml"                         |                   32 | gleu       |
 | "postgresql/logical-replication.xml"          |                  631 |            |
-| "postgresql/maintenance.xml"                  |                   36 |            |
+| "postgresql/maintenance.xml"                  |                   36 | gleu       |
 | "postgresql/monitoring.xml"                   |                  380 |            |
 | "postgresql/mvcc.xml"                         |                  105 |            |
 | "postgresql/pgstatstatements.xml"             |                  114 |            |
 | "postgresql/pgwalinspect.xml"                 | NOUVEAU          276 |            |
-| "postgresql/plpython.xml"                     |                   22 |            |
+| "postgresql/plpython.xml"                     |                   22 | gleu       |
 | "postgresql/postgres-fdw.xml"                 |                  164 |            |
 | "postgresql/ref/alter_publication.xml"        |                   84 |            |
 | "postgresql/ref/alter_subscription.xml"       |                   64 |            |
 | "postgresql/ref/alter_table.xml"              |                   47 |            |
 | "postgresql/ref/create_database.xml"          |                   84 |            |
-| "postgresql/ref/createdb.xml"                 |                   30 |            |
-| "postgresql/ref/create_sequence.xml"          |                   21 |            |
+| "postgresql/ref/createdb.xml"                 |                   30 | gleu       |
+| "postgresql/ref/create_sequence.xml"          |                   21 | gleu       |
 | "postgresql/ref/create_subscription.xml"      |                  153 |            |
-| "postgresql/ref/create_table.xml"             |                   36 |            |
+| "postgresql/ref/create_table.xml"             |                   36 | gleu       |
 | "postgresql/ref/create_view.xml"              |                   87 |            |
 | "postgresql/ref/initdb.xml"                   |                   70 |            |
 | "postgresql/ref/merge.xml"                    | NOUVEAU          619 |            |
 | "postgresql/ref/pg_basebackup.xml"            |                   89 |            |
 | "postgresql/ref/pgbench.xml"                  |                  617 |            |
-| "postgresql/ref/pg_dump.xml"                  |                   21 |            |
-| "postgresql/ref/pg_receivewal.xml"            |                   38 |            |
+| "postgresql/ref/pg_dump.xml"                  |                   21 | gleu       |
+| "postgresql/ref/pg_receivewal.xml"            |                   38 | gleu       |
 | "postgresql/ref/pg_waldump.xml"               |                   69 |            |
 | "postgresql/ref/psql-ref.xml"                 |                  142 |            |
-| "postgresql/runtime.xml"                      |                   37 |            |
+| "postgresql/runtime.xml"                      |                   37 | gleu       |
 | "postgresql/spi.xml"                          |                  213 |            |
-| "postgresql/trigger.xml"                      |                   22 |            |
+| "postgresql/trigger.xml"                      |                   22 | gleu       |
 | "postgresql/ref/create_publication.xml"       |                  136 |            |
 
 ## Tableau des fichiers déjà traités
 
-| Fichier                             | Nb lignes à traduire | Traducteur        |
-|:------------------------------------|---------------------:|:------------------|
+| Fichier                                       | Nb lignes à traduire | Traducteur        |
+|:----------------------------------------------|---------------------:|:------------------|
 | "postgresql/high-availability.xml"            |                    8 | gleu       |
 | "postgresql/indexam.xml"                      |                    8 | gleu       |
 | "postgresql/manage-ag.xml"                    |                    9 | gleu       |
