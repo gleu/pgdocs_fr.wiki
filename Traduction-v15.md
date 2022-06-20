@@ -21,18 +21,15 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | Fichier                                       | Nb lignes à traduire | Traducteur |
 |:----------------------------------------------|---------------------:|:-----------|
 | "postgresql/archive-modules.xml"              | NOUVEAU          137 |            |
-| "postgresql/backup.xml"                       |                   42 | gleu       |
 | "postgresql/basebackup-to-shell.xml"          | NOUVEAU           86 |            |
 | "postgresql/basic-archive.xml"                | NOUVEAU           82 |            |
 | "postgresql/catalogs.xml"                     |                  422 |            |
 | "postgresql/charset.xml"                      |                  102 |            |
 | "postgresql/config.xml"                       |                  521 |            |
 | "postgresql/custom-rmgr.xml"                  | NOUVEAU           99 |            |
-| "postgresql/datatype.xml"                     |                   40 | gleu       |
 | "postgresql/ddl.xml"                          |                  148 |            |
 | "postgresql/func.xml"                         |                 3245 |            |
 | "postgresql/glossary.xml"                     |                  108 |            |
-| "postgresql/libpq.xml"                        |                   44 | gleu       |
 | "postgresql/logical-replication.xml"          |                  631 |            |
 | "postgresql/monitoring.xml"                   |                  380 |            |
 | "postgresql/mvcc.xml"                         |                  105 |            |
@@ -41,7 +38,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/postgres-fdw.xml"                 |                  164 |            |
 | "postgresql/ref/alter_publication.xml"        |                   84 |            |
 | "postgresql/ref/alter_subscription.xml"       |                   64 |            |
-| "postgresql/ref/alter_table.xml"              |                   47 | gleu       |
 | "postgresql/ref/create_database.xml"          |                   84 |            |
 | "postgresql/ref/create_subscription.xml"      |                  153 |            |
 | "postgresql/ref/create_view.xml"              |                   87 |            |
@@ -56,8 +52,8 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 
 ## Tableau des fichiers déjà traités
 
-| Fichier                                       | Nb lignes à traduire | Traducteur        |
-|:----------------------------------------------|---------------------:|:------------------|
+| Fichier                                       | Nb lignes à traduire | Traducteur |
+|:----------------------------------------------|---------------------:|:-----------|
 | "postgresql/high-availability.xml"            |                    8 | gleu       |
 | "postgresql/indexam.xml"                      |                    8 | gleu       |
 | "postgresql/manage-ag.xml"                    |                    9 | gleu       |
@@ -114,3 +110,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/ref/pg_receivewal.xml"            |                   38 | gleu       |
 | "postgresql/runtime.xml"                      |                   37 | gleu       |
 | "postgresql/trigger.xml"                      |                   22 | gleu       |
+| "postgresql/backup.xml"                       |                   42 | gleu       |
+| "postgresql/datatype.xml"                     |                   40 | gleu       |
+| "postgresql/libpq.xml"                        |                   44 | gleu       |
+| "postgresql/ref/alter_table.xml"              |                   47 | gleu       |
