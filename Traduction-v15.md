@@ -36,16 +36,13 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/pgstatstatements.xml"             |                  114 |            |
 | "postgresql/pgwalinspect.xml"                 | NOUVEAU          276 |            |
 | "postgresql/postgres-fdw.xml"                 |                  164 |            |
-| "postgresql/ref/alter_publication.xml"        |                   84 |            |
-| "postgresql/ref/alter_subscription.xml"       |                   64 | gleu       |
-| "postgresql/ref/create_database.xml"          |                   84 |            |
+| "postgresql/ref/alter_publication.xml"        |                   84 | gleu       |
+| "postgresql/ref/create_database.xml"          |                   84 | gleu       |
 | "postgresql/ref/create_subscription.xml"      |                  153 |            |
-| "postgresql/ref/create_view.xml"              |                   87 |            |
-| "postgresql/ref/initdb.xml"                   |                   70 | gleu       |
+| "postgresql/ref/create_view.xml"              |                   87 | gleu       |
 | "postgresql/ref/merge.xml"                    | NOUVEAU          619 |            |
-| "postgresql/ref/pg_basebackup.xml"            |                   89 |            |
+| "postgresql/ref/pg_basebackup.xml"            |                   89 | gleu       |
 | "postgresql/ref/pgbench.xml"                  |                  617 |            |
-| "postgresql/ref/pg_waldump.xml"               |                   69 | gleu       |
 | "postgresql/ref/psql-ref.xml"                 |                  142 |            |
 | "postgresql/spi.xml"                          |                  213 |            |
 | "postgresql/ref/create_publication.xml"       |                  136 |            |
@@ -114,3 +111,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/datatype.xml"                     |                   40 | gleu       |
 | "postgresql/libpq.xml"                        |                   44 | gleu       |
 | "postgresql/ref/alter_table.xml"              |                   47 | gleu       |
+| "postgresql/ref/alter_subscription.xml"       |                   64 | gleu       |
+| "postgresql/ref/initdb.xml"                   |                   70 | gleu       |
+| "postgresql/ref/pg_waldump.xml"               |                   69 | gleu       |
