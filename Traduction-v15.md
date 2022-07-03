@@ -1,6 +1,6 @@
 # Traduction du manuel de PostgreSQL 15
 
-La traduction actuelle est sur la BETA1. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_15_BETA1.
+La traduction actuelle est sur la BETA2. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_15_BETA2.
 
 ## Comment aider
 
@@ -18,28 +18,32 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdocs_fr/commit/edbae51ed862a9d399bcc9268c330bd00be1c4b8.
 
+Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdocs_fr/commit/f74d9c9570d6b7f1639875d4cbbbf4bc0178b2d4.
+
 | Fichier                                       | Nb lignes à traduire | Traducteur |
 |:----------------------------------------------|---------------------:|:-----------|
-| "postgresql/archive-modules.xml"              | NOUVEAU          137 |            |
-| "postgresql/basebackup-to-shell.xml"          | NOUVEAU           86 | krysztophe |
-| "postgresql/basic-archive.xml"                | NOUVEAU           82 |            |
-| "postgresql/charset.xml"                      |                  102 |            |
-| "postgresql/custom-rmgr.xml"                  | NOUVEAU           99 |            |
-| "postgresql/ddl.xml"                          |                  148 |            |
-| "postgresql/func.xml"                         |                 3245 |            |
-| "postgresql/glossary.xml"                     |                  108 |            |
-| "postgresql/logical-replication.xml"          |                  631 |            |
-| "postgresql/monitoring.xml"                   |                  380 |            |
-| "postgresql/mvcc.xml"                         |                  105 |            |
-| "postgresql/pgstatstatements.xml"             |                  114 |            |
-| "postgresql/pgwalinspect.xml"                 | NOUVEAU          276 |            |
-| "postgresql/postgres-fdw.xml"                 |                  164 |            |
-| "postgresql/ref/create_subscription.xml"      |                  153 |            |
-| "postgresql/ref/merge.xml"                    | NOUVEAU          619 |            |
-| "postgresql/ref/pgbench.xml"                  |                  617 |            |
-| "postgresql/ref/psql-ref.xml"                 |                  142 |            |
-| "postgresql/spi.xml"                          |                  213 |            |
-| "postgresql/ref/create_publication.xml"       |                  136 |            |
+| "archive-modules.xml"                         | NOUVEAU          137 |            |
+| "basebackup-to-shell.xml"                     | NOUVEAU           86 | krysztophe |
+| "basic-archive.xml"                           | NOUVEAU           82 |            |
+| "charset.xml"                                 |                  179 |            |
+| "custom-rmgr.xml"                             | NOUVEAU           99 |            |
+| "ddl.xml"                                     |                  170 |            |
+| "func.xml"                                    |                 3348 |            |
+| "glossary.xml"                                |                  121 |            |
+| "logical-replication.xml"                     |                  638 |            |
+| "monitoring.xml"                              |                  408 |            |
+| "mvcc.xml"                                    |                  112 |            |
+| "pgstatstatements.xml"                        |                  117 |            |
+| "pgwalinspect.xml"                            | NOUVEAU          276 |            |
+| "postgres-fdw.xml"                            |                  181 |            |
+| "ref/alter_materialized_view.xml"             |                    5 |            |
+| "ref/alter_publication.xml"                   |                   92 |            |
+| "ref/create_publication.xml"                  |                  136 |            |
+| "ref/create_subscription.xml"                 |                  153 |            |
+| "ref/merge.xml"                               | NOUVEAU          619 |            |
+| "ref/pgbench.xml"                             |                  619 |            |
+| "ref/psql-ref.xml"                            |                  144 |            |
+| "spi.xml"                                     |                  215 |            |
 
 ## Tableau des fichiers déjà traités
 
