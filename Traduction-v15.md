@@ -1,6 +1,6 @@
 # Traduction du manuel de PostgreSQL 15
 
-La traduction actuelle est sur la BETA1. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_15_BETA1.
+La traduction actuelle est sur la BETA2. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_15_BETA2.
 
 ## Comment aider
 
@@ -17,6 +17,8 @@ _Mon adresse mail : guillaume@lelarge.info._
 Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fichier patch contenant le diff entre l'ancienne et la nouvelle version. Ne pas hésiter à me le demander par mail.
 
 Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdocs_fr/commit/edbae51ed862a9d399bcc9268c330bd00be1c4b8.
+
+Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdocs_fr/commit/f74d9c9570d6b7f1639875d4cbbbf4bc0178b2d4.
 
 | Fichier                                       | Nb lignes à traduire | Traducteur |
 |:----------------------------------------------|---------------------:|:-----------|
