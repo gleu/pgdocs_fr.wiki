@@ -28,7 +28,6 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/charset.xml"                      |                  179 |            |
 | "postgresql/custom-rmgr.xml"                  | NOUVEAU           99 |            |
 | "postgresql/ddl.xml"                          |                  170 |            |
-| "postgresql/func.xml"                         |                 3348 | gleu       |
 | "postgresql/glossary.xml"                     |                  121 |            |
 | "postgresql/logical-replication.xml"          |                  638 |            |
 | "postgresql/monitoring.xml"                   |                  408 |            |
@@ -118,3 +117,4 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/ref/pg_basebackup.xml"            |                   89 | gleu       |
 | "postgresql/catalogs.xml"                     |                  422 | gleu       |
 | "postgresql/config.xml"                       |                  521 | gleu       |
+| "postgresql/func.xml"                         |                 3348 | gleu       |
