@@ -22,9 +22,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                                       | Nb lignes à traduire | Traducteur |
 |:----------------------------------------------|---------------------:|:-----------|
-| "postgresql/archive-modules.xml"              | NOUVEAU          137 | pgstef     |
 | "postgresql/basebackup-to-shell.xml"          | NOUVEAU           86 | krysztophe |
-| "postgresql/basic-archive.xml"                | NOUVEAU           82 | pgstef     |
 | "postgresql/charset.xml"                      |                  179 |            |
 | "postgresql/custom-rmgr.xml"                  | NOUVEAU           99 |            |
 | "postgresql/ddl.xml"                          |                  170 |            |
@@ -118,3 +116,5 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/catalogs.xml"                     |                  422 | gleu       |
 | "postgresql/config.xml"                       |                  521 | gleu       |
 | "postgresql/func.xml"                         |                 3348 | gleu       |
+| "postgresql/archive-modules.xml"              | NOUVEAU          137 | pgstef     |
+| "postgresql/basic-archive.xml"                | NOUVEAU           82 | pgstef     |
