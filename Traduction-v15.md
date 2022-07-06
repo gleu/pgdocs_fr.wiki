@@ -39,8 +39,8 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/ref/create_subscription.xml"      |                  153 |            |
 | "postgresql/ref/merge.xml"                    | NOUVEAU          619 |            |
 | "postgresql/ref/pgbench.xml"                  |                  619 |            |
-| "postgresql/ref/psql-ref.xml"                 |                  144 |            |
-| "postgresql/spi.xml"                          |                  215 |            |
+| "postgresql/ref/psql-ref.xml"                 |                  144 | gleu       |
+| "postgresql/spi.xml"                          |                  215 | gleu       |
 
 ## Tableau des fichiers déjà traités
 
