@@ -33,10 +33,10 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/pgstatstatements.xml"             |                  117 |            |
 | "postgresql/pgwalinspect.xml"                 | NOUVEAU          276 |            |
 | "postgresql/postgres-fdw.xml"                 |                  181 |            |
-| "postgresql/ref/alter_materialized_view.xml"  |                    5 |            |
-| "postgresql/ref/alter_publication.xml"        |                   92 |            |
-| "postgresql/ref/create_publication.xml"       |                  136 |            |
-| "postgresql/ref/create_subscription.xml"      |                  153 |            |
+| "postgresql/ref/alter_materialized_view.xml"  |                    5 | gleu       |
+| "postgresql/ref/alter_publication.xml"        |                   92 | gleu       |
+| "postgresql/ref/create_publication.xml"       |                  136 | gleu       |
+| "postgresql/ref/create_subscription.xml"      |                  153 | gleu       |
 | "postgresql/ref/merge.xml"                    | NOUVEAU          619 |            |
 | "postgresql/ref/pgbench.xml"                  |                  619 |            |
 | "postgresql/ref/psql-ref.xml"                 |                  144 | gleu       |
