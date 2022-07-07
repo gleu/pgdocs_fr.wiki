@@ -26,21 +26,13 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/charset.xml"                      |                  179 |            |
 | "postgresql/custom-rmgr.xml"                  | NOUVEAU           99 |            |
 | "postgresql/ddl.xml"                          |                  170 |            |
-| "postgresql/glossary.xml"                     |                  121 | gleu       |
 | "postgresql/logical-replication.xml"          |                  638 |            |
 | "postgresql/monitoring.xml"                   |                  408 |            |
 | "postgresql/mvcc.xml"                         |                  112 |            |
 | "postgresql/pgstatstatements.xml"             |                  117 |            |
 | "postgresql/pgwalinspect.xml"                 | NOUVEAU          276 |            |
-| "postgresql/postgres-fdw.xml"                 |                  181 | gleu       |
-| "postgresql/ref/alter_materialized_view.xml"  |                    5 | gleu       |
-| "postgresql/ref/alter_publication.xml"        |                   92 | gleu       |
-| "postgresql/ref/create_publication.xml"       |                  136 | gleu       |
-| "postgresql/ref/create_subscription.xml"      |                  153 | gleu       |
 | "postgresql/ref/merge.xml"                    | NOUVEAU          619 |            |
 | "postgresql/ref/pgbench.xml"                  |                  619 |            |
-| "postgresql/ref/psql-ref.xml"                 |                  144 | gleu       |
-| "postgresql/spi.xml"                          |                  215 | gleu       |
 
 ## Tableau des fichiers déjà traités
 
@@ -118,3 +110,11 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/func.xml"                         |                 3348 | gleu       |
 | "postgresql/archive-modules.xml"              | NOUVEAU          137 | pgstef     |
 | "postgresql/basic-archive.xml"                | NOUVEAU           82 | pgstef     |
+| "postgresql/glossary.xml"                     |                  121 | gleu       |
+| "postgresql/postgres-fdw.xml"                 |                  181 | gleu       |
+| "postgresql/ref/alter_materialized_view.xml"  |                    5 | gleu       |
+| "postgresql/ref/alter_publication.xml"        |                   92 | gleu       |
+| "postgresql/ref/create_publication.xml"       |                  136 | gleu       |
+| "postgresql/ref/create_subscription.xml"      |                  153 | gleu       |
+| "postgresql/ref/psql-ref.xml"                 |                  144 | gleu       |
+| "postgresql/spi.xml"                          |                  215 | gleu       |
