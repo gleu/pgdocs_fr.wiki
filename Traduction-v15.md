@@ -24,7 +24,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 |:----------------------------------------------|---------------------:|:-----------|
 | "postgresql/basebackup-to-shell.xml"          | NOUVEAU           86 | krysztophe |
 | "postgresql/charset.xml"                      |                  179 |            |
-| "postgresql/custom-rmgr.xml"                  | NOUVEAU           99 |            |
+| "postgresql/custom-rmgr.xml"                  | NOUVEAU           99 | Thibaud    |
 | "postgresql/ddl.xml"                          |                  170 |            |
 | "postgresql/logical-replication.xml"          |                  638 |            |
 | "postgresql/monitoring.xml"                   |                  408 |            |
