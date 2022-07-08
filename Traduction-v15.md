@@ -29,7 +29,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/monitoring.xml"                   |                  408 | gleu       |
 | "postgresql/mvcc.xml"                         |                  112 | gleu       |
 | "postgresql/pgstatstatements.xml"             |                  117 | gleu       |
-| "postgresql/pgwalinspect.xml"                 | NOUVEAU          276 |            |
+| "postgresql/pgwalinspect.xml"                 | NOUVEAU          276 | Thibaud    |
 | "postgresql/ref/merge.xml"                    | NOUVEAU          619 |            |
 | "postgresql/ref/pgbench.xml"                  |                  619 |            |
 
