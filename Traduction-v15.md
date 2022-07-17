@@ -22,9 +22,6 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                                       | Nb lignes à traduire | Traducteur |
 |:----------------------------------------------|---------------------:|:-----------|
-| "postgresql/basebackup-to-shell.xml"          | NOUVEAU           86 | krysztophe |
-| "postgresql/charset.xml"                      |                  179 | gleu       |
-| "postgresql/ddl.xml"                          |                  170 | gleu       |
 | "postgresql/logical-replication.xml"          |                  638 |            |
 | "postgresql/ref/merge.xml"                    | NOUVEAU          619 | krysztophe |
 | "postgresql/ref/pgbench.xml"                  |                  619 | krysztophe |
@@ -119,3 +116,6 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | "postgresql/pgstatstatements.xml"             |                  117 | gleu       |
 | "postgresql/mvcc.xml"                         |                  112 | gleu       |
 | "postgresql/protocol.xml"                     |              COMPLET | gleu       |
+| "postgresql/basebackup-to-shell.xml"          | NOUVEAU           86 | krysztophe |
+| "postgresql/charset.xml"                      |                  179 | gleu       |
+| "postgresql/ddl.xml"                          |                  170 | gleu       |
