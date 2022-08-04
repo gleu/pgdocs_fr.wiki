@@ -3,5 +3,6 @@
 * [[Nouvelle version majeure]]
 * [[Nouvelle version mineure]]
 * [[Glossaire]]
-* Traduction en cours
+* Travaux en cours
   * [[Traduction v15]]
+  * [[Relecture 2023]]
