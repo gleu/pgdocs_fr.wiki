@@ -110,8 +110,8 @@ _Mon adresse mail : guillaume@lelarge.info._
 | libpq.xml                             |               410209 |            |
 | limits.xml                            |                 4231 |            |
 | lobj.xml                              |                38443 |            |
-| logicaldecoding.xml                   |                65230 |            |
-| logical-replication.xml               |                59383 |            |
+| logicaldecoding.xml                   |                65230 | jpargudo   |
+| logical-replication.xml               |                59383 | jpargudo   |
 | lo.xml                                |                 5462 |            |
 | ltree.xml                             |                32863 |            |
 | maintenance.xml                       |                61974 |            |
