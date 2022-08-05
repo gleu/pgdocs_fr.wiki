@@ -14,7 +14,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 | Fichier                               | Nb lignes à relire   | Relecteur  |
 |:--------------------------------------|---------------------:|:-----------|
-| acronyms.xml                          |                22396 |            |
+| acronyms.xml                          |                22396 |   slorek         |
 | adminpack.xml                         |                 6254 |            |
 | advanced.xml                          |                29348 |            |
 | amcheck.xml                           |                26981 |            |
