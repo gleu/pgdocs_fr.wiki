@@ -14,7 +14,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 | Fichier                               | Nb lignes à relire   | Relecteur  |
 |:--------------------------------------|---------------------:|:-----------|
-| acronyms.xml                          |                22396 |   slorek         |
+| acronyms.xml                          |                22396 | slorek     |
 | adminpack.xml                         |                 6254 |            |
 | advanced.xml                          |                29348 |            |
 | amcheck.xml                           |                26981 |            |
@@ -88,7 +88,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | glossary.xml                          |                82757 |            |
 | hash.xml                              |                 7976 |            |
 | high-availability.xml                 |               123381 |            |
-| history.xml                           |                 8928 | jpargudo   |
 | hstore.xml                            |                34101 |            |
 | indexam.xml                           |                75416 |            |
 | indices.xml                           |                75400 |            |
@@ -110,8 +109,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | libpq.xml                             |               410209 |            |
 | limits.xml                            |                 4231 |            |
 | lobj.xml                              |                38443 |            |
-| logicaldecoding.xml                   |                65230 | jpargudo   |
-| logical-replication.xml               |                59383 | jpargudo   |
 | lo.xml                                |                 5462 |            |
 | ltree.xml                             |                32863 |            |
 | maintenance.xml                       |                61974 |            |
@@ -419,3 +416,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 
 | Fichier                               | Nb lignes à relire   | Relecteur  |
 |:--------------------------------------|---------------------:|:-----------|
+| logicaldecoding.xml                   |                65230 | jpargudo   |
+| logical-replication.xml               |                59383 | jpargudo   |
+| history.xml                           |                 8928 | jpargudo   |
