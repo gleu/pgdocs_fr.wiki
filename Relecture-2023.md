@@ -88,7 +88,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | glossary.xml                          |                82757 |            |
 | hash.xml                              |                 7976 |            |
 | high-availability.xml                 |               123381 |            |
-| history.xml                           |                 8928 |            |
+| history.xml                           |                 8928 | jpargudo   |
 | hstore.xml                            |                34101 |            |
 | indexam.xml                           |                75416 |            |
 | indices.xml                           |                75400 |            |
