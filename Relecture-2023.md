@@ -24,7 +24,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | appendix-obsolete-pgxlogdump.xml      |                  835 |            |
 | appendix-obsolete-recovery-config.xml |                 2154 |            |
 | appendix-obsolete.xml                 |                 1740 |            |
-| arch-dev.xml                          |                27096 |            |
+| arch-dev.xml                          |                27096 | jpargudo   |
 | archive-modules.xml                   |                 5948 |            |
 | array.xml                             |                29432 |            |
 | auth-delay.xml                        |                 1770 |            |
