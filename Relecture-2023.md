@@ -31,7 +31,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | auto-explain.xml                      |                13466 |            |
 | backup-manifest.xml                   |                 8137 |            |
 | backup.xml                            |                83111 |            |
-| basebackup-to-shell.xml               |                 3087 |            |
+| basebackup-to-shell.xml               |                 3087 | krysztophe |
 | basic-archive.xml                     |                 2707 |            |
 | bgworker.xml                          |                16734 |            |
 | biblio.xml                            |                15518 |            |
