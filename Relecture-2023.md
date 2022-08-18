@@ -98,7 +98,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | install-windows.xml                   |                25938 |            |
 | intagg.xml                            |                 4817 |            |
 | intarray.xml                          |                17870 |            |
-| intro.xml                             |                 5011 |            |
+| intro.xml                             |                 5011 | krysztophe |
 | isn.xml                               |                14241 |            |
 | jit.xml                               |                12747 |            |
 | json.xml                              |                46372 |            |
