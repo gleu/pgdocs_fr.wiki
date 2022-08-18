@@ -118,7 +118,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | nls.xml                               |                23150 |            |
 | notation.xml                          |                 1396 |            |
 | oid2name.xml                          |                13041 |            |
-| oldsnapshot.xml                       |                  949 |            |
+| oldsnapshot.xml                       |                  949 | krysztophe |
 | pageinspect.xml                       |                34696 |            |
 | page.xml                              |                12035 |            |
 | parallel.xml                          |                31625 |            |
