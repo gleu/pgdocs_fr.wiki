@@ -142,7 +142,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | plpython.xml                          |                52381 |            |
 | pltcl.xml                             |                48449 |            |
 | postgres-fdw.xml                      |                51986 |            |
-| postgres.xml                          |                 9283 |            |
+| postgres.xml                          |                 9283 | krysztophe |
 | problems.xml                          |                17689 |            |
 | protocol.xml                          |               258174 |            |
 | queries.xml                           |               117916 |            |
