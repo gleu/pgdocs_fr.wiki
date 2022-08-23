@@ -24,7 +24,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | appendix-obsolete-pgxlogdump.xml      |                  835 |            |
 | appendix-obsolete-recovery-config.xml |                 2154 |            |
 | appendix-obsolete.xml                 |                 1740 |            |
-| arch-dev.xml                          |                27096 | jpargudo   |
 | archive-modules.xml                   |                 5948 |            |
 | array.xml                             |                29432 |            |
 | auth-delay.xml                        |                 1770 |            |
@@ -32,7 +31,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | backup-manifest.xml                   |                 8137 |            |
 | backup.xml                            |                83111 |            |
 | basebackup-to-shell.xml               |                 3087 |            |
-| basic-archive.xml                     |                 2707 | krysztophe |
 | bgworker.xml                          |                16734 |            |
 | biblio.xml                            |                15518 |            |
 | bki.xml                               |                49243 |            |
@@ -98,7 +96,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | install-windows.xml                   |                25938 |            |
 | intagg.xml                            |                 4817 |            |
 | intarray.xml                          |                17870 |            |
-| intro.xml                             |                 5011 | krysztophe |
 | isn.xml                               |                14241 |            |
 | jit.xml                               |                12747 |            |
 | json.xml                              |                46372 |            |
@@ -118,7 +115,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | nls.xml                               |                23150 |            |
 | notation.xml                          |                 1396 |            |
 | oid2name.xml                          |                13041 |            |
-| oldsnapshot.xml                       |                  949 | krysztophe |
 | pageinspect.xml                       |                34696 |            |
 | page.xml                              |                12035 |            |
 | parallel.xml                          |                31625 |            |
@@ -142,7 +138,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | plpython.xml                          |                52381 |            |
 | pltcl.xml                             |                48449 |            |
 | postgres-fdw.xml                      |                51986 |            |
-| postgres.xml                          |                 9283 | krysztophe |
 | problems.xml                          |                17689 |            |
 | protocol.xml                          |               258174 |            |
 | queries.xml                           |               117916 |            |
@@ -419,3 +414,8 @@ _Mon adresse mail : guillaume@lelarge.info._
 | logicaldecoding.xml                   |                65230 | jpargudo   |
 | logical-replication.xml               |                59383 | jpargudo   |
 | history.xml                           |                 8928 | jpargudo   |
+| arch-dev.xml                          |                27096 | jpargudo   |
+| basic-archive.xml                     |                 2707 | krysztophe |
+| intro.xml                             |                 5011 | krysztophe |
+| oldsnapshot.xml                       |                  949 | krysztophe |
+| postgres.xml                          |                 9283 | krysztophe |
