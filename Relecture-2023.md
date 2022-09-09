@@ -18,7 +18,7 @@ _Mon adresse mail : guillaume@lelarge.info._
 | adminpack.xml                         |                 6254 |            |
 | advanced.xml                          |                29348 |            |
 | amcheck.xml                           |                26981 |            |
-| appendix-obsolete-default-roles.xml   |                  838 |            |
+| appendix-obsolete-default-roles.xml   |                  838 | Roxane     |
 | appendix-obsolete-pgreceivexlog.xml   |                  886 |            |
 | appendix-obsolete-pgresetxlog.xml     |                  867 |            |
 | appendix-obsolete-pgxlogdump.xml      |                  835 |            |
