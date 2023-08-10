@@ -10,11 +10,12 @@
 
 ## Travaux en cours
 
-* [[Traduction v15]]
+* [[Traduction v16]]
 * [[Relecture 2023]]
 
 ## Travaux terminés
 
+* [[Traduction v15]]
 * [[Traduction v14]]
 * [[Traduction v13]]
 * [[Traduction v12]]
