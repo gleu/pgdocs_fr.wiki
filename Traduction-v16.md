@@ -21,9 +21,9 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | Fichier                                          | Nb lignes à traduire | Traducteur |
 |:-------------------------------------------------|---------------------:|:-----------|
 | postgresql/acronyms.xml                          |                   21 |    SLOR        |
-| postgresql/adminpack.xml                         |                    1 |            |
-| postgresql/amcheck.xml                           |                    5 |            |
-| postgresql/appendix-obsolete-recovery-config.xml |                    5 |            |
+| postgresql/adminpack.xml                         |                    1 |    SLOR        |
+| postgresql/amcheck.xml                           |                    5 |    SLOR    |
+| postgresql/appendix-obsolete-recovery-config.xml |                    5 |    SLOR    |
 | postgresql/arch-dev.xml                          |                    4 |            |
 | postgresql/archive-modules.xml                   |                   27 |            |
 | postgresql/auth-delay.xml                        |                    3 |            |
