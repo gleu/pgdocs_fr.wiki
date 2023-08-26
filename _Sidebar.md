@@ -4,5 +4,5 @@
 * [[Nouvelle version mineure]]
 * [[Glossaire]]
 * Travaux en cours
-  * [[Traduction v15]]
+  * [[Traduction v16]]
   * [[Relecture 2023]]
