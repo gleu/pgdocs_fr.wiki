@@ -164,7 +164,6 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/pg_basebackup.xml                 |                   12 |            |
 | postgresql/ref/pgbench.xml                       |                   77 |            |
 | postgresql/ref/pg_checksums.xml                  |                    1 |            |
-| postgresql/ref/pg_dump.xml                       |                   95 |  Pierrick  |
 | postgresql/ref/pg_receivewal.xml                 |                    4 |            |
 | postgresql/ref/pg_recvlogical.xml                |                   17 |            |
 | postgresql/ref/pg_rewind.xml                     |                   10 |            |
@@ -226,3 +225,4 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/acronyms.xml                          |                   21 | SLOR       |
 | postgresql/appendix-obsolete-recovery-config.xml |                    5 | SLOR       |
 | postgresql/archive-modules.xml                   |                   27 | SLOR       |
+| postgresql/ref/pg_dump.xml                       |                   95 |  Pierrick  |
