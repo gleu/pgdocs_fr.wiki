@@ -23,8 +23,6 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/adminpack.xml                         |                    1 | SLOR       |
 | postgresql/amcheck.xml                           |                    5 | SLOR       |
 | postgresql/arch-dev.xml                          |                    4 | SLOR       |
-| postgresql/auto-explain.xml                      |                   35 |            |
-| postgresql/backup.xml                            |                   34 |            |
 | postgresql/catalogs.xml                          |                  122 |            |
 | postgresql/charset.xml                           |                  631 |            |
 | postgresql/client-auth.xml                       |                  147 |            |
@@ -38,31 +36,22 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/func.xml                              |                 1078 |            |
 | postgresql/fuzzystrmatch.xml                     |                  167 |            |
 | postgresql/glossary.xml                          |                  136 |            |
-| postgresql/high-availability.xml                 |                   23 |            |
 | postgresql/installation.xml                      |                 1425 |            |
-| postgresql/install-windows.xml                   |                   31 |            |
 | postgresql/libpq.xml                             |                  336 |            |
 | postgresql/logicaldecoding.xml                   |                   65 |            |
 | postgresql/logical-replication.xml               |                  346 |            |
 | postgresql/Makefile                              |                   91 |            |
 | postgresql/monitoring.xml                        |                 1276 |            |
-| postgresql/nls.xml                               |                   23 |            |
 | postgresql/pageinspect.xml                       |                   65 |            |
 | postgresql/pgbuffercache.xml                     |                  213 |            |
-| postgresql/pgcrypto.xml                          |                   40 |            |
 | postgresql/pgwalinspect.xml                      |                  149 |            |
 | postgresql/plpgsql.xml                           |                  127 |            |
 | postgresql/postgres-fdw.xml                      |                   98 |            |
 | postgresql/protocol.xml                          |                   45 |            |
-| postgresql/ref/alter_role.xml                    |                   27 |            |
 | postgresql/ref/alter_subscription.xml            |                   46 |            |
 | postgresql/ref/alter_table.xml                   |                   80 |            |
-| postgresql/ref/analyze.xml                       |                   34 |            |
-| postgresql/ref/copy.xml                          |                   21 |            |
 | postgresql/ref/create_collation.xml              |                   48 |            |
 | postgresql/ref/create_database.xml               |                   81 |            |
-| postgresql/ref/create_publication.xml            |                   25 |            |
-| postgresql/ref/create_role.xml                   |                   40 |            |
 | postgresql/ref/create_subscription.xml           |                  188 |            |
 | postgresql/ref/create_table.xml                  |                   74 |            |
 | postgresql/ref/createuser.xml                    |                   66 |            |
@@ -77,10 +66,6 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/vacuum.xml                        |                   88 |            |
 | postgresql/regress.xml                           |                  129 |            |
 | postgresql/release-16.xml                        |                 3189 |            |
-| postgresql/rules.xml                             |                   21 |            |
-| postgresql/runtime.xml                           |                   28 |            |
-| postgresql/sources.xml                           |                   20 |            |
-| postgresql/spi.xml                               |                   37 |            |
 | postgresql/syntax.xml                            |                   46 |            |
 | postgresql/system-views.xml                      |                   84 |            |
 | postgresql/user-manag.xml                        |                   84 |            |
@@ -220,3 +205,18 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/set_role.xml                      |                   14 | gleu       |
 | postgresql/stylesheet.css.xml                    |                   10 | gleu       |
 | postgresql/xfunc.xml                             |                   10 | gleu       |
+| postgresql/sources.xml                           |                   20 | gleu       |
+| postgresql/rules.xml                             |                   21 | gleu       |
+| postgresql/ref/copy.xml                          |                   21 | gleu       |
+| postgresql/high-availability.xml                 |                   23 | gleu       |
+| postgresql/nls.xml                               |                   23 | gleu       |
+| postgresql/ref/create_publication.xml            |                   25 | gleu       |
+| postgresql/ref/alter_role.xml                    |                   27 | gleu       |
+| postgresql/runtime.xml                           |                   28 | gleu       |
+| postgresql/install-windows.xml                   |                   31 | gleu       |
+| postgresql/ref/analyze.xml                       |                   34 | gleu       |
+| postgresql/backup.xml                            |                   34 | gleu       |
+| postgresql/auto-explain.xml                      |                   35 | gleu       |
+| postgresql/spi.xml                               |                   37 | gleu       |
+| postgresql/pgcrypto.xml                          |                   40 | gleu       |
+| postgresql/ref/create_role.xml                   |                   40 | gleu       |
