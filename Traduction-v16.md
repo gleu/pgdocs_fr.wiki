@@ -65,7 +65,6 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/vacuumdb.xml                      |                   86 |            |
 | postgresql/ref/vacuum.xml                        |                   88 |            |
 | postgresql/regress.xml                           |                  129 |            |
-| postgresql/release-16.xml                        |                 3189 |            |
 | postgresql/syntax.xml                            |                   46 |            |
 | postgresql/system-views.xml                      |                   84 |            |
 | postgresql/user-manag.xml                        |                   84 |            |
