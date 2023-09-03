@@ -27,7 +27,6 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/charset.xml                           |                  631 |            |
 | postgresql/client-auth.xml                       |                  147 |            |
 | postgresql/config.xml                            |                  523 |            |
-| postgresql/contrib.xml                           |                   49 |            |
 | postgresql/datatype.xml                          |                   59 |            |
 | postgresql/ddl.xml                               |                   72 |            |
 | postgresql/docguide.xml                          |                   76 |            |
@@ -47,10 +46,7 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/pgwalinspect.xml                      |                  149 |            |
 | postgresql/plpgsql.xml                           |                  127 |            |
 | postgresql/postgres-fdw.xml                      |                   98 |            |
-| postgresql/protocol.xml                          |                   45 |            |
-| postgresql/ref/alter_subscription.xml            |                   46 |            |
 | postgresql/ref/alter_table.xml                   |                   80 |            |
-| postgresql/ref/create_collation.xml              |                   48 |            |
 | postgresql/ref/create_database.xml               |                   81 |            |
 | postgresql/ref/create_subscription.xml           |                  188 |            |
 | postgresql/ref/create_table.xml                  |                   74 |            |
@@ -61,11 +57,9 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/pgbench.xml                       |                   77 |            |
 | postgresql/ref/pg_waldump.xml                    |                   75 |            |
 | postgresql/ref/psql-ref.xml                      |                  359 |            |
-| postgresql/ref/release_savepoint.xml             |                   42 |            |
 | postgresql/ref/vacuumdb.xml                      |                   86 |            |
 | postgresql/ref/vacuum.xml                        |                   88 |            |
 | postgresql/regress.xml                           |                  129 |            |
-| postgresql/syntax.xml                            |                   46 |            |
 | postgresql/system-views.xml                      |                   84 |            |
 | postgresql/user-manag.xml                        |                   84 |            |
 | postgresql/xact.xml                              |                  206 |            |
@@ -219,3 +213,9 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/spi.xml                               |                   37 | gleu       |
 | postgresql/pgcrypto.xml                          |                   40 | gleu       |
 | postgresql/ref/create_role.xml                   |                   40 | gleu       |
+| postgresql/contrib.xml                           |                   49 | gleu       |
+| postgresql/protocol.xml                          |                   45 | gleu       |
+| postgresql/ref/alter_subscription.xml            |                   46 | gleu       |
+| postgresql/ref/create_collation.xml              |                   48 | gleu       |
+| postgresql/ref/release_savepoint.xml             |                   42 | gleu       |
+| postgresql/syntax.xml                            |                   46 | gleu       |
