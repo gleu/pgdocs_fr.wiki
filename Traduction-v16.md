@@ -27,9 +27,6 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/charset.xml                           |                  631 |            |
 | postgresql/client-auth.xml                       |                  147 |            |
 | postgresql/config.xml                            |                  523 |            |
-| postgresql/datatype.xml                          |                   59 |            |
-| postgresql/ddl.xml                               |                   72 |            |
-| postgresql/docguide.xml                          |                   76 |            |
 | postgresql/ecpg.xml                              |                  301 |            |
 | postgresql/extend.xml                            |                   87 |            |
 | postgresql/func.xml                              |                 1078 |            |
@@ -37,11 +34,9 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/glossary.xml                          |                  136 |            |
 | postgresql/installation.xml                      |                 1425 |            |
 | postgresql/libpq.xml                             |                  336 |            |
-| postgresql/logicaldecoding.xml                   |                   65 |            |
 | postgresql/logical-replication.xml               |                  346 |            |
 | postgresql/Makefile                              |                   91 |            |
 | postgresql/monitoring.xml                        |                 1276 |            |
-| postgresql/pageinspect.xml                       |                   65 |            |
 | postgresql/pgbuffercache.xml                     |                  213 |            |
 | postgresql/pgwalinspect.xml                      |                  149 |            |
 | postgresql/plpgsql.xml                           |                  127 |            |
@@ -49,13 +44,8 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/alter_table.xml                   |                   80 |            |
 | postgresql/ref/create_database.xml               |                   81 |            |
 | postgresql/ref/create_subscription.xml           |                  188 |            |
-| postgresql/ref/create_table.xml                  |                   74 |            |
-| postgresql/ref/createuser.xml                    |                   66 |            |
-| postgresql/ref/explain.xml                       |                   61 |            |
-| postgresql/ref/grant.xml                         |                   64 |            |
 | postgresql/ref/initdb.xml                        |                  100 |            |
 | postgresql/ref/pgbench.xml                       |                   77 |            |
-| postgresql/ref/pg_waldump.xml                    |                   75 |            |
 | postgresql/ref/psql-ref.xml                      |                  359 |            |
 | postgresql/ref/vacuumdb.xml                      |                   86 |            |
 | postgresql/ref/vacuum.xml                        |                   88 |            |
@@ -219,3 +209,13 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/create_collation.xml              |                   48 | gleu       |
 | postgresql/ref/release_savepoint.xml             |                   42 | gleu       |
 | postgresql/syntax.xml                            |                   46 | gleu       |
+| postgresql/datatype.xml                          |                   59 | gleu       |
+| postgresql/ref/explain.xml                       |                   61 | gleu       |
+| postgresql/ref/grant.xml                         |                   64 | gleu       |
+| postgresql/logicaldecoding.xml                   |                   65 | gleu       |
+| postgresql/pageinspect.xml                       |                   65 | gleu       |
+| postgresql/ref/createuser.xml                    |                   66 | gleu       |
+| postgresql/ddl.xml                               |                   72 | gleu       |
+| postgresql/ref/create_table.xml                  |                   74 | gleu       |
+| postgresql/ref/pg_waldump.xml                    |                   75 | gleu       |
+| postgresql/docguide.xml                          |                   76 | gleu       |
