@@ -1,6 +1,6 @@
 # Traduction du manuel de PostgreSQL 16
 
-La traduction actuelle est sur la BETA3. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_16_BETA3.
+La traduction actuelle est sur la RC1. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_16_RC1.
 
 ## Comment aider
 
@@ -18,12 +18,14 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 
 Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdocs_fr/commit/8a83c309e60fdb30206739abfa6b2dca3a95ad56.
 
+Le commit du merge de la RC1 est disponible sur https://github.com/gleu/pgdocs_fr/commit/391ed475844fafdb3521c19d8dee15509db12bb4
+
 | Fichier                                          | Nb lignes à traduire | Traducteur |
 |:-------------------------------------------------|---------------------:|:-----------|
 | postgresql/adminpack.xml                         |                    1 | SLOR       |
 | postgresql/amcheck.xml                           |                    5 | SLOR       |
 | postgresql/arch-dev.xml                          |                    4 | SLOR       |
-| postgresql/charset.xml                           |                  631 |            |
+| postgresql/charset.xml                           |                  686 |            |
 | postgresql/config.xml                            |                  523 |            |
 | postgresql/ecpg.xml                              |                  301 |            |
 | postgresql/func.xml                              |                 1078 |            |
