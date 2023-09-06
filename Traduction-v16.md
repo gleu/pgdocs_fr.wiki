@@ -31,7 +31,6 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/installation.xml                      |                 1425 |            |
 | postgresql/libpq.xml                             |                  336 |            |
 | postgresql/logical-replication.xml               |                  346 |            |
-| postgresql/Makefile                              |                   91 |            |
 | postgresql/monitoring.xml                        |                 1276 |            |
 | postgresql/pgbuffercache.xml                     |                  213 |            |
 | postgresql/ref/create_subscription.xml           |                  188 |            |
