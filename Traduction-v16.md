@@ -27,13 +27,10 @@ Le commit du merge de la RC1 est disponible sur https://github.com/gleu/pgdocs_f
 | postgresql/arch-dev.xml                          |                    4 | SLOR       |
 | postgresql/charset.xml                           |                  686 |            |
 | postgresql/config.xml                            |                  523 |            |
-| postgresql/ecpg.xml                              |                  301 |            |
 | postgresql/func.xml                              |                 1078 |            |
 | postgresql/installation.xml                      |                 1425 |            |
-| postgresql/libpq.xml                             |                  336 |            |
 | postgresql/logical-replication.xml               |                  346 |            |
 | postgresql/monitoring.xml                        |                 1276 |            |
-| postgresql/pgbuffercache.xml                     |                  213 |            |
 | postgresql/ref/psql-ref.xml                      |                  359 |            |
 | postgresql/xact.xml                              |                  206 |            |
 
@@ -220,3 +217,6 @@ Le commit du merge de la RC1 est disponible sur https://github.com/gleu/pgdocs_f
 | postgresql/pgwalinspect.xml                      |                  149 | gleu       |
 | postgresql/fuzzystrmatch.xml                     |                  167 | gleu       |
 | postgresql/ref/create_subscription.xml           |                  188 | gleu       |
+| postgresql/libpq.xml                             |                  336 | gleu       |
+| postgresql/pgbuffercache.xml                     |                  213 | gleu       |
+| postgresql/ecpg.xml                              |                  301 | gleu       |
