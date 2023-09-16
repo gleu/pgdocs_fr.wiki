@@ -24,7 +24,6 @@ Le commit du merge de la RC1 est disponible sur https://github.com/gleu/pgdocs_f
 |:-------------------------------------------------|---------------------:|:-----------|
 | postgresql/func.xml                              |                 1078 | gleu       |
 | postgresql/installation.xml                      |                 1425 |            |
-| postgresql/logical-replication.xml               |                  346 | SLOR       |
 | postgresql/ref/psql-ref.xml                      |                  359 |            |
 | postgresql/xact.xml                              |                  206 |            |
 
@@ -220,3 +219,4 @@ Le commit du merge de la RC1 est disponible sur https://github.com/gleu/pgdocs_f
 | postgresql/arch-dev.xml                          |                    4 | SLOR       |
 | postgresql/charset.xml                           |                  686 | SLOR       |
 | postgresql/config.xml                            |                  523 | Pierrick   |
+| postgresql/logical-replication.xml               |                  346 | SLOR       |
