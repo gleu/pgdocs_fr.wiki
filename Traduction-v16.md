@@ -23,8 +23,8 @@ Le commit du merge de la RC1 est disponible sur https://github.com/gleu/pgdocs_f
 | Fichier                                          | Nb lignes à traduire | Traducteur |
 |:-------------------------------------------------|---------------------:|:-----------|
 | postgresql/func.xml                              |                 1078 | gleu       |
-| postgresql/installation.xml                      |                 1425 |  slor          |
-| postgresql/xact.xml                              |                  206 |            |
+| postgresql/installation.xml                      |                 1425 | slor       |
+| postgresql/xact.xml                              |                  206 | gleu       |
 
 ## Tableau des fichiers déjà traités
 
