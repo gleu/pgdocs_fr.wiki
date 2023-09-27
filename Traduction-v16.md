@@ -1,6 +1,6 @@
 # Traduction du manuel de PostgreSQL 16
 
-La traduction actuelle est sur la RC1. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_16_RC1.
+La traduction actuelle est sur finale. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_16_0.
 
 ## Comment aider
 
@@ -22,9 +22,7 @@ Le commit du merge de la RC1 est disponible sur https://github.com/gleu/pgdocs_f
 
 | Fichier                                          | Nb lignes à traduire | Traducteur |
 |:-------------------------------------------------|---------------------:|:-----------|
-| postgresql/func.xml                              |                 1078 | gleu       |
 | postgresql/installation.xml                      |                 1425 | slor       |
-| postgresql/xact.xml                              |                  206 | gleu       |
 
 ## Tableau des fichiers déjà traités
 
@@ -220,3 +218,5 @@ Le commit du merge de la RC1 est disponible sur https://github.com/gleu/pgdocs_f
 | postgresql/config.xml                            |                  523 | Pierrick   |
 | postgresql/logical-replication.xml               |                  346 | SLOR       |
 | postgresql/ref/psql-ref.xml                      |                  359 | SLOR       |
+| postgresql/func.xml                              |                 1078 | gleu       |
+| postgresql/xact.xml                              |                  206 | gleu       |
