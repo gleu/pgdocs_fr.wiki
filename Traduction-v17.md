@@ -1,0 +1,143 @@
+# Traduction du manuel de PostgreSQL 17
+
+La traduction actuelle est sur BETA2 Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_17_BETA2.
+
+## Comment aider
+
+* Choisir un fichier à traduire
+* Mettre son nom ou son pseudo dans la colonne Traducteur correspondant au fichier choisi
+* Récupérer le fichier sur le GIT (ou me le demander par mail)
+* Traduire les passages en anglais (le diff est disponible sous la forme d'un patch que j'enverrais à qui le demande)
+* Me renvoyer le fichier résultat, soit le fichier complet soit un patch soit une PR GitHub.
+
+_Mon adresse mail : guillaume@lelarge.info._
+
+## Tableau des fichiers à mettre à jour
+
+Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fichier patch contenant le diff entre l'ancienne et la nouvelle version. Ne pas hésiter à me le demander par mail.
+
+Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdocs_fr/commit/afbc1ad00c5cbbf339927bcdae328ff99d36e23b.
+
+| Fichier                                      | Nb lignes à traduire | Traducteur |
+|:---------------------------------------------|---------------------:|:-----------|
+| postgresql/amcheck.xml                       |                   15 |            |
+| postgresql/archive-modules.xml               |                   23 |            |
+| postgresql/backup-manifest.xml               |                   16 |            |
+| postgresql/backup.xml                        |                   92 |            |
+| postgresql/bgworker.xml                      |                    6 |            |
+| postgresql/brin.xml                          |                   16 |            |
+| postgresql/catalogs.xml                      |                  106 |            |
+| postgresql/charset.xml                       |                  144 |            |
+| postgresql/config.xml                        |                  470 |            |
+| postgresql/custom-scan.xml                   |                   19 |            |
+| postgresql/dblink.xml                        |                   35 |            |
+| postgresql/ddl.xml                           |                  254 |            |
+| postgresql/dfunc.xml                         |                    5 |            |
+| postgresql/dml.xml                           |                   22 |            |
+| postgresql/docguide.xml                      |                    4 |            |
+| postgresql/errcodes-table.xml                |                   47 |            |
+| postgresql/event-trigger.xml                 |                  106 |            |
+| postgresql/fdwhandler.xml                    |                   11 |            |
+| postgresql/features-supported.xml            |                  132 |            |
+| postgresql/features-unsupported.xml          |                    0 |            |
+| postgresql/features.xml                      |                    9 |            |
+| postgresql/file-fdw.xml                      |                   16 |            |
+| postgresql/func.xml                          |                 2064 |            |
+| postgresql/glossary.xml                      |                   61 |            |
+| postgresql/high-availability.xml             |                   36 |            |
+| postgresql/indexam.xml                       |                   33 |            |
+| postgresql/indextypes.xml                    |                   12 |            |
+| postgresql/information_schema.xml            |                   14 |            |
+| postgresql/installation.xml                  |                  421 |            |
+| postgresql/keywords-table.xml                |                 2198 |            |
+| postgresql/libpq.xml                         |                  946 |            |
+| postgresql/logicaldecoding.xml               |                   75 |            |
+| postgresql/logical-replication.xml           |                  143 |            |
+| postgresql/ltree.xml                         |                    9 |            |
+| postgresql/maintenance.xml                   |                    7 |            |
+| postgresql/Makefile                          |                   23 |            |
+| postgresql/monitoring.xml                    |                  531 |            |
+| postgresql/mvcc.xml                          |                   10 |            |
+| postgresql/parallel.xml                      |                    3 |            |
+| postgresql/perform.xml                       |                  267 |            |
+| postgresql/pgbuffercache.xml                 |                   31 |            |
+| postgresql/pgstatstatements.xml              |                  101 |            |
+| postgresql/planstats.xml                     |                    9 |            |
+| postgresql/plpgsql.xml                       |                   34 |            |
+| postgresql/postgres-fdw.xml                  |                   39 |            |
+| postgresql/postgres.xml                      |                   36 |            |
+| postgresql/protocol.xml                      |                  137 |            |
+| postgresql/ref/alter_operator.xml            |                   74 |            |
+| postgresql/ref/alter_role.xml                |                    4 |            |
+| postgresql/ref/alter_statistics.xml          |                    7 |            |
+| postgresql/ref/alter_subscription.xml        |                   52 |            |
+| postgresql/ref/alter_system.xml              |                    9 |            |
+| postgresql/ref/alter_table.xml               |                  194 |            |
+| postgresql/ref/analyze.xml                   |                   17 |            |
+| postgresql/ref/cluster.xml                   |                   24 |            |
+| postgresql/ref/copy.xml                      |                   77 |            |
+| postgresql/ref/create_collation.xml          |                    6 |            |
+| postgresql/ref/create_database.xml           |                   28 |            |
+| postgresql/ref/createdb.xml                  |                   11 |            |
+| postgresql/ref/create_domain.xml             |                   15 |            |
+| postgresql/ref/create_event_trigger.xml      |                    6 |            |
+| postgresql/ref/create_function.xml           |                    8 |            |
+| postgresql/ref/create_index.xml              |                    6 |            |
+| postgresql/ref/create_operator.xml           |                   62 |            |
+| postgresql/ref/create_role.xml               |                   16 |            |
+| postgresql/ref/create_subscription.xml       |                   50 |            |
+| postgresql/ref/create_table.xml              |                    9 |            |
+| postgresql/ref/create_view.xml               |                   28 |            |
+| postgresql/ref/delete.xml                    |                   20 |            |
+| postgresql/ref/drop_database.xml             |                    7 |            |
+| postgresql/ref/drop_subscription.xml         |                    8 |            |
+| postgresql/reference.xml                     |                    3 |            |
+| postgresql/ref/explain.xml                   |                   55 |            |
+| postgresql/ref/initdb.xml                    |                   96 |            |
+| postgresql/ref/merge.xml                     |                  160 |            |
+| postgresql/ref/pg_amcheck.xml                |                   29 |            |
+| postgresql/ref/pgarchivecleanup.xml          |                   16 |            |
+| postgresql/ref/pg_basebackup.xml             |                   71 |            |
+| postgresql/ref/pgbench.xml                   |                   53 |            |
+| postgresql/ref/pg_checksums.xml              |                   22 |            |
+| postgresql/ref/pg_combinebackup.xml          |                  305 |            |
+| postgresql/ref/pg_createsubscriber.xml       |                  526 |            |
+| postgresql/ref/pg_dumpall.xml                |                   31 |            |
+| postgresql/ref/pg_dump.xml                   |                  169 |            |
+| postgresql/ref/pg_receivewal.xml             |                    6 |            |
+| postgresql/ref/pg_resetwal.xml               |                   58 |            |
+| postgresql/ref/pg_restore.xml                |                  105 |            |
+| postgresql/ref/pg_rewind.xml                 |                   22 |            |
+| postgresql/ref/pgupgrade.xml                 |                  275 |            |
+| postgresql/ref/pg_verifybackup.xml           |                    4 |            |
+| postgresql/ref/pg_walsummary.xml             |                  133 |            |
+| postgresql/ref/psql-ref.xml                  |                    6 |            |
+| postgresql/ref/refresh_materialized_view.xml |                   12 |            |
+| postgresql/ref/reindex.xml                   |                   20 |            |
+| postgresql/ref/select.xml                    |                   20 |            |
+| postgresql/ref/set_role.xml                  |                    8 |            |
+| postgresql/ref/update.xml                    |                   38 |            |
+| postgresql/ref/vacuumdb.xml                  |                   39 |            |
+| postgresql/ref/vacuum.xml                    |                   19 |            |
+| postgresql/regress.xml                       |                   51 |            |
+| postgresql/rules.xml                         |                   17 |            |
+| postgresql/sepgsql.xml                       |                    5 |            |
+| postgresql/spi.xml                           |                   19 |            |
+| postgresql/storage.xml                       |                   11 |            |
+| postgresql/syntax.xml                        |                   34 |            |
+| postgresql/system-views.xml                  |                  206 |            |
+| postgresql/targets-meson.xml                 |                  276 |            |
+| postgresql/trigger.xml                       |                   29 |            |
+| postgresql/unaccent.xml                      |                   16 |            |
+| postgresql/user-manag.xml                    |                   14 |            |
+| postgresql/wait_event_types.xml              |                 1192 |            |
+| postgresql/wal-for-extensions.xml            |                   33 |            |
+| postgresql/wal.xml                           |                   38 |            |
+| postgresql/xfunc.xml                         |                  271 |            |
+| postgresql/xindex.xml                        |                    5 |            |
+| postgresql/xoper.xml                         |                   34 |            |
+
+## Tableau des fichiers déjà traités
+
+| Fichier                                      | Nb lignes à traduire | Traducteur |
+|:---------------------------------------------|---------------------:|:-----------|
