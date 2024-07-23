@@ -6,10 +6,12 @@ Certains fichiers de la documentation sont créés par des programmes. Voici com
 
 ```
 cd doc/src/sgml
+make errcodes-table.sgml
 make features-supported.sgml
 make features-unsupported.sgml
-make errcodes-table.sgml
 make keywords-table.sgml
+make targets-meson.sgml
+make wait_event_types.sgml
 ```
 
 # Étape 2, le merge
