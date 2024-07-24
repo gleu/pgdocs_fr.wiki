@@ -42,7 +42,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/features-unsupported.xml          |                    0 |            |
 | postgresql/features.xml                      |                    9 |            |
 | postgresql/file-fdw.xml                      |                   16 |            |
-| postgresql/func.xml                          |                 2064 |            |
+| postgresql/func.xml                          |                 2064 |  julsbreakdown          |
 | postgresql/glossary.xml                      |                   61 |            |
 | postgresql/high-availability.xml             |                   36 |            |
 | postgresql/indexam.xml                       |                   33 |            |
