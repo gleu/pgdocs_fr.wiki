@@ -20,74 +20,46 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                                      | Nb lignes à traduire | Traducteur    |
 |:---------------------------------------------|---------------------:|:--------------|
-| postgresql/archive-modules.xml               |                   23 |               |
 | postgresql/backup.xml                        |                   92 |               |
 | postgresql/catalogs.xml                      |                  106 |               |
 | postgresql/charset.xml                       |                  144 |               |
 | postgresql/config.xml                        |                  470 |               |
-| postgresql/dblink.xml                        |                   35 |               |
 | postgresql/ddl.xml                           |                  254 |               |
-| postgresql/dml.xml                           |                   22 |               |
-| postgresql/errcodes-table.xml                |                   47 |               |
 | postgresql/event-trigger.xml                 |                  106 |               |
 | postgresql/features-supported.xml            |                  132 |               |
 | postgresql/glossary.xml                      |                   61 |               |
-| postgresql/high-availability.xml             |                   36 |               |
-| postgresql/indexam.xml                       |                   33 |               |
 | postgresql/installation.xml                  |                  421 |               |
 | postgresql/keywords-table.xml                |                 2198 |               |
 | postgresql/libpq.xml                         |                  946 |               |
 | postgresql/logicaldecoding.xml               |                   75 |               |
 | postgresql/logical-replication.xml           |                  143 |               |
-| postgresql/Makefile                          |                   23 |               |
 | postgresql/monitoring.xml                    |                  531 |               |
 | postgresql/perform.xml                       |                  267 |               |
-| postgresql/pgbuffercache.xml                 |                   31 |               |
 | postgresql/pgstatstatements.xml              |                  101 |               |
-| postgresql/plpgsql.xml                       |                   34 |               |
-| postgresql/postgres-fdw.xml                  |                   39 |               |
-| postgresql/postgres.xml                      |                   36 |               |
 | postgresql/protocol.xml                      |                  137 |               |
 | postgresql/ref/alter_operator.xml            |                   74 |               |
 | postgresql/ref/alter_subscription.xml        |                   52 |               |
 | postgresql/ref/alter_table.xml               |                  194 |               |
-| postgresql/ref/cluster.xml                   |                   24 |               |
 | postgresql/ref/copy.xml                      |                   77 |               |
-| postgresql/ref/create_database.xml           |                   28 |               |
 | postgresql/ref/create_operator.xml           |                   62 |               |
 | postgresql/ref/create_subscription.xml       |                   50 |               |
-| postgresql/ref/create_view.xml               |                   28 |               |
-| postgresql/ref/delete.xml                    |                   20 |               |
 | postgresql/ref/explain.xml                   |                   55 |               |
 | postgresql/ref/initdb.xml                    |                   96 |               |
 | postgresql/ref/merge.xml                     |                  160 |               |
-| postgresql/ref/pg_amcheck.xml                |                   29 |               |
 | postgresql/ref/pg_basebackup.xml             |                   71 |               |
 | postgresql/ref/pgbench.xml                   |                   53 |               |
-| postgresql/ref/pg_checksums.xml              |                   22 |               |
 | postgresql/ref/pg_combinebackup.xml          |                  305 |               |
 | postgresql/ref/pg_createsubscriber.xml       |                  526 |               |
-| postgresql/ref/pg_dumpall.xml                |                   31 |               |
 | postgresql/ref/pg_dump.xml                   |                  169 |               |
 | postgresql/ref/pg_resetwal.xml               |                   58 |               |
 | postgresql/ref/pg_restore.xml                |                  105 |               |
-| postgresql/ref/pg_rewind.xml                 |                   22 |               |
 | postgresql/ref/pgupgrade.xml                 |                  275 |               |
 | postgresql/ref/pg_walsummary.xml             |                  133 |               |
-| postgresql/ref/reindex.xml                   |                   20 |               |
-| postgresql/ref/select.xml                    |                   20 |               |
-| postgresql/ref/update.xml                    |                   38 |               |
-| postgresql/ref/vacuumdb.xml                  |                   39 |               |
 | postgresql/regress.xml                       |                   51 |               |
-| postgresql/syntax.xml                        |                   34 |               |
 | postgresql/system-views.xml                  |                  206 |               |
 | postgresql/targets-meson.xml                 |                  276 |               |
-| postgresql/trigger.xml                       |                   29 |               |
 | postgresql/wait_event_types.xml              |                 1192 |               |
-| postgresql/wal-for-extensions.xml            |                   33 |               |
-| postgresql/wal.xml                           |                   38 |               |
 | postgresql/xfunc.xml                         |                  271 |               |
-| postgresql/xoper.xml                         |                   34 |               |
 
 ## Tableau des fichiers déjà traités
 
@@ -141,3 +113,31 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/unaccent.xml                      |                   16 | gleu          |
 | postgresql/user-manag.xml                    |                   14 | gleu          |
 | postgresql/xindex.xml                        |                    5 | gleu          |
+| postgresql/archive-modules.xml               |                   23 | gleu          |
+| postgresql/dblink.xml                        |                   35 | gleu          |
+| postgresql/dml.xml                           |                   22 | gleu          |
+| postgresql/errcodes-table.xml                |                   47 | gleu          |
+| postgresql/high-availability.xml             |                   36 | gleu          |
+| postgresql/indexam.xml                       |                   33 | gleu          |
+| postgresql/Makefile                          |                   23 | gleu          |
+| postgresql/pgbuffercache.xml                 |                   31 | gleu          |
+| postgresql/plpgsql.xml                       |                   34 | gleu          |
+| postgresql/postgres-fdw.xml                  |                   39 | gleu          |
+| postgresql/postgres.xml                      |                   36 | gleu          |
+| postgresql/ref/cluster.xml                   |                   24 | gleu          |
+| postgresql/ref/create_database.xml           |                   28 | gleu          |
+| postgresql/ref/create_view.xml               |                   28 | gleu          |
+| postgresql/ref/delete.xml                    |                   20 | gleu          |
+| postgresql/ref/pg_amcheck.xml                |                   29 | gleu          |
+| postgresql/ref/pg_checksums.xml              |                   22 | gleu          |
+| postgresql/ref/pg_dumpall.xml                |                   31 | gleu          |
+| postgresql/ref/pg_rewind.xml                 |                   22 | gleu          |
+| postgresql/ref/reindex.xml                   |                   20 | gleu          |
+| postgresql/ref/select.xml                    |                   20 | gleu          |
+| postgresql/ref/update.xml                    |                   38 | gleu          |
+| postgresql/ref/vacuumdb.xml                  |                   39 | gleu          |
+| postgresql/syntax.xml                        |                   34 | gleu          |
+| postgresql/trigger.xml                       |                   29 | gleu          |
+| postgresql/wal-for-extensions.xml            |                   33 | gleu          |
+| postgresql/wal.xml                           |                   38 | gleu          |
+| postgresql/xoper.xml                         |                   34 | gleu          |
