@@ -20,31 +20,18 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                                      | Nb lignes à traduire | Traducteur    |
 |:---------------------------------------------|---------------------:|:--------------|
-| postgresql/catalogs.xml                      |                  106 |               |
-| postgresql/charset.xml                       |                  144 |               |
 | postgresql/config.xml                        |                  470 |               |
 | postgresql/ddl.xml                           |                  254 |               |
-| postgresql/event-trigger.xml                 |                  106 |               |
-| postgresql/features-supported.xml            |                  132 |               |
 | postgresql/installation.xml                  |                  421 |               |
-| postgresql/keywords-table.xml                |                 2198 |               |
 | postgresql/libpq.xml                         |                  946 |               |
-| postgresql/logical-replication.xml           |                  143 |               |
 | postgresql/monitoring.xml                    |                  531 |               |
 | postgresql/perform.xml                       |                  267 |               |
-| postgresql/pgstatstatements.xml              |                  101 |               |
-| postgresql/protocol.xml                      |                  137 |               |
-| postgresql/ref/alter_table.xml               |                  194 |               |
-| postgresql/ref/merge.xml                     |                  160 |               |
-| postgresql/ref/pg_combinebackup.xml          |                  305 |               |
-| postgresql/ref/pg_createsubscriber.xml       |                  526 |               |
-| postgresql/ref/pg_dump.xml                   |                  169 |               |
-| postgresql/ref/pg_restore.xml                |                  105 |               |
+| postgresql/ref/pg_combinebackup.xml          |              (N) 305 |               |
+| postgresql/ref/pg_createsubscriber.xml       |              (N) 526 |               |
 | postgresql/ref/pgupgrade.xml                 |                  275 |               |
-| postgresql/ref/pg_walsummary.xml             |                  133 |               |
 | postgresql/system-views.xml                  |                  206 |               |
-| postgresql/targets-meson.xml                 |                  276 |               |
-| postgresql/wait_event_types.xml              |                 1192 |               |
+| postgresql/targets-meson.xml                 |              (N) 276 |               |
+| postgresql/wait_event_types.xml              |             (N) 1192 |               |
 | postgresql/xfunc.xml                         |                  271 |               |
 
 ## Tableau des fichiers déjà traités
@@ -141,3 +128,16 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/pgbench.xml                   |                   53 | gleu          |
 | postgresql/ref/pg_resetwal.xml               |                   58 | gleu          |
 | postgresql/regress.xml                       |                   51 | gleu          |
+| postgresql/catalogs.xml                      |                  106 | gleu          |
+| postgresql/charset.xml                       |                  144 | gleu          |
+| postgresql/event-trigger.xml                 |                  106 | gleu          |
+| postgresql/features-supported.xml            |                  132 | gleu          |
+| postgresql/logical-replication.xml           |                  143 | gleu          |
+| postgresql/pgstatstatements.xml              |                  101 | gleu          |
+| postgresql/protocol.xml                      |                  137 | gleu          |
+| postgresql/ref/alter_table.xml               |                  194 | gleu          |
+| postgresql/ref/merge.xml                     |                  160 | gleu          |
+| postgresql/ref/pg_dump.xml                   |                  169 | gleu          |
+| postgresql/ref/pg_restore.xml                |                  105 | gleu          |
+| postgresql/ref/pg_walsummary.xml             |                  133 | gleu          |
+| postgresql/keywords-table.xml                |                 2198 | gleu          |
