@@ -24,12 +24,9 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ddl.xml                           |                  254 |               |
 | postgresql/installation.xml                  |                  421 |               |
 | postgresql/libpq.xml                         |                  946 |               |
-| postgresql/monitoring.xml                    |                  531 | gleu          |
-| postgresql/perform.xml                       |                  267 | gleu          |
 | postgresql/ref/pg_combinebackup.xml          |              (N) 305 |               |
 | postgresql/ref/pg_createsubscriber.xml       |              (N) 526 |               |
 | postgresql/ref/pgupgrade.xml                 |                  275 |               |
-| postgresql/system-views.xml                  |                  206 | gleu          |
 | postgresql/targets-meson.xml                 |              (N) 276 |               |
 | postgresql/wait_event_types.xml              |             (N) 1192 |               |
 | postgresql/xfunc.xml                         |                  271 |               |
@@ -141,3 +138,6 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/pg_restore.xml                |                  105 | gleu          |
 | postgresql/ref/pg_walsummary.xml             |                  133 | gleu          |
 | postgresql/keywords-table.xml                |                 2198 | gleu          |
+| postgresql/monitoring.xml                    |                  531 | gleu          |
+| postgresql/perform.xml                       |                  267 | gleu          |
+| postgresql/system-views.xml                  |                  206 | gleu          |
