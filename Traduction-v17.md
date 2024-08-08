@@ -24,7 +24,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ddl.xml                           |                  254 |               |
 | postgresql/installation.xml                  |                  421 |               |
 | postgresql/libpq.xml                         |                  946 |               |
-| postgresql/ref/pg_combinebackup.xml          |              (N) 305 |               |
+| postgresql/ref/pg_combinebackup.xml          |              (N) 305 | stefan        |
 | postgresql/ref/pg_createsubscriber.xml       |              (N) 526 |               |
 | postgresql/ref/pgupgrade.xml                 |                  275 |               |
 | postgresql/targets-meson.xml                 |              (N) 276 |               |
