@@ -21,7 +21,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | Fichier                                      | Nb lignes à traduire | Traducteur    |
 |:---------------------------------------------|---------------------:|:--------------|
 | postgresql/config.xml                        |                  470 |               |
-| postgresql/ddl.xml                           |                  254 |               |
+| postgresql/ddl.xml                           |                  254 | gleu          |
 | postgresql/installation.xml                  |                  421 |               |
 | postgresql/libpq.xml                         |                  946 | gleu          |
 | postgresql/ref/pg_createsubscriber.xml       |              (N) 526 |               |
