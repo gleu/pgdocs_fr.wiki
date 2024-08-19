@@ -24,7 +24,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/installation.xml                  |                  421 |               |
 | postgresql/ref/pg_createsubscriber.xml       |              (N) 526 |               |
 | postgresql/targets-meson.xml                 |              (N) 276 |               |
-| postgresql/wait_event_types.xml              |             (N) 1192 |               |
+| postgresql/wait_event_types.xml              |             (N) 1192 | krysztophe    |
 | postgresql/xfunc.xml                         |                  271 |               |
 
 ## Tableau des fichiers déjà traités
