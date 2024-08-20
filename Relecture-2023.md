@@ -395,7 +395,6 @@ _Mon adresse mail : guillaume@lelarge.info._
 | typeconv.xml                          |                50905 |            |
 | unaccent.xml                          |                 7188 |            |
 | user-manag.xml                        |                32999 |            |
-| uuid-ossp.xml                         |                 9173 |            |
 | vacuumlo.xml                          |                 7878 |            |
 | version.xml                           |                   56 |            |
 | wal.xml                               |                55564 |            |
@@ -419,3 +418,4 @@ _Mon adresse mail : guillaume@lelarge.info._
 | intro.xml                             |                 5011 | krysztophe |
 | oldsnapshot.xml                       |                  949 | krysztophe |
 | postgres.xml                          |                 9283 | krysztophe |
+| uuid-ossp.xml                         |                 9173 | krysztophe |
