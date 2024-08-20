@@ -20,12 +20,11 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                                      | Nb lignes à traduire | Traducteur    |
 |:---------------------------------------------|---------------------:|:--------------|
-| postgresql/config.xml                        |                  470 | gleu          |
 | postgresql/installation.xml                  |                  421 | gleu          |
 | postgresql/ref/pg_createsubscriber.xml       |              (N) 526 |               |
 | postgresql/targets-meson.xml                 |              (N) 276 |               |
 | postgresql/wait_event_types.xml              |             (N) 1192 | krysztophe    |
-| postgresql/xfunc.xml                         |                  271 |               |
+| postgresql/xfunc.xml                         |                  271 | gleu          |
 
 ## Tableau des fichiers déjà traités
 
@@ -141,3 +140,4 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/pgupgrade.xml                 |                  275 | stefan        |
 | postgresql/ddl.xml                           |                  254 | gleu          |
 | postgresql/libpq.xml                         |                  946 | gleu          |
+| postgresql/config.xml                        |                  470 | gleu          |
