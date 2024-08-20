@@ -1,6 +1,6 @@
 # Traduction du manuel de PostgreSQL 17
 
-La traduction actuelle est sur BETA2 Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_17_BETA2.
+La traduction actuelle est sur BETA3. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_17_BETA3.
 
 ## Comment aider
 
@@ -17,6 +17,8 @@ _Mon adresse mail : guillaume@lelarge.info._
 Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fichier patch contenant le diff entre l'ancienne et la nouvelle version. Ne pas hésiter à me le demander par mail.
 
 Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdocs_fr/commit/afbc1ad00c5cbbf339927bcdae328ff99d36e23b.
+
+Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdocs_fr/commit/d5ef25e647f4a4859b382725b75a30b5a0f9bd41.
 
 | Fichier                                      | Nb lignes à traduire | Traducteur    |
 |:---------------------------------------------|---------------------:|:--------------|
