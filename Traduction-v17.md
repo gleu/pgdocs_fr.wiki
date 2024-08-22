@@ -22,7 +22,7 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                                      | Nb lignes à traduire | Traducteur    |
 |:---------------------------------------------|---------------------:|:--------------|
-| postgresql/ref/pg_createsubscriber.xml       |              (N) 526 |               |
+| postgresql/ref/pg_createsubscriber.xml       |              (N) 526 | gleu          |
 | postgresql/targets-meson.xml                 |              (N) 276 | gleu          |
 | postgresql/wait_event_types.xml              |             (N) 1192 | krysztophe    |
 
