@@ -22,7 +22,6 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                                      | Nb lignes à traduire | Traducteur    |
 |:---------------------------------------------|---------------------:|:--------------|
-| postgresql/wait_event_types.xml              |             (N) 1192 | krysztophe    |
 
 ## Tableau des fichiers déjà traités
 
@@ -143,3 +142,4 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/xfunc.xml                         |                  271 | gleu          |
 | postgresql/ref/pg_createsubscriber.xml       |              (N) 526 | gleu          |
 | postgresql/targets-meson.xml                 |              (N) 276 | gleu          |
+| postgresql/wait_event_types.xml              |             (N) 1192 | krysztophe    |
