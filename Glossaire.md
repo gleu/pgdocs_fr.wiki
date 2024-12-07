@@ -1,5 +1,7 @@
 # Glossaire des correspondances entre termes anglais et français
 
+https://learn.microsoft.com/en-us/globalization/reference/microsoft-terminology est un site de traduction de termes intéressant.
+
 * **Array** : tableau
 
 * **background worker** : ne pas traduire
