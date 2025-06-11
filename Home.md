@@ -10,6 +10,7 @@
 
 ## Travaux en cours
 
+* [[Traduction v18]]
 * [[Relecture 2023]]
 
 ## Travaux terminés
