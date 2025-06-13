@@ -37,7 +37,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/datatype.xml                     | 22                   |            |
 | postgresql/datetime.xml                     | 39                   |            |
 | postgresql/dblink.xml                       | 19                   |            |
-| postgresql/ddl.xml                          | 159                  |            |
+| postgresql/ddl.xml                          | 159                  | krysztof           |
 | postgresql/dml.xml                          | 36                   |            |
 | postgresql/errcodes-table.xml               | 57                   |            |
 | postgresql/event-trigger.xml                | 82                   |            |
