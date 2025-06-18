@@ -20,27 +20,27 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                                     | Nb lignes à traduire | Traducteur |
 |:--------------------------------------------|---------------------:|:-----------|
-| postgresql/acronyms.xml                     | 44                   |            |
+| postgresql/acronyms.xml                     | 44                   | Matt Cornillon |
 | postgresql/amcheck.xml                      | 21                   |            |
-| postgresql/auto-explain.xml                 | 8                    |            |
+| postgresql/auto-explain.xml                 | 8                    | Matt Cornillon |
 | postgresql/backup-manifest.xml              | 3                    |            |
 | postgresql/biblio.xml                       | 41                   |            |
 | postgresql/bloom.xml                        | 24                   |            |
 | postgresql/btree-gist.xml                   | 7                    |            |
-| postgresql/btree.xml                        | 31                   |            |
+| postgresql/btree.xml                        | 31                   | Matt Cornillon |
 | postgresql/catalogs.xml                     | 89                   |            |
 | postgresql/charset.xml                      | 38                   |            |
 | postgresql/client-auth.xml                  | 291                  |            |
 | postgresql/config.xml                       | 1582                 |            |
 | postgresql/contrib-spi.xml                  | 19                   |            |
-| postgresql/contrib.xml                      | 2                    |            |
-| postgresql/datatype.xml                     | 22                   |            |
+| postgresql/contrib.xml                      | 2                    | Matt Cornillon |
+| postgresql/datatype.xml                     | 22                   | Matt Cornillon |
 | postgresql/datetime.xml                     | 39                   |            |
 | postgresql/dblink.xml                       | 19                   |            |
 | postgresql/ddl.xml                          | 159                  | krysztof           |
-| postgresql/dml.xml                          | 36                   |            |
+| postgresql/dml.xml                          | 36                   | Matt Cornillon |
 | postgresql/errcodes-table.xml               | 57                   |            |
-| postgresql/event-trigger.xml                | 82                   |            |
+| postgresql/event-trigger.xml                | 82                   | Matt Cornillon |
 | postgresql/extend.xml                       | 45                   |            |
 | postgresql/features-supported.xml           | 6                    |            |
 | postgresql/features-unsupported.xml         | 0                    |            |
@@ -86,16 +86,16 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/protocol.xml                     | 288                  |            |
 | postgresql/query.xml                        | 1                    |            |
 | postgresql/ref/alter_database.xml           | 2                    |            |
-| postgresql/ref/alter_default_privileges.xml | 18                   |            |
+| postgresql/ref/alter_default_privileges.xml | 18                   | Matt Cornillon |
 | postgresql/ref/alter_foreign_table.xml      | 3                    |            |
 | postgresql/ref/alter_opfamily.xml           | 0                    |            |
 | postgresql/ref/alter_publication.xml        | 15                   |            |
 | postgresql/ref/alter_sequence.xml           | 32                   |            |
 | postgresql/ref/alter_subscription.xml       | 30                   |            |
 | postgresql/ref/alter_tablespace.xml         | 1                    |            |
-| postgresql/ref/alter_table.xml              | 113                  |            |
+| postgresql/ref/alter_table.xml              | 113                  | Matt Cornillon |
 | postgresql/ref/analyze.xml                  | 24                   |            |
-| postgresql/ref/checkpoint.xml               | 2                    |            |
+| postgresql/ref/checkpoint.xml               | 2                    | Matt Cornillon |
 | postgresql/ref/cluster.xml                  | 2                    |            |
 | postgresql/ref/copy.xml                     | 73                   |            |
 | postgresql/ref/create_collation.xml         | 2                    |            |
