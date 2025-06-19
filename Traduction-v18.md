@@ -19,13 +19,13 @@ Cette année, pas de lien vers github pour chaque fichier. Je peux fournir un fi
 Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdocs_fr/commit/92ee614.
 
 | Fichier                                     | Nb lignes à traduire | Traducteur     |
-|:--------------------------------------------|---------------------:|:---------------|
+|---------------------------------------------|----------------------|----------------|
 | postgresql/acronyms.xml                     | 44                   | Matt Cornillon |
-| postgresql/amcheck.xml                      | 21                   |                |
+| postgresql/amcheck.xml                      | 21                   | gleu           |
 | postgresql/auto-explain.xml                 | 8                    | Matt Cornillon |
 | postgresql/backup-manifest.xml              | 3                    | gleu           |
 | postgresql/biblio.xml                       | 41                   |                |
-| postgresql/bloom.xml                        | 24                   |                |
+| postgresql/bloom.xml                        | 24                   | gleu           |
 | postgresql/btree-gist.xml                   | 7                    | gleu           |
 | postgresql/btree.xml                        | 31                   | Matt Cornillon |
 | postgresql/catalogs.xml                     | 89                   |                |
@@ -63,7 +63,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/lobj.xml                         | 4                    | gleu           |
 | postgresql/logical-replication.xml          | 1294                 |                |
 | postgresql/ltree.xml                        | 0                    | gleu           |
-| postgresql/maintenance.xml                  | 29                   |                |
+| postgresql/maintenance.xml                  | 29                   | gleu           |
 | postgresql/manage-ag.xml                    | 4                    | gleu           |
 | postgresql/monitoring.xml                   | 389                  |                |
 | postgresql/mvcc.xml                         | 4                    | gleu           |
@@ -76,7 +76,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/pglogicalinspect.xml             | 144                  |                |
 | postgresql/pgoverexplain.xml                | 187                  |                |
 | postgresql/pgstatstatements.xml             | 55                   |                |
-| postgresql/planstats.xml                    | 20                   |                |
+| postgresql/planstats.xml                    | 20                   | gleu           |
 | postgresql/plpgsql.xml                      | 55                   |                |
 | postgresql/pltcl.xml                        | 12                   | gleu           |
 | postgresql/postgres-fdw.xml                 | 190                  |                |
@@ -93,7 +93,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/alter_subscription.xml       | 30                   |                |
 | postgresql/ref/alter_tablespace.xml         | 1                    | gleu           |
 | postgresql/ref/alter_table.xml              | 113                  | Matt Cornillon |
-| postgresql/ref/analyze.xml                  | 24                   |                |
+| postgresql/ref/analyze.xml                  | 24                   | gleu           |
 | postgresql/ref/checkpoint.xml               | 2                    | Matt Cornillon |
 | postgresql/ref/cluster.xml                  | 2                    | gleu           |
 | postgresql/ref/copy.xml                     | 73                   |                |
@@ -105,8 +105,8 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/create_opclass.xml           | 0                    | gleu           |
 | postgresql/ref/create_publication.xml       | 51                   |                |
 | postgresql/ref/create_role.xml              | 8                    | gleu           |
-| postgresql/ref/create_sequence.xml          | 25                   |                |
-| postgresql/ref/create_subscription.xml      | 21                   |                |
+| postgresql/ref/create_sequence.xml          | 25                   | gleu           |
+| postgresql/ref/create_subscription.xml      | 21                   | gleu           |
 | postgresql/ref/create_tablespace.xml        | 2                    | gleu           |
 | postgresql/ref/create_table.xml             | 197                  |                |
 | postgresql/ref/delete.xml                   | 39                   |                |
@@ -134,7 +134,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/update.xml                   | 34                   |                |
 | postgresql/ref/vacuumdb.xml                 | 16                   | gleu           |
 | postgresql/ref/vacuum.xml                   | 14                   | gleu           |
-| postgresql/regress.xml                      | 21                   |                |
+| postgresql/regress.xml                      | 21                   | gleu           |
 | postgresql/release-18.xml                   | 3543                 |                |
 | postgresql/release.xml                      | 1                    | gleu           |
 | postgresql/rules.xml                        | 38                   |                |
@@ -152,7 +152,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/wait_event_types.xml             | 322                  |                |
 | postgresql/wal.xml                          | 16                   | gleu           |
 | postgresql/xfunc.xml                        | 341                  |                |
-| postgresql/xindex.xml                       | 20                   |                |
+| postgresql/xindex.xml                       | 20                   | gleu           |
 
 ## Tableau des fichiers déjà traités
 
