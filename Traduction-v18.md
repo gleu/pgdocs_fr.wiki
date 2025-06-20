@@ -29,13 +29,13 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/btree-gist.xml                   | 7                    | gleu           |
 | postgresql/btree.xml                        | 31                   | Matt Cornillon |
 | postgresql/catalogs.xml                     | 89                   |                |
-| postgresql/charset.xml                      | 38                   |                |
+| postgresql/charset.xml                      | 38                   | gleu           |
 | postgresql/client-auth.xml                  | 291                  |                |
 | postgresql/config.xml                       | 1582                 |                |
 | postgresql/contrib-spi.xml                  | 19                   | gleu           |
 | postgresql/contrib.xml                      | 2                    | Matt Cornillon |
 | postgresql/datatype.xml                     | 22                   | Matt Cornillon |
-| postgresql/datetime.xml                     | 39                   |                |
+| postgresql/datetime.xml                     | 39                   | gleu           |
 | postgresql/dblink.xml                       | 19                   | gleu           |
 | postgresql/ddl.xml                          | 159                  | krysztof       |
 | postgresql/dml.xml                          | 36                   | Matt Cornillon |
@@ -44,7 +44,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/extend.xml                       | 45                   |                |
 | postgresql/features-supported.xml           | 6                    | gleu           |
 | postgresql/features-unsupported.xml         | 0                    | gleu           |
-| postgresql/file-fdw.xml                     | 35                   |                |
+| postgresql/file-fdw.xml                     | 35                   | gleu           |
 | postgresql/filelist.xml                     | 4                    | gleu           |
 | postgresql/func.xml                         | 1043                 |                |
 | postgresql/gist.xml                         | 80                   |                |
@@ -69,7 +69,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/mvcc.xml                         | 4                    | gleu           |
 | postgresql/oauth-validators.xml             | 417                  |                |
 | postgresql/pageinspect.xml                  | 1                    | gleu           |
-| postgresql/passwordcheck.xml                | 37                   |                |
+| postgresql/passwordcheck.xml                | 37                   | gleu           |
 | postgresql/perform.xml                      | 183                  |                |
 | postgresql/pgbuffercache.xml                | 154                  |                |
 | postgresql/pgcrypto.xml                     | 109                  |                |
@@ -89,8 +89,8 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/alter_foreign_table.xml      | 3                    | gleu           |
 | postgresql/ref/alter_opfamily.xml           | 0                    | gleu           |
 | postgresql/ref/alter_publication.xml        | 15                   | gleu           |
-| postgresql/ref/alter_sequence.xml           | 32                   |                |
-| postgresql/ref/alter_subscription.xml       | 30                   |                |
+| postgresql/ref/alter_sequence.xml           | 32                   | gleu           |
+| postgresql/ref/alter_subscription.xml       | 30                   | gleu           |
 | postgresql/ref/alter_tablespace.xml         | 1                    | gleu           |
 | postgresql/ref/alter_table.xml              | 113                  | Matt Cornillon |
 | postgresql/ref/analyze.xml                  | 24                   | gleu           |
@@ -109,19 +109,19 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/create_subscription.xml      | 21                   | gleu           |
 | postgresql/ref/create_tablespace.xml        | 2                    | gleu           |
 | postgresql/ref/create_table.xml             | 197                  |                |
-| postgresql/ref/delete.xml                   | 39                   |                |
+| postgresql/ref/delete.xml                   | 39                   | gleu           |
 | postgresql/ref/drop_owned.xml               | 1                    | gleu           |
 | postgresql/ref/explain.xml                  | 10                   | gleu           |
 | postgresql/ref/initdb.xml                   | 47                   |                |
 | postgresql/ref/insert.xml                   | 53                   |                |
-| postgresql/ref/merge.xml                    | 33                   |                |
+| postgresql/ref/merge.xml                    | 33                   | gleu           |
 | postgresql/ref/pg_basebackup.xml            | 1                    | gleu           |
 | postgresql/ref/pgbench.xml                  | 4                    | gleu           |
-| postgresql/ref/pg_combinebackup.xml         | 31                   |                |
+| postgresql/ref/pg_combinebackup.xml         | 31                   | gleu           |
 | postgresql/ref/pg_createsubscriber.xml      | 88                   |                |
 | postgresql/ref/pg_dumpall.xml               | 205                  |                |
 | postgresql/ref/pg_dump.xml                  | 121                  |                |
-| postgresql/ref/pg_recvlogical.xml           | 36                   |                |
+| postgresql/ref/pg_recvlogical.xml           | 36                   | gleu           |
 | postgresql/ref/pg_resetwal.xml              | 19                   | gleu           |
 | postgresql/ref/pg_restore.xml               | 147                  |                |
 | postgresql/ref/pg_rewind.xml                | 3                    | gleu           |
@@ -131,20 +131,20 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/psql-ref.xml                 | 494                  |                |
 | postgresql/ref/reindex.xml                  | 5                    | gleu           |
 | postgresql/ref/set.xml                      | 1                    | gleu           |
-| postgresql/ref/update.xml                   | 34                   |                |
+| postgresql/ref/update.xml                   | 34                   | gleu           |
 | postgresql/ref/vacuumdb.xml                 | 16                   | gleu           |
 | postgresql/ref/vacuum.xml                   | 14                   | gleu           |
 | postgresql/regress.xml                      | 21                   | gleu           |
 | postgresql/release-18.xml                   | 3543                 |                |
 | postgresql/release.xml                      | 1                    | gleu           |
-| postgresql/rules.xml                        | 38                   |                |
+| postgresql/rules.xml                        | 38                   | gleu           |
 | postgresql/runtime.xml                      | 44                   |                |
 | postgresql/sepgsql.xml                      | 15                   | gleu           |
 | postgresql/spi.xml                          | 9                    | gleu           |
 | postgresql/start.xml                        | 3                    | gleu           |
 | postgresql/system-views.xml                 | 456                  |                |
 | postgresql/tableam.xml                      | 47                   |                |
-| postgresql/targets-meson.xml                | 31                   |                |
+| postgresql/targets-meson.xml                | 31                   | gleu           |
 | postgresql/textsearch.xml                   | 1                    | gleu           |
 | postgresql/trigger.xml                      | 11                   | gleu           |
 | postgresql/user-manag.xml                   | 192                  |                |
