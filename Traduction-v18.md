@@ -33,7 +33,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/dml.xml                          | 36                   | Matt Cornillon |
 | postgresql/errcodes-table.xml               | 57                   |                |
 | postgresql/event-trigger.xml                | 82                   | Matt Cornillon |
-| postgresql/extend.xml                       | 45                   |                |
+| postgresql/extend.xml                       | 45                   | Robin Portigliatti               |
 | postgresql/func.xml                         | 1043                 |                |
 | postgresql/gist.xml                         | 80                   |                |
 | postgresql/glossary.xml                     | 49                   |                |
@@ -68,7 +68,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/pg_dumpall.xml               | 205                  | pgstef         |
 | postgresql/ref/pg_dump.xml                  | 121                  | pgstef         |
 | postgresql/ref/pg_restore.xml               | 147                  | pgstef         |
-| postgresql/ref/pgupgrade.xml                | 163                  | robinportigliatti               |
+| postgresql/ref/pgupgrade.xml                | 163                  | Robin Portigliatti               |
 | postgresql/ref/pg_verifybackup.xml          | 45                   |                |
 | postgresql/ref/psql-ref.xml                 | 494                  |                |
 | postgresql/runtime.xml                      | 44                   |                |
