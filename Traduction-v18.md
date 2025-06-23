@@ -65,9 +65,9 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/initdb.xml                   | 47                   |                |
 | postgresql/ref/insert.xml                   | 53                   |                |
 | postgresql/ref/pg_createsubscriber.xml      | 88                   |                |
-| postgresql/ref/pg_dumpall.xml               | 205                  |                |
-| postgresql/ref/pg_dump.xml                  | 121                  |                |
-| postgresql/ref/pg_restore.xml               | 147                  |                |
+| postgresql/ref/pg_dumpall.xml               | 205                  | pgstef         |
+| postgresql/ref/pg_dump.xml                  | 121                  | pgstef         |
+| postgresql/ref/pg_restore.xml               | 147                  | pgstef         |
 | postgresql/ref/pgupgrade.xml                | 163                  |                |
 | postgresql/ref/pg_verifybackup.xml          | 45                   |                |
 | postgresql/ref/psql-ref.xml                 | 494                  |                |
