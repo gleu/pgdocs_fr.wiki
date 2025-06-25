@@ -67,7 +67,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/pg_dumpall.xml               | 205                  | pgstef         |
 | postgresql/ref/pg_dump.xml                  | 121                  | pgstef         |
 | postgresql/ref/pg_restore.xml               | 147                  | pgstef         |
-| postgresql/ref/pg_verifybackup.xml          | 45                   |                |
+| postgresql/ref/pg_verifybackup.xml          | 45                   | Cédric Martin               |
 | postgresql/ref/psql-ref.xml                 | 494                  |                |
 | postgresql/runtime.xml                      | 44                   |                |
 | postgresql/system-views.xml                 | 456                  |                |
