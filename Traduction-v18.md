@@ -65,9 +65,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/insert.xml                   | 53                   |                |
 | postgresql/ref/pg_createsubscriber.xml      | 88                   |                |
 | postgresql/ref/pg_dumpall.xml               | 205                  | pgstef         |
-| postgresql/ref/pg_dump.xml                  | 121                  | pgstef         |
 | postgresql/ref/pg_restore.xml               | 147                  | pgstef         |
-| postgresql/ref/pg_verifybackup.xml          | 45                   | Cédric Martin               |
 | postgresql/ref/psql-ref.xml                 | 494                  |                |
 | postgresql/runtime.xml                      | 44                   |                |
 | postgresql/system-views.xml                 | 456                  |                |
@@ -157,3 +155,5 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/xindex.xml                       | 20                   | gleu           |
 | postgresql/ref/pgupgrade.xml                | 163                  | Robin Portigliatti               |
 | postgresql/extend.xml                       | 45                   | Robin Portigliatti               |
+| postgresql/ref/pg_dump.xml                  | 121                  | pgstef         |
+| postgresql/ref/pg_verifybackup.xml          | 45                   | Cédric Martin               |
