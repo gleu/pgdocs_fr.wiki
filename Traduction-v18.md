@@ -24,20 +24,20 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/auto-explain.xml                 | 8                    | Matt Cornillon |
 | postgresql/biblio.xml                       | 41                   | gleu           |
 | postgresql/btree.xml                        | 31                   | Matt Cornillon |
-| postgresql/catalogs.xml                     | 89                   |                |
+| postgresql/catalogs.xml                     | 89                   | gleu           |
 | postgresql/client-auth.xml                  | 291                  |                |
 | postgresql/config.xml                       | 1582                 |                |
 | postgresql/contrib.xml                      | 2                    | Matt Cornillon |
 | postgresql/datatype.xml                     | 22                   | Matt Cornillon |
 | postgresql/ddl.xml                          | 159                  | krysztof       |
 | postgresql/dml.xml                          | 36                   | Matt Cornillon |
-| postgresql/errcodes-table.xml               | 57                   |                |
+| postgresql/errcodes-table.xml               | 57                   | gleu           |
 | postgresql/event-trigger.xml                | 82                   | Matt Cornillon |
 | postgresql/func.xml                         | 1043                 |                |
-| postgresql/gist.xml                         | 80                   |                |
+| postgresql/gist.xml                         | 80                   | gleu           |
 | postgresql/glossary.xml                     | 49                   | gleu           |
-| postgresql/indexam.xml                      | 50                   |                |
-| postgresql/indices.xml                      | 59                   |                |
+| postgresql/indexam.xml                      | 50                   | gleu           |
+| postgresql/indices.xml                      | 59                   | gleu           |
 | postgresql/installation.xml                 | 131                  |                |
 | postgresql/isn.xml                          | 46                   | gleu           |
 | postgresql/keywords-table.xml               | 2187                 |                |
@@ -50,20 +50,20 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/pgcrypto.xml                     | 109                  |                |
 | postgresql/pglogicalinspect.xml             | 144                  |                |
 | postgresql/pgoverexplain.xml                | 187                  |                |
-| postgresql/pgstatstatements.xml             | 55                   |                |
-| postgresql/plpgsql.xml                      | 55                   |                |
+| postgresql/pgstatstatements.xml             | 55                   | gleu           |
+| postgresql/plpgsql.xml                      | 55                   | gleu           |
 | postgresql/postgres-fdw.xml                 | 190                  |                |
 | postgresql/protocol.xml                     | 288                  |                |
 | postgresql/ref/alter_default_privileges.xml | 18                   | Matt Cornillon |
 | postgresql/ref/alter_table.xml              | 113                  | Matt Cornillon |
 | postgresql/ref/checkpoint.xml               | 2                    | Matt Cornillon |
-| postgresql/ref/copy.xml                     | 73                   |                |
+| postgresql/ref/copy.xml                     | 73                   | gleu           |
 | postgresql/ref/create_foreign_table.xml     | 133                  |                |
-| postgresql/ref/create_publication.xml       | 51                   |                |
+| postgresql/ref/create_publication.xml       | 51                   | gleu           |
 | postgresql/ref/create_table.xml             | 197                  |                |
 | postgresql/ref/initdb.xml                   | 47                   | gleu           |
-| postgresql/ref/insert.xml                   | 53                   |                |
-| postgresql/ref/pg_createsubscriber.xml      | 88                   |                |
+| postgresql/ref/insert.xml                   | 53                   | gleu           |
+| postgresql/ref/pg_createsubscriber.xml      | 88                   | gleu           |
 | postgresql/ref/pg_dumpall.xml               | 205                  | pgstef         |
 | postgresql/ref/pg_restore.xml               | 147                  | pgstef         |
 | postgresql/ref/psql-ref.xml                 | 494                  |                |
