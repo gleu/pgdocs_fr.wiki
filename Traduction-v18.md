@@ -40,8 +40,8 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/perform.xml                      | 183                  | gleu           |
 | postgresql/pgbuffercache.xml                | 154                  | gleu           |
 | postgresql/pgcrypto.xml                     | 109                  | gleu           |
-| postgresql/pglogicalinspect.xml             | 144                  | gleu           |
-| postgresql/pgoverexplain.xml                | 187                  | gleu           |
+| postgresql/pglogicalinspect.xml *           | 144                  |                |
+| postgresql/pgoverexplain.xml *              | 187                  |                |
 | postgresql/postgres-fdw.xml                 | 190                  | gleu           |
 | postgresql/protocol.xml                     | 288                  |                |
 | postgresql/ref/alter_default_privileges.xml | 18                   | Matt Cornillon |
