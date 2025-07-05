@@ -31,29 +31,19 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/dml.xml                          | 36                   | Matt Cornillon |
 | postgresql/event-trigger.xml                | 82                   | Matt Cornillon |
 | postgresql/func.xml                         | 1043                 |                |
-| postgresql/installation.xml                 | 131                  | gleu           |
-| postgresql/keywords-table.xml               | 2187                 | gleu           |
 | postgresql/libpq.xml                        | 689                  |                |
 | postgresql/logical-replication.xml          | 1294                 |                |
-| postgresql/monitoring.xml                   | 389                  | gleu           |
 | postgresql/oauth-validators.xml *           | 417                  |                |
-| postgresql/perform.xml                      | 183                  | gleu           |
-| postgresql/pgbuffercache.xml                | 154                  | gleu           |
-| postgresql/pgcrypto.xml                     | 109                  | gleu           |
 | postgresql/pglogicalinspect.xml *           | 144                  |                |
 | postgresql/pgoverexplain.xml *              | 187                  |                |
-| postgresql/postgres-fdw.xml                 | 190                  | gleu           |
 | postgresql/protocol.xml                     | 288                  |                |
 | postgresql/ref/alter_default_privileges.xml | 18                   | Matt Cornillon |
 | postgresql/ref/alter_table.xml              | 113                  | Matt Cornillon |
 | postgresql/ref/checkpoint.xml               | 2                    | Matt Cornillon |
-| postgresql/ref/create_foreign_table.xml     | 133                  | gleu           |
-| postgresql/ref/create_table.xml             | 197                  | gleu           |
 | postgresql/ref/pg_dumpall.xml               | 205                  | pgstef         |
 | postgresql/ref/pg_restore.xml               | 147                  | pgstef         |
 | postgresql/ref/psql-ref.xml                 | 494                  |                |
 | postgresql/system-views.xml                 | 456                  |                |
-| postgresql/user-manag.xml                   | 192                  | gleu           |
 | postgresql/wait_event_types.xml             | 322                  |                |
 | postgresql/xfunc.xml                        | 341                  |                |
 
@@ -157,3 +147,13 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/pg_createsubscriber.xml | 88                   | gleu               |
 | postgresql/runtime.xml                 | 44                   | gleu               |
 | postgresql/tableam.xml                 | 47                   | gleu               |
+| postgresql/perform.xml                 | 183                  | gleu               |
+| postgresql/installation.xml            | 131                  | gleu               |
+| postgresql/keywords-table.xml          | 2187                 | gleu               |
+| postgresql/monitoring.xml              | 389                  | gleu               |
+| postgresql/pgbuffercache.xml           | 154                  | gleu               |
+| postgresql/pgcrypto.xml                | 109                  | gleu               |
+| postgresql/postgres-fdw.xml            | 190                  | gleu               |
+| postgresql/ref/create_foreign_table.xml| 133                  | gleu               |
+| postgresql/ref/create_table.xml        | 197                  | gleu               |
+| postgresql/user-manag.xml              | 192                  | gleu               |
