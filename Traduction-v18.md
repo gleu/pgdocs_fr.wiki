@@ -45,7 +45,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/psql-ref.xml                 | 494                  |                |
 | postgresql/system-views.xml                 | 456                  | gleu           |
 | postgresql/wait_event_types.xml             | 322                  | gleu           |
-| postgresql/xfunc.xml                        | 341                  | NicolasCDT     |
 
 ## Tableau des fichiers déjà traités
 
@@ -157,3 +156,4 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/create_foreign_table.xml| 133                  | gleu               |
 | postgresql/ref/create_table.xml        | 197                  | gleu               |
 | postgresql/user-manag.xml              | 192                  | gleu               |
+| postgresql/xfunc.xml                   | 341                  | NicolasCDT         |
