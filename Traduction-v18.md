@@ -42,7 +42,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/checkpoint.xml               | 2                    | Matt Cornillon |
 | postgresql/ref/pg_dumpall.xml               | 205                  | pgstef         |
 | postgresql/ref/pg_restore.xml               | 147                  | pgstef         |
-| postgresql/ref/psql-ref.xml                 | 494                  |                |
+| postgresql/ref/psql-ref.xml                 | 494                  | gleu           |
 | postgresql/system-views.xml                 | 456                  | gleu           |
 | postgresql/wait_event_types.xml             | 322                  | gleu           |
 
