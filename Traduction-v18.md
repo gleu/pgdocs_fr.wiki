@@ -31,12 +31,12 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/dml.xml                          | 36                   | Matt Cornillon |
 | postgresql/event-trigger.xml                | 82                   | Matt Cornillon |
 | postgresql/func.xml                         | 1043                 |                |
-| postgresql/libpq.xml                        | 689                  |                |
+| postgresql/libpq.xml                        | 689                  | gleu           |
 | postgresql/logical-replication.xml          | 1294                 |                |
 | postgresql/oauth-validators.xml *           | 417                  |                |
 | postgresql/pglogicalinspect.xml *           | 144                  |                |
 | postgresql/pgoverexplain.xml *              | 187                  |                |
-| postgresql/protocol.xml                     | 288                  |                |
+| postgresql/protocol.xml                     | 288                  | gleu           |
 | postgresql/ref/alter_default_privileges.xml | 18                   | Matt Cornillon |
 | postgresql/ref/alter_table.xml              | 113                  | Matt Cornillon |
 | postgresql/ref/checkpoint.xml               | 2                    | Matt Cornillon |
