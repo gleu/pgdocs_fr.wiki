@@ -23,7 +23,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/acronyms.xml                     | 44                   | Matt Cornillon |
 | postgresql/auto-explain.xml                 | 8                    | Matt Cornillon |
 | postgresql/btree.xml                        | 31                   | Matt Cornillon |
-| postgresql/client-auth.xml                  | 291                  | NicolasCDT     |
 | postgresql/config.xml                       | 1582                 |                |
 | postgresql/contrib.xml                      | 2                    | Matt Cornillon |
 | postgresql/datatype.xml                     | 22                   | Matt Cornillon |
@@ -34,8 +33,8 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/libpq.xml                        | 689                  | gleu           |
 | postgresql/logical-replication.xml          | 1294                 |                |
 | postgresql/oauth-validators.xml *           | 417                  |                |
-| postgresql/pglogicalinspect.xml *           | 144                  |                |
-| postgresql/pgoverexplain.xml *              | 187                  |                |
+| postgresql/pglogicalinspect.xml *           | 144                  | NicolasCDT     |
+| postgresql/pgoverexplain.xml *              | 187                  | NicolasCDT     |
 | postgresql/protocol.xml                     | 288                  | gleu           |
 | postgresql/ref/alter_default_privileges.xml | 18                   | Matt Cornillon |
 | postgresql/ref/alter_table.xml              | 113                  | Matt Cornillon |
@@ -55,6 +54,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/bloom.xml                   | 24                   | gleu               |
 | postgresql/btree-gist.xml              | 7                    | gleu               |
 | postgresql/charset.xml                 | 38                   | gleu               |
+| postgresql/client-auth.xml             | 291                  | NicolasCDT         |
 | postgresql/contrib-spi.xml             | 19                   | gleu               |
 | postgresql/datetime.xml                | 39                   | gleu               |
 | postgresql/dblink.xml                  | 19                   | gleu               |
