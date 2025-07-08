@@ -23,7 +23,7 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/acronyms.xml                     | 44                   | Matt Cornillon |
 | postgresql/auto-explain.xml                 | 8                    | Matt Cornillon |
 | postgresql/btree.xml                        | 31                   | Matt Cornillon |
-| postgresql/config.xml                       | 1582                 |                |
+| postgresql/config.xml                       | 1582                 | gleu               |
 | postgresql/contrib.xml                      | 2                    | Matt Cornillon |
 | postgresql/datatype.xml                     | 22                   | Matt Cornillon |
 | postgresql/ddl.xml                          | 159                  | krysztof       |
