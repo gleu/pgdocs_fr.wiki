@@ -31,7 +31,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/event-trigger.xml                | 82                   | Matt Cornillon |
 | postgresql/func.xml                         | 1043                 |                |
 | postgresql/logical-replication.xml          | 1294                 |                |
-| postgresql/oauth-validators.xml *           | 417                  | NicolasCDT     |
 | postgresql/ref/alter_default_privileges.xml | 18                   | Matt Cornillon |
 | postgresql/ref/alter_table.xml              | 113                  | Matt Cornillon |
 | postgresql/ref/checkpoint.xml               | 2                    | Matt Cornillon |
@@ -157,3 +156,4 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/wait_event_types.xml         | 322                  | gleu               |
 | postgresql/pglogicalinspect.xml *       | 144                  | NicolasCDT         |
 | postgresql/pgoverexplain.xml *          | 187                  | NicolasCDT         |
+| postgresql/oauth-validators.xml *       | 417                  | NicolasCDT         |
