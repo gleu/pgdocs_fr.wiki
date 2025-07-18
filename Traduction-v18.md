@@ -35,7 +35,6 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/alter_table.xml              | 113                  | Matt Cornillon |
 | postgresql/ref/checkpoint.xml               | 2                    | Matt Cornillon |
 | postgresql/ref/pg_dumpall.xml               | 205                  | pgstef         |
-| postgresql/ref/pg_restore.xml               | 147                  | pgstef         |
 
 ## Tableau des fichiers déjà traités
 
@@ -157,3 +156,4 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/pglogicalinspect.xml *       | 144                  | NicolasCDT         |
 | postgresql/pgoverexplain.xml *          | 187                  | NicolasCDT         |
 | postgresql/oauth-validators.xml *       | 417                  | NicolasCDT         |
+| postgresql/ref/pg_restore.xml           | 147                  | pgstef             |
