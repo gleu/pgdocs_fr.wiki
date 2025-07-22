@@ -28,7 +28,6 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/config.xml                       | 1582                 | gleu           |
 | postgresql/contrib.xml                      | 2                    | Matt Cornillon |
 | postgresql/datatype.xml                     | 22                   | Matt Cornillon |
-| postgresql/ddl.xml                          | 159                  | krysztof       |
 | postgresql/dml.xml                          | 36                   | Matt Cornillon |
 | postgresql/event-trigger.xml                | 82                   | Matt Cornillon |
 | postgresql/func.xml                         | 1043                 |                |
@@ -159,3 +158,4 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/pgoverexplain.xml *          | 187                  | NicolasCDT         |
 | postgresql/oauth-validators.xml *       | 417                  | NicolasCDT         |
 | postgresql/ref/pg_restore.xml           | 147                  | pgstef             |
+| postgresql/ddl.xml                      | 159                  | krysztof           |
