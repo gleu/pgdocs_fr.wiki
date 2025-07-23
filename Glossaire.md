@@ -44,6 +44,7 @@ https://learn.microsoft.com/en-us/globalization/reference/microsoft-terminology 
 * **To set** : affecter ? 
 * **Skipping** (dans les messages de PG) : ignoré
 * **Standby** : secondaire (standby acceptable aussi)
+* **(Generated) stored column** : Colonne (genérée) stockée
 * **Streaming** : streaming  (« par flux » serait juste mais inusité)
 
 * **Trigger** : Trigger (supprimer <strike>déclencheur</strike> s'il traîne encore)
