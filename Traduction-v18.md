@@ -32,7 +32,6 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/event-trigger.xml                | 82                   | Matt Cornillon |
 | postgresql/func.xml                         | 1043                 |                |
 | postgresql/logical-replication.xml          | 1294                 |                |
-| postgresql/ref/alter_default_privileges.xml | 18                   | Matt Cornillon |
 | postgresql/ref/alter_table.xml              | 113                  | Matt Cornillon |
 | postgresql/ref/pg_dumpall.xml               | 205                  | pgstef         |
 
@@ -71,6 +70,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/problems.xml                 | 1                    | gleu               |
 | postgresql/query.xml                    | 1                    | gleu               |
 | postgresql/ref/alter_database.xml       | 2                    | gleu               |
+| postgresql/ref/alter_default_privileges.xml | 18                   | Matt Cornillon |
 | postgresql/ref/alter_foreign_table.xml  | 3                    | gleu               |
 | postgresql/ref/alter_opfamily.xml       | 0                    | gleu               |
 | postgresql/ref/alter_publication.xml    | 15                   | gleu               |
