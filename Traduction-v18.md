@@ -34,7 +34,6 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/logical-replication.xml          | 1294                 |                |
 | postgresql/ref/alter_default_privileges.xml | 18                   | Matt Cornillon |
 | postgresql/ref/alter_table.xml              | 113                  | Matt Cornillon |
-| postgresql/ref/checkpoint.xml               | 2                    | Matt Cornillon |
 | postgresql/ref/pg_dumpall.xml               | 205                  | pgstef         |
 
 ## Tableau des fichiers déjà traités
@@ -79,6 +78,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/ref/alter_subscription.xml   | 30                   | gleu               |
 | postgresql/ref/alter_tablespace.xml     | 1                    | gleu               |
 | postgresql/ref/analyze.xml              | 24                   | gleu               |
+| postgresql/ref/checkpoint.xml           | 2                    | Matt Cornillon     |
 | postgresql/ref/cluster.xml              | 2                    | gleu               |
 | postgresql/ref/create_collation.xml     | 2                    | gleu               |
 | postgresql/ref/create_database.xml      | 6                    | gleu               |
