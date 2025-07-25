@@ -23,7 +23,6 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | Fichier                                     | Nb lignes à traduire | Traducteur     |
 |---------------------------------------------|----------------------|----------------|
 | postgresql/config.xml                       | 1582                 | gleu           |
-| postgresql/dml.xml                          | 36                   | Matt Cornillon |
 | postgresql/event-trigger.xml                | 82                   | Matt Cornillon |
 | postgresql/func.xml                         | 1043                 |                |
 | postgresql/logical-replication.xml          | 1294                 |                |
@@ -48,6 +47,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/datatype.xml                     | 22                   | Matt Cornillon |
 | postgresql/datetime.xml                 | 39                   | gleu               |
 | postgresql/dblink.xml                   | 19                   | gleu               |
+| postgresql/dml.xml                          | 36                   | Matt Cornillon |
 | postgresql/features-supported.xml       | 6                    | gleu               |
 | postgresql/features-unsupported.xml     | 0                    | gleu               |
 | postgresql/file-fdw.xml                 | 35                   | gleu               |
