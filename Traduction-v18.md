@@ -22,7 +22,6 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                                     | Nb lignes à traduire | Traducteur     |
 |---------------------------------------------|----------------------|----------------|
-| postgresql/btree.xml                        | 31                   | Matt Cornillon |
 | postgresql/config.xml                       | 1582                 | gleu           |
 | postgresql/dml.xml                          | 36                   | Matt Cornillon |
 | postgresql/event-trigger.xml                | 82                   | Matt Cornillon |
@@ -40,6 +39,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/auto-explain.xml                 | 8                    | Matt Cornillon |
 | postgresql/backup-manifest.xml          | 3                    | gleu               |
 | postgresql/bloom.xml                    | 24                   | gleu               |
+| postgresql/btree.xml                        | 31                   | Matt Cornillon |
 | postgresql/btree-gist.xml               | 7                    | gleu               |
 | postgresql/charset.xml                  | 38                   | gleu               |
 | postgresql/client-auth.xml              | 291                  | NicolasCDT         |
