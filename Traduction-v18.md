@@ -22,11 +22,8 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                                     | Nb lignes à traduire | Traducteur     |
 |---------------------------------------------|----------------------|----------------|
-| postgresql/acronyms.xml                     | 44                   | Matt Cornillon |
 | postgresql/btree.xml                        | 31                   | Matt Cornillon |
 | postgresql/config.xml                       | 1582                 | gleu           |
-| postgresql/contrib.xml                      | 2                    | Matt Cornillon |
-| postgresql/datatype.xml                     | 22                   | Matt Cornillon |
 | postgresql/dml.xml                          | 36                   | Matt Cornillon |
 | postgresql/event-trigger.xml                | 82                   | Matt Cornillon |
 | postgresql/func.xml                         | 1043                 |                |
@@ -38,6 +35,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                                 | Nb lignes à traduire | Traducteur         |
 |-----------------------------------------|----------------------|--------------------|
+| postgresql/acronyms.xml                     | 44                   | Matt Cornillon |
 | postgresql/amcheck.xml                  | 21                   | gleu               |
 | postgresql/auto-explain.xml                 | 8                    | Matt Cornillon |
 | postgresql/backup-manifest.xml          | 3                    | gleu               |
@@ -45,7 +43,9 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/btree-gist.xml               | 7                    | gleu               |
 | postgresql/charset.xml                  | 38                   | gleu               |
 | postgresql/client-auth.xml              | 291                  | NicolasCDT         |
+| postgresql/contrib.xml                      | 2                    | Matt Cornillon |
 | postgresql/contrib-spi.xml              | 19                   | gleu               |
+| postgresql/datatype.xml                     | 22                   | Matt Cornillon |
 | postgresql/datetime.xml                 | 39                   | gleu               |
 | postgresql/dblink.xml                   | 19                   | gleu               |
 | postgresql/features-supported.xml       | 6                    | gleu               |
