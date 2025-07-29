@@ -22,7 +22,7 @@ Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                                     | Nb lignes à traduire | Traducteur     |
 |---------------------------------------------|----------------------|----------------|
-| postgresql/logical-replication.xml          | 1294                 |                |
+| postgresql/logical-replication.xml          | 1294                 | gleu           |
 | postgresql/ref/alter_table.xml              | 113                  | Matt Cornillon |
 | postgresql/ref/pg_dumpall.xml               | 205                  | pgstef         |
 
