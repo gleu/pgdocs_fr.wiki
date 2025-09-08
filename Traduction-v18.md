@@ -24,7 +24,6 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 
 | Fichier                                     | Nb lignes à traduire | Traducteur     |
 |---------------------------------------------|----------------------|----------------|
-| postgresql/ref/alter_table.xml              | 113                  | Matt Cornillon |
 
 ## Tableau des fichiers déjà traités
 
@@ -161,3 +160,4 @@ Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdoc
 | postgresql/func.xml                         | 1043                 | gleu               |
 | postgresql/logical-replication.xml          | 1294                 | gleu               |
 | postgresql/ref/pg_dumpall.xml               | 205                  | pgstef             |
+| postgresql/ref/alter_table.xml              | 113                  | Matt Cornillon     |
