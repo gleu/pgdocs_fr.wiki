@@ -1,6 +1,6 @@
 # Traduction du manuel de PostgreSQL 18
 
-La traduction actuelle est sur BETA2. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_18_BETA2.
+La traduction actuelle est sur RC1. Merci de ne pas ajouter toute modification de la documentation officielle survenue après le tag REL_18_RC1.
 
 ## Comment aider
 
@@ -21,6 +21,8 @@ Le commit du merge de la beta 1 est disponible sur https://github.com/gleu/pgdoc
 Le commit du merge de la beta 2 est disponible sur https://github.com/gleu/pgdocs_fr/commit/83a84cd.
 
 Le commit du merge de la beta 3 est disponible sur https://github.com/gleu/pgdocs_fr/commit/ee1f8c1.
+
+Le commit du merge de la RC 1 est disponible sur https://github.com/gleu/pgdocs_fr/commit/a40c9d3.
 
 | Fichier                                     | Nb lignes à traduire | Traducteur     |
 |---------------------------------------------|----------------------|----------------|
